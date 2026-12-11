@@ -145,6 +145,56 @@
     "source": true
   },
   {
+    "slug": "advertising-campaign-csv-date-range",
+    "name": "Advertising Campaign Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-date-validation",
+    "name": "Advertising Campaign Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-duplicate-identifiers",
+    "name": "Advertising Campaign Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-identifier-frequency",
+    "name": "Advertising Campaign Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-invalid-numbers",
+    "name": "Advertising Campaign Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-missing-fields",
+    "name": "Advertising Campaign Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-monthly-totals",
+    "name": "Advertising Campaign Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-negative-values",
+    "name": "Advertising Campaign Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-numeric-summary",
+    "name": "Advertising Campaign Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "advertising-campaign-csv-zero-values",
+    "name": "Advertising Campaign Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "agent-master-template",
     "name": "Agent Master Template",
     "source": true
@@ -872,6 +922,56 @@
   {
     "slug": "cloud-quota-readiness",
     "name": "Cloud Quota Readiness",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-date-range",
+    "name": "Cloud Resource Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-date-validation",
+    "name": "Cloud Resource Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-duplicate-identifiers",
+    "name": "Cloud Resource Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-identifier-frequency",
+    "name": "Cloud Resource Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-invalid-numbers",
+    "name": "Cloud Resource Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-missing-fields",
+    "name": "Cloud Resource Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-monthly-totals",
+    "name": "Cloud Resource Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-negative-values",
+    "name": "Cloud Resource Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-numeric-summary",
+    "name": "Cloud Resource Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "cloud-resource-csv-zero-values",
+    "name": "Cloud Resource Csv Zero Values",
     "source": true
   },
   {
@@ -1690,6 +1790,56 @@
     "source": true
   },
   {
+    "slug": "donation-csv-date-range",
+    "name": "Donation Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-date-validation",
+    "name": "Donation Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-duplicate-identifiers",
+    "name": "Donation Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-identifier-frequency",
+    "name": "Donation Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-invalid-numbers",
+    "name": "Donation Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-missing-fields",
+    "name": "Donation Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-monthly-totals",
+    "name": "Donation Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-negative-values",
+    "name": "Donation Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-numeric-summary",
+    "name": "Donation Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "donation-csv-zero-values",
+    "name": "Donation Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "donation-restriction-review",
     "name": "Donation Restriction Review",
     "source": true
@@ -2075,6 +2225,56 @@
     "source": true
   },
   {
+    "slug": "equipment-service-csv-date-range",
+    "name": "Equipment Service Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-date-validation",
+    "name": "Equipment Service Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-duplicate-identifiers",
+    "name": "Equipment Service Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-identifier-frequency",
+    "name": "Equipment Service Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-invalid-numbers",
+    "name": "Equipment Service Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-missing-fields",
+    "name": "Equipment Service Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-monthly-totals",
+    "name": "Equipment Service Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-negative-values",
+    "name": "Equipment Service Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-numeric-summary",
+    "name": "Equipment Service Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "equipment-service-csv-zero-values",
+    "name": "Equipment Service Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "error-message-usability",
     "name": "Error Message Usability",
     "source": true
@@ -2087,6 +2287,56 @@
   {
     "slug": "event-vendor-handoff",
     "name": "Event Vendor Handoff",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-date-range",
+    "name": "Expense Claim Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-date-validation",
+    "name": "Expense Claim Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-duplicate-identifiers",
+    "name": "Expense Claim Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-identifier-frequency",
+    "name": "Expense Claim Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-invalid-numbers",
+    "name": "Expense Claim Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-missing-fields",
+    "name": "Expense Claim Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-monthly-totals",
+    "name": "Expense Claim Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-negative-values",
+    "name": "Expense Claim Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-numeric-summary",
+    "name": "Expense Claim Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "expense-claim-csv-zero-values",
+    "name": "Expense Claim Csv Zero Values",
     "source": true
   },
   {
@@ -2162,6 +2412,56 @@
   {
     "slug": "facility-cleaning-record-review",
     "name": "Facility Cleaning Record Review",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-date-range",
+    "name": "Facility Inspection Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-date-validation",
+    "name": "Facility Inspection Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-duplicate-identifiers",
+    "name": "Facility Inspection Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-identifier-frequency",
+    "name": "Facility Inspection Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-invalid-numbers",
+    "name": "Facility Inspection Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-missing-fields",
+    "name": "Facility Inspection Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-monthly-totals",
+    "name": "Facility Inspection Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-negative-values",
+    "name": "Facility Inspection Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-numeric-summary",
+    "name": "Facility Inspection Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "facility-inspection-csv-zero-values",
+    "name": "Facility Inspection Csv Zero Values",
     "source": true
   },
   {
@@ -2375,6 +2675,56 @@
     "source": true
   },
   {
+    "slug": "grant-payment-csv-date-range",
+    "name": "Grant Payment Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-date-validation",
+    "name": "Grant Payment Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-duplicate-identifiers",
+    "name": "Grant Payment Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-identifier-frequency",
+    "name": "Grant Payment Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-invalid-numbers",
+    "name": "Grant Payment Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-missing-fields",
+    "name": "Grant Payment Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-monthly-totals",
+    "name": "Grant Payment Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-negative-values",
+    "name": "Grant Payment Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-numeric-summary",
+    "name": "Grant Payment Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "grant-payment-csv-zero-values",
+    "name": "Grant Payment Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "gross-margin-calculator",
     "name": "Gross Margin Calculator",
     "source": true
@@ -2467,6 +2817,56 @@
   {
     "slug": "hospitality-stock-waste",
     "name": "Hospitality Stock Waste",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-date-range",
+    "name": "Hotel Booking Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-date-validation",
+    "name": "Hotel Booking Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-duplicate-identifiers",
+    "name": "Hotel Booking Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-identifier-frequency",
+    "name": "Hotel Booking Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-invalid-numbers",
+    "name": "Hotel Booking Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-missing-fields",
+    "name": "Hotel Booking Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-monthly-totals",
+    "name": "Hotel Booking Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-negative-values",
+    "name": "Hotel Booking Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-numeric-summary",
+    "name": "Hotel Booking Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "hotel-booking-csv-zero-values",
+    "name": "Hotel Booking Csv Zero Values",
     "source": true
   },
   {
@@ -2725,6 +3125,56 @@
     "source": true
   },
   {
+    "slug": "inventory-csv-date-range",
+    "name": "Inventory Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-date-validation",
+    "name": "Inventory Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-duplicate-identifiers",
+    "name": "Inventory Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-identifier-frequency",
+    "name": "Inventory Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-invalid-numbers",
+    "name": "Inventory Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-missing-fields",
+    "name": "Inventory Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-monthly-totals",
+    "name": "Inventory Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-negative-values",
+    "name": "Inventory Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-numeric-summary",
+    "name": "Inventory Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "inventory-csv-zero-values",
+    "name": "Inventory Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "inventory-days-on-hand",
     "name": "Inventory Days On Hand",
     "source": true
@@ -2742,6 +3192,56 @@
   {
     "slug": "invoice-aging-review",
     "name": "Invoice Aging Review",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-date-range",
+    "name": "Invoice Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-date-validation",
+    "name": "Invoice Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-duplicate-identifiers",
+    "name": "Invoice Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-identifier-frequency",
+    "name": "Invoice Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-invalid-numbers",
+    "name": "Invoice Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-missing-fields",
+    "name": "Invoice Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-monthly-totals",
+    "name": "Invoice Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-negative-values",
+    "name": "Invoice Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-numeric-summary",
+    "name": "Invoice Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "invoice-csv-zero-values",
+    "name": "Invoice Csv Zero Values",
     "source": true
   },
   {
@@ -2887,6 +3387,56 @@
   {
     "slug": "library-acquisition-review",
     "name": "Library Acquisition Review",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-date-range",
+    "name": "Library Loan Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-date-validation",
+    "name": "Library Loan Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-duplicate-identifiers",
+    "name": "Library Loan Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-identifier-frequency",
+    "name": "Library Loan Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-invalid-numbers",
+    "name": "Library Loan Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-missing-fields",
+    "name": "Library Loan Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-monthly-totals",
+    "name": "Library Loan Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-negative-values",
+    "name": "Library Loan Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-numeric-summary",
+    "name": "Library Loan Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "library-loan-csv-zero-values",
+    "name": "Library Loan Csv Zero Values",
     "source": true
   },
   {
@@ -4190,6 +4740,56 @@
     "source": true
   },
   {
+    "slug": "product-return-csv-date-range",
+    "name": "Product Return Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-date-validation",
+    "name": "Product Return Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-duplicate-identifiers",
+    "name": "Product Return Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-identifier-frequency",
+    "name": "Product Return Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-invalid-numbers",
+    "name": "Product Return Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-missing-fields",
+    "name": "Product Return Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-monthly-totals",
+    "name": "Product Return Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-negative-values",
+    "name": "Product Return Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-numeric-summary",
+    "name": "Product Return Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "product-return-csv-zero-values",
+    "name": "Product Return Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "product-return-root-cause",
     "name": "Product Return Root Cause",
     "source": true
@@ -4210,6 +4810,56 @@
     "source": true
   },
   {
+    "slug": "production-run-csv-date-range",
+    "name": "Production Run Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-date-validation",
+    "name": "Production Run Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-duplicate-identifiers",
+    "name": "Production Run Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-identifier-frequency",
+    "name": "Production Run Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-invalid-numbers",
+    "name": "Production Run Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-missing-fields",
+    "name": "Production Run Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-monthly-totals",
+    "name": "Production Run Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-negative-values",
+    "name": "Production Run Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-numeric-summary",
+    "name": "Production Run Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "production-run-csv-zero-values",
+    "name": "Production Run Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "program-outcome-review",
     "name": "Program Outcome Review",
     "source": true
@@ -4217,6 +4867,56 @@
   {
     "slug": "project-schedule-variance",
     "name": "Project Schedule Variance",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-date-range",
+    "name": "Project Task Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-date-validation",
+    "name": "Project Task Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-duplicate-identifiers",
+    "name": "Project Task Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-identifier-frequency",
+    "name": "Project Task Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-invalid-numbers",
+    "name": "Project Task Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-missing-fields",
+    "name": "Project Task Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-monthly-totals",
+    "name": "Project Task Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-negative-values",
+    "name": "Project Task Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-numeric-summary",
+    "name": "Project Task Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "project-task-csv-zero-values",
+    "name": "Project Task Csv Zero Values",
     "source": true
   },
   {
@@ -4282,6 +4982,56 @@
   {
     "slug": "publication-correction-review",
     "name": "Publication Correction Review",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-date-range",
+    "name": "Publication Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-date-validation",
+    "name": "Publication Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-duplicate-identifiers",
+    "name": "Publication Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-identifier-frequency",
+    "name": "Publication Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-invalid-numbers",
+    "name": "Publication Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-missing-fields",
+    "name": "Publication Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-monthly-totals",
+    "name": "Publication Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-negative-values",
+    "name": "Publication Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-numeric-summary",
+    "name": "Publication Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "publication-csv-zero-values",
+    "name": "Publication Csv Zero Values",
     "source": true
   },
   {
@@ -4407,6 +5157,56 @@
   {
     "slug": "purchase-contract-renewal",
     "name": "Purchase Contract Renewal",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-date-range",
+    "name": "Purchase Order Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-date-validation",
+    "name": "Purchase Order Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-duplicate-identifiers",
+    "name": "Purchase Order Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-identifier-frequency",
+    "name": "Purchase Order Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-invalid-numbers",
+    "name": "Purchase Order Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-missing-fields",
+    "name": "Purchase Order Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-monthly-totals",
+    "name": "Purchase Order Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-negative-values",
+    "name": "Purchase Order Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-numeric-summary",
+    "name": "Purchase Order Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-csv-zero-values",
+    "name": "Purchase Order Csv Zero Values",
     "source": true
   },
   {
@@ -4775,6 +5575,56 @@
     "source": true
   },
   {
+    "slug": "research-observation-csv-date-range",
+    "name": "Research Observation Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-date-validation",
+    "name": "Research Observation Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-duplicate-identifiers",
+    "name": "Research Observation Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-identifier-frequency",
+    "name": "Research Observation Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-invalid-numbers",
+    "name": "Research Observation Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-missing-fields",
+    "name": "Research Observation Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-monthly-totals",
+    "name": "Research Observation Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-negative-values",
+    "name": "Research Observation Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-numeric-summary",
+    "name": "Research Observation Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "research-observation-csv-zero-values",
+    "name": "Research Observation Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "research-protocol-deviation",
     "name": "Research Protocol Deviation",
     "source": true
@@ -4840,6 +5690,56 @@
     "source": true
   },
   {
+    "slug": "retail-transaction-csv-date-range",
+    "name": "Retail Transaction Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-date-validation",
+    "name": "Retail Transaction Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-duplicate-identifiers",
+    "name": "Retail Transaction Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-identifier-frequency",
+    "name": "Retail Transaction Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-invalid-numbers",
+    "name": "Retail Transaction Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-missing-fields",
+    "name": "Retail Transaction Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-monthly-totals",
+    "name": "Retail Transaction Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-negative-values",
+    "name": "Retail Transaction Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-numeric-summary",
+    "name": "Retail Transaction Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "retail-transaction-csv-zero-values",
+    "name": "Retail Transaction Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "return-on-ad-spend",
     "name": "Return On Ad Spend",
     "source": true
@@ -4882,6 +5782,56 @@
   {
     "slug": "sales-handoff-review",
     "name": "Sales Handoff Review",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-date-range",
+    "name": "Sales Order Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-date-validation",
+    "name": "Sales Order Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-duplicate-identifiers",
+    "name": "Sales Order Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-identifier-frequency",
+    "name": "Sales Order Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-invalid-numbers",
+    "name": "Sales Order Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-missing-fields",
+    "name": "Sales Order Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-monthly-totals",
+    "name": "Sales Order Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-negative-values",
+    "name": "Sales Order Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-numeric-summary",
+    "name": "Sales Order Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "sales-order-csv-zero-values",
+    "name": "Sales Order Csv Zero Values",
     "source": true
   },
   {
@@ -4957,6 +5907,56 @@
   {
     "slug": "shift-handover-review",
     "name": "Shift Handover Review",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-date-range",
+    "name": "Shipment Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-date-validation",
+    "name": "Shipment Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-duplicate-identifiers",
+    "name": "Shipment Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-identifier-frequency",
+    "name": "Shipment Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-invalid-numbers",
+    "name": "Shipment Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-missing-fields",
+    "name": "Shipment Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-monthly-totals",
+    "name": "Shipment Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-negative-values",
+    "name": "Shipment Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-numeric-summary",
+    "name": "Shipment Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "shipment-csv-zero-values",
+    "name": "Shipment Csv Zero Values",
     "source": true
   },
   {
@@ -5080,6 +6080,56 @@
     "source": true
   },
   {
+    "slug": "software-release-csv-date-range",
+    "name": "Software Release Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-date-validation",
+    "name": "Software Release Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-duplicate-identifiers",
+    "name": "Software Release Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-identifier-frequency",
+    "name": "Software Release Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-invalid-numbers",
+    "name": "Software Release Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-missing-fields",
+    "name": "Software Release Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-monthly-totals",
+    "name": "Software Release Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-negative-values",
+    "name": "Software Release Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-numeric-summary",
+    "name": "Software Release Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "software-release-csv-zero-values",
+    "name": "Software Release Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "solar-generation-review",
     "name": "Solar Generation Review",
     "source": true
@@ -5170,6 +6220,56 @@
     "source": true
   },
   {
+    "slug": "subscription-csv-date-range",
+    "name": "Subscription Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-date-validation",
+    "name": "Subscription Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-duplicate-identifiers",
+    "name": "Subscription Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-identifier-frequency",
+    "name": "Subscription Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-invalid-numbers",
+    "name": "Subscription Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-missing-fields",
+    "name": "Subscription Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-monthly-totals",
+    "name": "Subscription Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-negative-values",
+    "name": "Subscription Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-numeric-summary",
+    "name": "Subscription Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "subscription-csv-zero-values",
+    "name": "Subscription Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "subtitle-translator",
     "name": "Subtitle Translator",
     "source": true
@@ -5182,6 +6282,56 @@
   {
     "slug": "supplier-corrective-action",
     "name": "Supplier Corrective Action",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-date-range",
+    "name": "Supplier Delivery Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-date-validation",
+    "name": "Supplier Delivery Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-duplicate-identifiers",
+    "name": "Supplier Delivery Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-identifier-frequency",
+    "name": "Supplier Delivery Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-invalid-numbers",
+    "name": "Supplier Delivery Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-missing-fields",
+    "name": "Supplier Delivery Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-monthly-totals",
+    "name": "Supplier Delivery Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-negative-values",
+    "name": "Supplier Delivery Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-numeric-summary",
+    "name": "Supplier Delivery Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-csv-zero-values",
+    "name": "Supplier Delivery Csv Zero Values",
     "source": true
   },
   {
@@ -5207,6 +6357,56 @@
   {
     "slug": "support-macro-quality",
     "name": "Support Macro Quality",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-date-range",
+    "name": "Support Ticket Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-date-validation",
+    "name": "Support Ticket Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-duplicate-identifiers",
+    "name": "Support Ticket Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-identifier-frequency",
+    "name": "Support Ticket Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-invalid-numbers",
+    "name": "Support Ticket Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-missing-fields",
+    "name": "Support Ticket Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-monthly-totals",
+    "name": "Support Ticket Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-negative-values",
+    "name": "Support Ticket Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-numeric-summary",
+    "name": "Support Ticket Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "support-ticket-csv-zero-values",
+    "name": "Support Ticket Csv Zero Values",
     "source": true
   },
   {
@@ -5480,6 +6680,56 @@
     "source": true
   },
   {
+    "slug": "test-execution-csv-date-range",
+    "name": "Test Execution Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-date-validation",
+    "name": "Test Execution Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-duplicate-identifiers",
+    "name": "Test Execution Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-identifier-frequency",
+    "name": "Test Execution Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-invalid-numbers",
+    "name": "Test Execution Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-missing-fields",
+    "name": "Test Execution Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-monthly-totals",
+    "name": "Test Execution Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-negative-values",
+    "name": "Test Execution Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-numeric-summary",
+    "name": "Test Execution Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "test-execution-csv-zero-values",
+    "name": "Test Execution Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "test-fixture-privacy-review",
     "name": "Test Fixture Privacy Review",
     "source": true
@@ -5597,6 +6847,56 @@
   {
     "slug": "training-curriculum-gap",
     "name": "Training Curriculum Gap",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-date-range",
+    "name": "Training Session Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-date-validation",
+    "name": "Training Session Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-duplicate-identifiers",
+    "name": "Training Session Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-identifier-frequency",
+    "name": "Training Session Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-invalid-numbers",
+    "name": "Training Session Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-missing-fields",
+    "name": "Training Session Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-monthly-totals",
+    "name": "Training Session Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-negative-values",
+    "name": "Training Session Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-numeric-summary",
+    "name": "Training Session Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "training-session-csv-zero-values",
+    "name": "Training Session Csv Zero Values",
     "source": true
   },
   {
@@ -5845,6 +7145,56 @@
     "source": true
   },
   {
+    "slug": "utility-reading-csv-date-range",
+    "name": "Utility Reading Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-date-validation",
+    "name": "Utility Reading Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-duplicate-identifiers",
+    "name": "Utility Reading Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-identifier-frequency",
+    "name": "Utility Reading Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-invalid-numbers",
+    "name": "Utility Reading Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-missing-fields",
+    "name": "Utility Reading Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-monthly-totals",
+    "name": "Utility Reading Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-negative-values",
+    "name": "Utility Reading Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-numeric-summary",
+    "name": "Utility Reading Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "utility-reading-csv-zero-values",
+    "name": "Utility Reading Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "vacancy-period-review",
     "name": "Vacancy Period Review",
     "source": true
@@ -6048,6 +7398,56 @@
     "slug": "vanguard-wrangler-fx",
     "name": "Vanguard Wrangler Fx",
     "source": false
+  },
+  {
+    "slug": "vehicle-trip-csv-date-range",
+    "name": "Vehicle Trip Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-date-validation",
+    "name": "Vehicle Trip Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-duplicate-identifiers",
+    "name": "Vehicle Trip Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-identifier-frequency",
+    "name": "Vehicle Trip Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-invalid-numbers",
+    "name": "Vehicle Trip Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-missing-fields",
+    "name": "Vehicle Trip Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-monthly-totals",
+    "name": "Vehicle Trip Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-negative-values",
+    "name": "Vehicle Trip Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-numeric-summary",
+    "name": "Vehicle Trip Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "vehicle-trip-csv-zero-values",
+    "name": "Vehicle Trip Csv Zero Values",
+    "source": true
   },
   {
     "slug": "vendor-risk-review",
@@ -6285,6 +7685,56 @@
     "source": true
   },
   {
+    "slug": "warehouse-transfer-csv-date-range",
+    "name": "Warehouse Transfer Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-date-validation",
+    "name": "Warehouse Transfer Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-duplicate-identifiers",
+    "name": "Warehouse Transfer Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-identifier-frequency",
+    "name": "Warehouse Transfer Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-invalid-numbers",
+    "name": "Warehouse Transfer Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-missing-fields",
+    "name": "Warehouse Transfer Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-monthly-totals",
+    "name": "Warehouse Transfer Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-negative-values",
+    "name": "Warehouse Transfer Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-numeric-summary",
+    "name": "Warehouse Transfer Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "warehouse-transfer-csv-zero-values",
+    "name": "Warehouse Transfer Csv Zero Values",
+    "source": true
+  },
+  {
     "slug": "warranty-claim-review",
     "name": "Warranty Claim Review",
     "source": true
@@ -6322,6 +7772,56 @@
   {
     "slug": "website-accessibility-review",
     "name": "Website Accessibility Review",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-date-range",
+    "name": "Website Event Csv Date Range",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-date-validation",
+    "name": "Website Event Csv Date Validation",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-duplicate-identifiers",
+    "name": "Website Event Csv Duplicate Identifiers",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-identifier-frequency",
+    "name": "Website Event Csv Identifier Frequency",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-invalid-numbers",
+    "name": "Website Event Csv Invalid Numbers",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-missing-fields",
+    "name": "Website Event Csv Missing Fields",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-monthly-totals",
+    "name": "Website Event Csv Monthly Totals",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-negative-values",
+    "name": "Website Event Csv Negative Values",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-numeric-summary",
+    "name": "Website Event Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "website-event-csv-zero-values",
+    "name": "Website Event Csv Zero Values",
     "source": true
   },
   {
