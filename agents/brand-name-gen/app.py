@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Brand Name Generator", page_icon="🏷️")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🏷️ AI Brand Name Generator")
 st.markdown("Generate catchy, meaningful names for your startup, product, or next big idea.")
 

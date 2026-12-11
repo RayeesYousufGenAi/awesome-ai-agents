@@ -14,6 +14,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 st.set_page_config(page_title="🌐 AI Web Researcher", page_icon="🌐", layout="wide")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("🌐 AI Web Researcher")
 st.caption("Enter a topic or URL — get AI-powered research summary with key findings")
 

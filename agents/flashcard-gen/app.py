@@ -9,6 +9,9 @@ load_dotenv()
 
 st.set_page_config(page_title="PDF Flashcard Creator", page_icon="📇")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("📇 PDF Flashcard Creator")
 st.markdown("Create flashcards from the first 10 PDF pages (up to 30,000 characters). Extracted text is sent to OpenAI.")
 

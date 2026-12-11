@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Architecture Diagrammer", page_icon="🏗️")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🏗️ AI Code-to-Architecture Diagram")
 st.markdown("Generate Mermaid.js diagrams automatically from your code or system descriptions.")
 

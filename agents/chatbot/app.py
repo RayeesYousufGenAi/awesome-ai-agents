@@ -9,6 +9,9 @@ from provider import model_options
 
 load_dotenv()
 st.set_page_config(page_title="Smart Chatbot", page_icon="🤖")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("Smart Chatbot")
 provider = st.sidebar.selectbox("Provider", ["OpenAI", "Local Ollama"])
 model = st.sidebar.text_input("Model", value="gpt-4o" if provider == "OpenAI" else "llama3.2", key=provider)

@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Tax Assistant", page_icon="💸")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("💸 AI Tax Prep Assistant")
 st.markdown("Simplified guidance for standard deductions and tax filing for freelancers/small biz.")
 

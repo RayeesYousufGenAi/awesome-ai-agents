@@ -10,6 +10,9 @@ from retrieval import retrieve
 
 load_dotenv()
 st.set_page_config(page_title="RAG Assistant", page_icon="📄")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("RAG Document Assistant")
 st.info("PDF extraction and retrieval run on the app host. Selected excerpts and your question are sent to OpenAI when you request an answer.")
 uploaded = st.file_uploader("Choose a PDF", type=["pdf"])

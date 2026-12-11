@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Survey Analyzer", page_icon="📊")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("📊 AI Survey & Feedback Analyzer")
 st.markdown("Extract themes, sentiment, and actionable insights from raw survey feedback.")
 

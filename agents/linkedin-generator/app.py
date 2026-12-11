@@ -11,6 +11,9 @@ load_dotenv()
 # Page configuration
 st.set_page_config(page_title="LinkedIn Post Generator", page_icon="🔗")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🔗 LinkedIn Post Generator")
 st.markdown("Generate high-engagement LinkedIn posts from any topic or link using AI.")
 

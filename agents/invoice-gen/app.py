@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Invoice Generator", page_icon="🧾")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🧾 AI Self-Employed Invoice Generator")
 st.markdown("Turn your work logs or unstructured text into a professional PDF-ready invoice structure.")
 

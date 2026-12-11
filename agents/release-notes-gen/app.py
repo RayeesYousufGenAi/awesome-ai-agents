@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Release Notes Gen", page_icon="🆕")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🆕 AI Release Notes Generator")
 st.markdown("Turn your Jira tickets or Git logs into beautiful, user-facing Release Notes.")
 

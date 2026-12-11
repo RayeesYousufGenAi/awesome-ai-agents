@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Grammar Pro", page_icon="✍️")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("✍️ AI Grammar & Tone Optimizer")
 st.markdown("Beyond basic spellcheck. Adjust the vibe of your writing for any audience.")
 

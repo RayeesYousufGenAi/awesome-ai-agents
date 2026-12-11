@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Expense Categorizer", page_icon="💸")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("💸 AI Expense Categorizer")
 st.markdown("Paste your transaction logs or bank statements to categorize spending automatically.")
 

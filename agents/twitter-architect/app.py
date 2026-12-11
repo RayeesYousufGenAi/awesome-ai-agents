@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Twitter Thread Architect", page_icon="🐦")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🐦 Twitter/X Thread Architect")
 st.markdown("Convert any article, link, or long text into an engaging, viral Twitter thread.")
 

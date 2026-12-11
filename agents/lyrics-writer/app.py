@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="AI Lyrics Writer", page_icon="🎵")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🎵 AI Lyrics & Songwriter")
 st.markdown("Generate full song lyrics based on genre, mood, and story.")
 

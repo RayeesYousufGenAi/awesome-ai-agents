@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Meeting Summarizer", page_icon="📝")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("📝 Meeting Minutes Summarizer")
 st.markdown("Paste your meeting transcript to get professional summaries and clear action items.")
 

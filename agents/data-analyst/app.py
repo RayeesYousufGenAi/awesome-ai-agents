@@ -13,6 +13,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 st.set_page_config(page_title="📊 AI Data Analyst", page_icon="📊", layout="wide")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("📊 AI Data Analyst")
 st.caption("Upload a CSV and get instant AI-powered insights, summaries, and analysis")
 

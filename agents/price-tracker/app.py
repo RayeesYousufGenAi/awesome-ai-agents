@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Price Monitor", page_icon="🏷️")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🏷️ Smart Price Alert Analyst")
 st.markdown("Analyze product details and price history to determine if it's the right time to buy.")
 

@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Prompt Engineer", page_icon="🎨")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🎨 AI Art Prompt Engineer")
 st.markdown("Transform your basic ideas into high-detail prompts for Midjourney, DALL-E, or Stable Diffusion.")
 

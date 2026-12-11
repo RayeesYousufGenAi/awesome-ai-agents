@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Content Calendar", page_icon="📅")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("📅 AI Video Content Calendar")
 st.markdown("Generate a 30-day content strategy for YouTube, TikTok, or Instagram.")
 

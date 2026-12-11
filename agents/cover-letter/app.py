@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Cover Letter Writer", page_icon="💌")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("💌 AI High-Conversion Cover Letter")
 st.markdown("Write a cover letter that actually resonates with hiring managers by matching your bio to a job description.")
 

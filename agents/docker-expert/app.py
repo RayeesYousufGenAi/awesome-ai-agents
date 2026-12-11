@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Docker Optimizer", page_icon="🐳")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🐳 Dockerfile Performance Optimizer")
 st.markdown("Analyze your Dockerfiles for security risks, layer optimization, and build size.")
 

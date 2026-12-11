@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Cold Email Personalizer", page_icon="📧")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("📧 Cold Email Personalizer")
 st.markdown("Generate hyper-personalized outreach emails by analyzing a prospect's bio or company description.")
 

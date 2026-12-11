@@ -12,6 +12,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 st.set_page_config(page_title="🔍 AI Code Reviewer", page_icon="🔍", layout="wide")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("🔍 AI Code Reviewer")
 st.caption("Paste your code and get instant AI-powered review — bugs, optimizations, and best practices")
 

@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Agent Master Template", page_icon="🤖")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🤖 Agent Hub Master Template")
 st.markdown("The official base for generating the next 950 agents in this repository.")
 

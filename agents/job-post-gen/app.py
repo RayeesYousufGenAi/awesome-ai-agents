@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Job Post Gen", page_icon="💼")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("💼 AI Job Post Generator")
 st.markdown("Generate engaging, inclusive, and professional job descriptions in seconds.")
 

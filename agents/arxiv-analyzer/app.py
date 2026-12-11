@@ -12,6 +12,9 @@ load_dotenv()
 # Page configuration
 st.set_page_config(page_title="ArXiv Research Analyzer", page_icon="🧬")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🧬 ArXiv Research Paper Analyzer")
 st.markdown("Search and summarize scientific papers from ArXiv.org. Analysis uses up to 50 pages / 60,000 characters and sends extracted text to OpenAI.")
 

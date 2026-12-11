@@ -29,6 +29,9 @@ st.set_page_config(
     page_icon="📺",
     layout="wide"
 )
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("📺 YouTube Video Summarizer")
 st.caption("Paste a YouTube URL and get an AI-generated summary with key points from the transcript")
 

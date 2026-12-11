@@ -8,6 +8,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Travel Itinerary Planner", page_icon="✈️")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("✈️ AI Travel Itinerary Planner")
 st.markdown("Get a custom, day-by-day travel plan based on your destination, budget, and style.")
 
