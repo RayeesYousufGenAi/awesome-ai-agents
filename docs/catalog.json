@@ -345,6 +345,106 @@
     "source": true
   },
   {
+    "slug": "advertising-categorical-blank-count",
+    "name": "Advertising Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-case-collisions",
+    "name": "Advertising Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-concentration",
+    "name": "Advertising Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-duplicate-count",
+    "name": "Advertising Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-duplicate-values",
+    "name": "Advertising Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-entropy",
+    "name": "Advertising Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-first-occurrence",
+    "name": "Advertising Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-frequency-table",
+    "name": "Advertising Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-last-occurrence",
+    "name": "Advertising Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-least-common",
+    "name": "Advertising Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-longest-label",
+    "name": "Advertising Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-most-common",
+    "name": "Advertising Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-row-count",
+    "name": "Advertising Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-run-lengths",
+    "name": "Advertising Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-shortest-label",
+    "name": "Advertising Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-singleton-values",
+    "name": "Advertising Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-top-three-share",
+    "name": "Advertising Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-transitions",
+    "name": "Advertising Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-unique-count",
+    "name": "Advertising Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-categorical-whitespace-issues",
+    "name": "Advertising Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "advertising-click-reconcile-changed-values",
     "name": "Advertising Click Reconcile Changed Values",
     "source": true
@@ -2075,6 +2175,106 @@
     "source": true
   },
   {
+    "slug": "booking-categorical-blank-count",
+    "name": "Booking Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-case-collisions",
+    "name": "Booking Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-concentration",
+    "name": "Booking Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-duplicate-count",
+    "name": "Booking Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-duplicate-values",
+    "name": "Booking Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-entropy",
+    "name": "Booking Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-first-occurrence",
+    "name": "Booking Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-frequency-table",
+    "name": "Booking Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-last-occurrence",
+    "name": "Booking Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-least-common",
+    "name": "Booking Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-longest-label",
+    "name": "Booking Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-most-common",
+    "name": "Booking Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-row-count",
+    "name": "Booking Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-run-lengths",
+    "name": "Booking Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-shortest-label",
+    "name": "Booking Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-singleton-values",
+    "name": "Booking Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-top-three-share",
+    "name": "Booking Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-transitions",
+    "name": "Booking Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-unique-count",
+    "name": "Booking Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "booking-categorical-whitespace-issues",
+    "name": "Booking Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "booking-confirmation-dependency-blocked-tasks",
     "name": "Booking Confirmation Dependency Blocked Tasks",
     "source": true
@@ -2632,6 +2832,106 @@
   {
     "slug": "campaign-attribution-review",
     "name": "Campaign Attribution Review",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-blank-count",
+    "name": "Campaign Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-case-collisions",
+    "name": "Campaign Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-concentration",
+    "name": "Campaign Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-duplicate-count",
+    "name": "Campaign Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-duplicate-values",
+    "name": "Campaign Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-entropy",
+    "name": "Campaign Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-first-occurrence",
+    "name": "Campaign Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-frequency-table",
+    "name": "Campaign Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-last-occurrence",
+    "name": "Campaign Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-least-common",
+    "name": "Campaign Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-longest-label",
+    "name": "Campaign Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-most-common",
+    "name": "Campaign Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-row-count",
+    "name": "Campaign Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-run-lengths",
+    "name": "Campaign Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-shortest-label",
+    "name": "Campaign Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-singleton-values",
+    "name": "Campaign Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-top-three-share",
+    "name": "Campaign Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-transitions",
+    "name": "Campaign Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-unique-count",
+    "name": "Campaign Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-categorical-whitespace-issues",
+    "name": "Campaign Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -6900,6 +7200,106 @@
     "source": true
   },
   {
+    "slug": "email-categorical-blank-count",
+    "name": "Email Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-case-collisions",
+    "name": "Email Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-concentration",
+    "name": "Email Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-duplicate-count",
+    "name": "Email Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-duplicate-values",
+    "name": "Email Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-entropy",
+    "name": "Email Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-first-occurrence",
+    "name": "Email Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-frequency-table",
+    "name": "Email Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-last-occurrence",
+    "name": "Email Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-least-common",
+    "name": "Email Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-longest-label",
+    "name": "Email Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-most-common",
+    "name": "Email Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-row-count",
+    "name": "Email Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-run-lengths",
+    "name": "Email Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-shortest-label",
+    "name": "Email Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-singleton-values",
+    "name": "Email Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-top-three-share",
+    "name": "Email Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-transitions",
+    "name": "Email Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-unique-count",
+    "name": "Email Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "email-categorical-whitespace-issues",
+    "name": "Email Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "email-click-rate",
     "name": "Email Click Rate",
     "source": true
@@ -7232,6 +7632,106 @@
   {
     "slug": "energy-bill-reconcile",
     "name": "Energy Bill Reconcile",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-blank-count",
+    "name": "Energy Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-case-collisions",
+    "name": "Energy Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-concentration",
+    "name": "Energy Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-duplicate-count",
+    "name": "Energy Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-duplicate-values",
+    "name": "Energy Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-entropy",
+    "name": "Energy Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-first-occurrence",
+    "name": "Energy Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-frequency-table",
+    "name": "Energy Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-last-occurrence",
+    "name": "Energy Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-least-common",
+    "name": "Energy Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-longest-label",
+    "name": "Energy Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-most-common",
+    "name": "Energy Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-row-count",
+    "name": "Energy Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-run-lengths",
+    "name": "Energy Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-shortest-label",
+    "name": "Energy Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-singleton-values",
+    "name": "Energy Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-top-three-share",
+    "name": "Energy Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-transitions",
+    "name": "Energy Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-unique-count",
+    "name": "Energy Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "energy-categorical-whitespace-issues",
+    "name": "Energy Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -8255,6 +8755,106 @@
     "source": true
   },
   {
+    "slug": "fleet-categorical-blank-count",
+    "name": "Fleet Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-case-collisions",
+    "name": "Fleet Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-concentration",
+    "name": "Fleet Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-duplicate-count",
+    "name": "Fleet Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-duplicate-values",
+    "name": "Fleet Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-entropy",
+    "name": "Fleet Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-first-occurrence",
+    "name": "Fleet Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-frequency-table",
+    "name": "Fleet Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-last-occurrence",
+    "name": "Fleet Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-least-common",
+    "name": "Fleet Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-longest-label",
+    "name": "Fleet Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-most-common",
+    "name": "Fleet Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-row-count",
+    "name": "Fleet Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-run-lengths",
+    "name": "Fleet Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-shortest-label",
+    "name": "Fleet Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-singleton-values",
+    "name": "Fleet Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-top-three-share",
+    "name": "Fleet Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-transitions",
+    "name": "Fleet Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-unique-count",
+    "name": "Fleet Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-categorical-whitespace-issues",
+    "name": "Fleet Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "fleet-inspection-dependency-blocked-tasks",
     "name": "Fleet Inspection Dependency Blocked Tasks",
     "source": true
@@ -8742,6 +9342,106 @@
   {
     "slug": "freight-quote-comparison",
     "name": "Freight Quote Comparison",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-blank-count",
+    "name": "Fuel Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-case-collisions",
+    "name": "Fuel Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-concentration",
+    "name": "Fuel Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-duplicate-count",
+    "name": "Fuel Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-duplicate-values",
+    "name": "Fuel Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-entropy",
+    "name": "Fuel Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-first-occurrence",
+    "name": "Fuel Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-frequency-table",
+    "name": "Fuel Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-last-occurrence",
+    "name": "Fuel Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-least-common",
+    "name": "Fuel Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-longest-label",
+    "name": "Fuel Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-most-common",
+    "name": "Fuel Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-row-count",
+    "name": "Fuel Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-run-lengths",
+    "name": "Fuel Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-shortest-label",
+    "name": "Fuel Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-singleton-values",
+    "name": "Fuel Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-top-three-share",
+    "name": "Fuel Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-transitions",
+    "name": "Fuel Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-unique-count",
+    "name": "Fuel Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-categorical-whitespace-issues",
+    "name": "Fuel Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -9412,6 +10112,106 @@
   {
     "slug": "hotel-booking-reconcile-value-frequency",
     "name": "Hotel Booking Reconcile Value Frequency",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-blank-count",
+    "name": "Hotel Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-case-collisions",
+    "name": "Hotel Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-concentration",
+    "name": "Hotel Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-duplicate-count",
+    "name": "Hotel Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-duplicate-values",
+    "name": "Hotel Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-entropy",
+    "name": "Hotel Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-first-occurrence",
+    "name": "Hotel Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-frequency-table",
+    "name": "Hotel Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-last-occurrence",
+    "name": "Hotel Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-least-common",
+    "name": "Hotel Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-longest-label",
+    "name": "Hotel Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-most-common",
+    "name": "Hotel Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-row-count",
+    "name": "Hotel Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-run-lengths",
+    "name": "Hotel Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-shortest-label",
+    "name": "Hotel Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-singleton-values",
+    "name": "Hotel Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-top-three-share",
+    "name": "Hotel Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-transitions",
+    "name": "Hotel Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-unique-count",
+    "name": "Hotel Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-categorical-whitespace-issues",
+    "name": "Hotel Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -11962,6 +12762,106 @@
   {
     "slug": "lyrics-writer",
     "name": "Lyrics Writer",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-blank-count",
+    "name": "Machine Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-case-collisions",
+    "name": "Machine Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-concentration",
+    "name": "Machine Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-duplicate-count",
+    "name": "Machine Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-duplicate-values",
+    "name": "Machine Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-entropy",
+    "name": "Machine Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-first-occurrence",
+    "name": "Machine Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-frequency-table",
+    "name": "Machine Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-last-occurrence",
+    "name": "Machine Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-least-common",
+    "name": "Machine Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-longest-label",
+    "name": "Machine Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-most-common",
+    "name": "Machine Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-row-count",
+    "name": "Machine Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-run-lengths",
+    "name": "Machine Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-shortest-label",
+    "name": "Machine Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-singleton-values",
+    "name": "Machine Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-top-three-share",
+    "name": "Machine Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-transitions",
+    "name": "Machine Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-unique-count",
+    "name": "Machine Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "machine-categorical-whitespace-issues",
+    "name": "Machine Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -15805,6 +16705,16 @@
     "source": true
   },
   {
+    "slug": "production-categorical-case-collisions",
+    "name": "Production Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "production-categorical-concentration",
+    "name": "Production Categorical Concentration",
+    "source": true
+  },
+  {
     "slug": "production-categorical-duplicate-count",
     "name": "Production Categorical Duplicate Count",
     "source": true
@@ -15820,13 +16730,28 @@
     "source": true
   },
   {
+    "slug": "production-categorical-first-occurrence",
+    "name": "Production Categorical First Occurrence",
+    "source": true
+  },
+  {
     "slug": "production-categorical-frequency-table",
     "name": "Production Categorical Frequency Table",
     "source": true
   },
   {
+    "slug": "production-categorical-last-occurrence",
+    "name": "Production Categorical Last Occurrence",
+    "source": true
+  },
+  {
     "slug": "production-categorical-least-common",
     "name": "Production Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "production-categorical-longest-label",
+    "name": "Production Categorical Longest Label",
     "source": true
   },
   {
@@ -15840,13 +16765,38 @@
     "source": true
   },
   {
+    "slug": "production-categorical-run-lengths",
+    "name": "Production Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "production-categorical-shortest-label",
+    "name": "Production Categorical Shortest Label",
+    "source": true
+  },
+  {
     "slug": "production-categorical-singleton-values",
     "name": "Production Categorical Singleton Values",
     "source": true
   },
   {
+    "slug": "production-categorical-top-three-share",
+    "name": "Production Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "production-categorical-transitions",
+    "name": "Production Categorical Transitions",
+    "source": true
+  },
+  {
     "slug": "production-categorical-unique-count",
     "name": "Production Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "production-categorical-whitespace-issues",
+    "name": "Production Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -18625,6 +19575,106 @@
     "source": true
   },
   {
+    "slug": "retail-categorical-blank-count",
+    "name": "Retail Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-case-collisions",
+    "name": "Retail Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-concentration",
+    "name": "Retail Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-duplicate-count",
+    "name": "Retail Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-duplicate-values",
+    "name": "Retail Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-entropy",
+    "name": "Retail Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-first-occurrence",
+    "name": "Retail Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-frequency-table",
+    "name": "Retail Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-last-occurrence",
+    "name": "Retail Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-least-common",
+    "name": "Retail Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-longest-label",
+    "name": "Retail Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-most-common",
+    "name": "Retail Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-row-count",
+    "name": "Retail Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-run-lengths",
+    "name": "Retail Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-shortest-label",
+    "name": "Retail Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-singleton-values",
+    "name": "Retail Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-top-three-share",
+    "name": "Retail Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-transitions",
+    "name": "Retail Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-unique-count",
+    "name": "Retail Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "retail-categorical-whitespace-issues",
+    "name": "Retail Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "retail-footfall-series-consecutive-deltas",
     "name": "Retail Footfall Series Consecutive Deltas",
     "source": true
@@ -20572,6 +21622,106 @@
   {
     "slug": "storage-usage-series-zero-count",
     "name": "Storage Usage Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-blank-count",
+    "name": "Store Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-case-collisions",
+    "name": "Store Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-concentration",
+    "name": "Store Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-duplicate-count",
+    "name": "Store Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-duplicate-values",
+    "name": "Store Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-entropy",
+    "name": "Store Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-first-occurrence",
+    "name": "Store Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-frequency-table",
+    "name": "Store Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-last-occurrence",
+    "name": "Store Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-least-common",
+    "name": "Store Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-longest-label",
+    "name": "Store Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-most-common",
+    "name": "Store Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-row-count",
+    "name": "Store Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-run-lengths",
+    "name": "Store Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-shortest-label",
+    "name": "Store Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-singleton-values",
+    "name": "Store Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-top-three-share",
+    "name": "Store Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-transitions",
+    "name": "Store Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-unique-count",
+    "name": "Store Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "store-categorical-whitespace-issues",
+    "name": "Store Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -25442,6 +26592,106 @@
   {
     "slug": "water-audit-dependency-total-effort",
     "name": "Water Audit Dependency Total Effort",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-blank-count",
+    "name": "Water Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-case-collisions",
+    "name": "Water Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-concentration",
+    "name": "Water Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-duplicate-count",
+    "name": "Water Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-duplicate-values",
+    "name": "Water Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-entropy",
+    "name": "Water Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-first-occurrence",
+    "name": "Water Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-frequency-table",
+    "name": "Water Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-last-occurrence",
+    "name": "Water Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-least-common",
+    "name": "Water Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-longest-label",
+    "name": "Water Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-most-common",
+    "name": "Water Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-row-count",
+    "name": "Water Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-run-lengths",
+    "name": "Water Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-shortest-label",
+    "name": "Water Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-singleton-values",
+    "name": "Water Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-top-three-share",
+    "name": "Water Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-transitions",
+    "name": "Water Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-unique-count",
+    "name": "Water Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "water-categorical-whitespace-issues",
+    "name": "Water Categorical Whitespace Issues",
     "source": true
   },
   {
