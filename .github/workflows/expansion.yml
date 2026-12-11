@@ -13,10 +13,28 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/build_catalog.py
+      - run: python scripts/audit_expansion.py
       - run: python -m unittest discover -s tests -p test_expansion.py -v
       - run: pip install 'streamlit>=1.40,<2' pip-audit
       - run: pip-audit
       - run: |
-          for agent in sla-breach-triage incident-postmortem vendor-risk-review purchase-order-reconcile access-review-planner customer-escalation-brief inventory-reorder-review migration-cutover-planner candidate-onboarding-audit website-accessibility-review data-retention-review experiment-design-review; do
-            python tests/runtime_smoke.py "agents/$agent/app.py"
+          for app in agents/*/app.py; do
+            if grep -q '^from agent_runtime.ui import launch' "$app"; then
+              python tests/runtime_smoke.py "$app"
+            fi
           done
+  inference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          docker run -d --name ollama -p 127.0.0.1:11434:11434 ollama/ollama:0.6.8
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          docker exec ollama ollama pull smollm2:135m
+          PYTHONPATH=. python tests/expansion_inference.py
