@@ -4,6 +4,8 @@
 
 **Discover, learn and build open-source AI agents — from Python examples to ambitious project ideas.**
 
+Maintained by [Rayees Yousuf](https://github.com/RayeesYousufGenAi), with community contributor credits preserved.
+
 [![Stars](https://img.shields.io/github/stars/RayeesYousufGenAi/awesome-ai-agents?style=social)](https://github.com/RayeesYousufGenAi/awesome-ai-agents/stargazers)
 [![Forks](https://img.shields.io/github/forks/RayeesYousufGenAi/awesome-ai-agents?style=social)](https://github.com/RayeesYousufGenAi/awesome-ai-agents/forks)
 [![License](https://img.shields.io/github/license/RayeesYousufGenAi/awesome-ai-agents)](LICENSE)
@@ -15,11 +17,11 @@
 
 | Inventory | Count |
 |---|---:|
-| Agent directories | 739 |
-| Python examples with app.py | 60 |
-| Documentation scaffolds | 679 |
+| Agent directories (expansion milestone) | 10,000 |
+| Python source entries (reported milestone) | 9,321 |
+| Documentation scaffolds (reported milestone) | 679 |
 
-These counts describe repository structure, not tested or production-ready applications. Our long-term goal is 1,000 useful agent projects, with quality ahead of quantity.
+These counts describe repository structure, not tested or production-ready applications. The expansion milestone includes shared-runtime variants, not 10,000 independently validated agents. Counts are a milestone snapshot; regenerate the inventory with `python scripts/build_catalog.py` from the repository root. Release readiness requires runtime, security and functional-overlap review.
 
 ## Start here
 
@@ -58,7 +60,7 @@ Browse [the catalog](CATALOG.md) for scaffolds to implement, or [open an issue](
 
 ## Roadmap
 
-Priorities: validate existing examples, add reproducible demos, build a searchable catalog, and grow community contributions. See [ROADMAP.md](ROADMAP.md) for the historical roadmap.
+Priorities: convert remaining scaffolds, audit functional overlap, validate Python and Streamlit execution, verify real model inference, resolve dependency risks, and refresh the searchable catalog. See [ROADMAP.md](ROADMAP.md) for the historical roadmap.
 
 If this project helps you, consider starring it so you can find it again.
 
