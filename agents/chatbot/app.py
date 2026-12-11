@@ -18,7 +18,6 @@ st.title("🤖 Smart Chatbot")
 st.caption("AI assistant with conversation memory — powered by GPT-4")
 
 # Initialize the LLM and memory
-@st.cache_resource
 def init_chain():
     llm = ChatOpenAI(
         model="gpt-4o",
@@ -30,7 +29,9 @@ def init_chain():
     chain = ConversationChain(llm=llm, memory=memory, verbose=False)
     return chain
 
-chain = init_chain()
+if "conversation_chain" not in st.session_state:
+    st.session_state.conversation_chain = init_chain()
+chain = st.session_state.conversation_chain
 
 # Chat history UI
 if "messages" not in st.session_state:
