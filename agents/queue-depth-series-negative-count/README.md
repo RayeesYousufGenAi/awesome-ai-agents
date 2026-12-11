@@ -1,0 +1,5 @@
+# Queue Depth Series Negative Count
+
+Curated by Rayees Yousuf. Calculates negative-count on queue-depth observations locally. Enter comma-separated numbers in their original order. Optional AI interpretation requires explicit action.
+
+Run from repository root: `streamlit run agents/queue-depth-series-negative-count/app.py`.

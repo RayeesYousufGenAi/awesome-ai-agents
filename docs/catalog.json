@@ -395,6 +395,56 @@
     "source": true
   },
   {
+    "slug": "advertising-impressions-series-consecutive-deltas",
+    "name": "Advertising Impressions Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-distinct-count",
+    "name": "Advertising Impressions Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-mean-absolute-deviation",
+    "name": "Advertising Impressions Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-median",
+    "name": "Advertising Impressions Series Median",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-negative-count",
+    "name": "Advertising Impressions Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-population-variance",
+    "name": "Advertising Impressions Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-positive-count",
+    "name": "Advertising Impressions Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-quartiles",
+    "name": "Advertising Impressions Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-range",
+    "name": "Advertising Impressions Series Range",
+    "source": true
+  },
+  {
+    "slug": "advertising-impressions-series-zero-count",
+    "name": "Advertising Impressions Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "agent-master-template",
     "name": "Agent Master Template",
     "source": true
@@ -730,8 +780,108 @@
     "source": true
   },
   {
+    "slug": "api-latency-series-consecutive-deltas",
+    "name": "Api Latency Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-distinct-count",
+    "name": "Api Latency Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-mean-absolute-deviation",
+    "name": "Api Latency Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-median",
+    "name": "Api Latency Series Median",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-negative-count",
+    "name": "Api Latency Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-population-variance",
+    "name": "Api Latency Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-positive-count",
+    "name": "Api Latency Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-quartiles",
+    "name": "Api Latency Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-range",
+    "name": "Api Latency Series Range",
+    "source": true
+  },
+  {
+    "slug": "api-latency-series-zero-count",
+    "name": "Api Latency Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "api-pagination-audit",
     "name": "Api Pagination Audit",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-consecutive-deltas",
+    "name": "Appointment Duration Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-distinct-count",
+    "name": "Appointment Duration Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-mean-absolute-deviation",
+    "name": "Appointment Duration Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-median",
+    "name": "Appointment Duration Series Median",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-negative-count",
+    "name": "Appointment Duration Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-population-variance",
+    "name": "Appointment Duration Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-positive-count",
+    "name": "Appointment Duration Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-quartiles",
+    "name": "Appointment Duration Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-range",
+    "name": "Appointment Duration Series Range",
+    "source": true
+  },
+  {
+    "slug": "appointment-duration-series-zero-count",
+    "name": "Appointment Duration Series Zero Count",
     "source": true
   },
   {
@@ -1375,6 +1525,56 @@
     "source": true
   },
   {
+    "slug": "booking-value-series-consecutive-deltas",
+    "name": "Booking Value Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-distinct-count",
+    "name": "Booking Value Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-mean-absolute-deviation",
+    "name": "Booking Value Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-median",
+    "name": "Booking Value Series Median",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-negative-count",
+    "name": "Booking Value Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-population-variance",
+    "name": "Booking Value Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-positive-count",
+    "name": "Booking Value Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-quartiles",
+    "name": "Booking Value Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-range",
+    "name": "Booking Value Series Range",
+    "source": true
+  },
+  {
+    "slug": "booking-value-series-zero-count",
+    "name": "Booking Value Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "brand-name-gen",
     "name": "Brand Name Gen",
     "source": true
@@ -1457,6 +1657,56 @@
   {
     "slug": "bug-report-completeness",
     "name": "Bug Report Completeness",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-consecutive-deltas",
+    "name": "Build Duration Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-distinct-count",
+    "name": "Build Duration Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-mean-absolute-deviation",
+    "name": "Build Duration Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-median",
+    "name": "Build Duration Series Median",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-negative-count",
+    "name": "Build Duration Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-population-variance",
+    "name": "Build Duration Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-positive-count",
+    "name": "Build Duration Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-quartiles",
+    "name": "Build Duration Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-range",
+    "name": "Build Duration Series Range",
+    "source": true
+  },
+  {
+    "slug": "build-duration-series-zero-count",
+    "name": "Build Duration Series Zero Count",
     "source": true
   },
   {
@@ -1635,6 +1885,56 @@
     "source": true
   },
   {
+    "slug": "campaign-spend-series-consecutive-deltas",
+    "name": "Campaign Spend Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-distinct-count",
+    "name": "Campaign Spend Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-mean-absolute-deviation",
+    "name": "Campaign Spend Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-median",
+    "name": "Campaign Spend Series Median",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-negative-count",
+    "name": "Campaign Spend Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-population-variance",
+    "name": "Campaign Spend Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-positive-count",
+    "name": "Campaign Spend Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-quartiles",
+    "name": "Campaign Spend Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-range",
+    "name": "Campaign Spend Series Range",
+    "source": true
+  },
+  {
+    "slug": "campaign-spend-series-zero-count",
+    "name": "Campaign Spend Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "candidate-onboarding-audit",
     "name": "Candidate Onboarding Audit",
     "source": true
@@ -1707,6 +2007,56 @@
   {
     "slug": "clinic-schedule-coverage",
     "name": "Clinic Schedule Coverage",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-consecutive-deltas",
+    "name": "Clinic Wait Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-distinct-count",
+    "name": "Clinic Wait Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-mean-absolute-deviation",
+    "name": "Clinic Wait Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-median",
+    "name": "Clinic Wait Series Median",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-negative-count",
+    "name": "Clinic Wait Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-population-variance",
+    "name": "Clinic Wait Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-positive-count",
+    "name": "Clinic Wait Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-quartiles",
+    "name": "Clinic Wait Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-range",
+    "name": "Clinic Wait Series Range",
+    "source": true
+  },
+  {
+    "slug": "clinic-wait-series-zero-count",
+    "name": "Clinic Wait Series Zero Count",
     "source": true
   },
   {
@@ -2480,6 +2830,56 @@
     "source": true
   },
   {
+    "slug": "course-completion-series-consecutive-deltas",
+    "name": "Course Completion Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-distinct-count",
+    "name": "Course Completion Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-mean-absolute-deviation",
+    "name": "Course Completion Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-median",
+    "name": "Course Completion Series Median",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-negative-count",
+    "name": "Course Completion Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-population-variance",
+    "name": "Course Completion Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-positive-count",
+    "name": "Course Completion Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-quartiles",
+    "name": "Course Completion Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-range",
+    "name": "Course Completion Series Range",
+    "source": true
+  },
+  {
+    "slug": "course-completion-series-zero-count",
+    "name": "Course Completion Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "course-enrollment-reconcile-changed-values",
     "name": "Course Enrollment Reconcile Changed Values",
     "source": true
@@ -2542,6 +2942,56 @@
   {
     "slug": "cover-letter",
     "name": "Cover Letter",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-consecutive-deltas",
+    "name": "Cpu Usage Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-distinct-count",
+    "name": "Cpu Usage Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-mean-absolute-deviation",
+    "name": "Cpu Usage Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-median",
+    "name": "Cpu Usage Series Median",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-negative-count",
+    "name": "Cpu Usage Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-population-variance",
+    "name": "Cpu Usage Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-positive-count",
+    "name": "Cpu Usage Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-quartiles",
+    "name": "Cpu Usage Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-range",
+    "name": "Cpu Usage Series Range",
+    "source": true
+  },
+  {
+    "slug": "cpu-usage-series-zero-count",
+    "name": "Cpu Usage Series Zero Count",
     "source": true
   },
   {
@@ -2850,6 +3300,56 @@
     "source": true
   },
   {
+    "slug": "customer-wait-series-consecutive-deltas",
+    "name": "Customer Wait Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-distinct-count",
+    "name": "Customer Wait Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-mean-absolute-deviation",
+    "name": "Customer Wait Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-median",
+    "name": "Customer Wait Series Median",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-negative-count",
+    "name": "Customer Wait Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-population-variance",
+    "name": "Customer Wait Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-positive-count",
+    "name": "Customer Wait Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-quartiles",
+    "name": "Customer Wait Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-range",
+    "name": "Customer Wait Series Range",
+    "source": true
+  },
+  {
+    "slug": "customer-wait-series-zero-count",
+    "name": "Customer Wait Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "cyber-agent-840",
     "name": "Cyber Agent 840",
     "source": false
@@ -3145,6 +3645,56 @@
     "source": true
   },
   {
+    "slug": "database-latency-series-consecutive-deltas",
+    "name": "Database Latency Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-distinct-count",
+    "name": "Database Latency Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-mean-absolute-deviation",
+    "name": "Database Latency Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-median",
+    "name": "Database Latency Series Median",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-negative-count",
+    "name": "Database Latency Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-population-variance",
+    "name": "Database Latency Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-positive-count",
+    "name": "Database Latency Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-quartiles",
+    "name": "Database Latency Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-range",
+    "name": "Database Latency Series Range",
+    "source": true
+  },
+  {
+    "slug": "database-latency-series-zero-count",
+    "name": "Database Latency Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "database-migration-review",
     "name": "Database Migration Review",
     "source": true
@@ -3167,6 +3717,56 @@
   {
     "slug": "deferred-revenue-review",
     "name": "Deferred Revenue Review",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-consecutive-deltas",
+    "name": "Delivery Duration Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-distinct-count",
+    "name": "Delivery Duration Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-mean-absolute-deviation",
+    "name": "Delivery Duration Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-median",
+    "name": "Delivery Duration Series Median",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-negative-count",
+    "name": "Delivery Duration Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-population-variance",
+    "name": "Delivery Duration Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-positive-count",
+    "name": "Delivery Duration Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-quartiles",
+    "name": "Delivery Duration Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-range",
+    "name": "Delivery Duration Series Range",
+    "source": true
+  },
+  {
+    "slug": "delivery-duration-series-zero-count",
+    "name": "Delivery Duration Series Zero Count",
     "source": true
   },
   {
@@ -3482,6 +4082,56 @@
   {
     "slug": "domain-finder",
     "name": "Domain Finder",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-consecutive-deltas",
+    "name": "Donation Amount Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-distinct-count",
+    "name": "Donation Amount Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-mean-absolute-deviation",
+    "name": "Donation Amount Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-median",
+    "name": "Donation Amount Series Median",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-negative-count",
+    "name": "Donation Amount Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-population-variance",
+    "name": "Donation Amount Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-positive-count",
+    "name": "Donation Amount Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-quartiles",
+    "name": "Donation Amount Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-range",
+    "name": "Donation Amount Series Range",
+    "source": true
+  },
+  {
+    "slug": "donation-amount-series-zero-count",
+    "name": "Donation Amount Series Zero Count",
     "source": true
   },
   {
@@ -4060,6 +4710,56 @@
     "source": true
   },
   {
+    "slug": "email-delivery-series-consecutive-deltas",
+    "name": "Email Delivery Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-distinct-count",
+    "name": "Email Delivery Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-mean-absolute-deviation",
+    "name": "Email Delivery Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-median",
+    "name": "Email Delivery Series Median",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-negative-count",
+    "name": "Email Delivery Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-population-variance",
+    "name": "Email Delivery Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-positive-count",
+    "name": "Email Delivery Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-quartiles",
+    "name": "Email Delivery Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-range",
+    "name": "Email Delivery Series Range",
+    "source": true
+  },
+  {
+    "slug": "email-delivery-series-zero-count",
+    "name": "Email Delivery Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "email-personalizer",
     "name": "Email Personalizer",
     "source": true
@@ -4187,6 +4887,56 @@
   {
     "slug": "energy-efficiency-evidence",
     "name": "Energy Efficiency Evidence",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-consecutive-deltas",
+    "name": "Energy Usage Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-distinct-count",
+    "name": "Energy Usage Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-mean-absolute-deviation",
+    "name": "Energy Usage Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-median",
+    "name": "Energy Usage Series Median",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-negative-count",
+    "name": "Energy Usage Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-population-variance",
+    "name": "Energy Usage Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-positive-count",
+    "name": "Energy Usage Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-quartiles",
+    "name": "Energy Usage Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-range",
+    "name": "Energy Usage Series Range",
+    "source": true
+  },
+  {
+    "slug": "energy-usage-series-zero-count",
+    "name": "Energy Usage Series Zero Count",
     "source": true
   },
   {
@@ -4427,6 +5177,56 @@
   {
     "slug": "event-accessibility-plan",
     "name": "Event Accessibility Plan",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-consecutive-deltas",
+    "name": "Event Attendance Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-distinct-count",
+    "name": "Event Attendance Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-mean-absolute-deviation",
+    "name": "Event Attendance Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-median",
+    "name": "Event Attendance Series Median",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-negative-count",
+    "name": "Event Attendance Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-population-variance",
+    "name": "Event Attendance Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-positive-count",
+    "name": "Event Attendance Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-quartiles",
+    "name": "Event Attendance Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-range",
+    "name": "Event Attendance Series Range",
+    "source": true
+  },
+  {
+    "slug": "event-attendance-series-zero-count",
+    "name": "Event Attendance Series Zero Count",
     "source": true
   },
   {
@@ -4855,6 +5655,56 @@
     "source": true
   },
   {
+    "slug": "fleet-mileage-series-consecutive-deltas",
+    "name": "Fleet Mileage Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-distinct-count",
+    "name": "Fleet Mileage Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-mean-absolute-deviation",
+    "name": "Fleet Mileage Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-median",
+    "name": "Fleet Mileage Series Median",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-negative-count",
+    "name": "Fleet Mileage Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-population-variance",
+    "name": "Fleet Mileage Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-positive-count",
+    "name": "Fleet Mileage Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-quartiles",
+    "name": "Fleet Mileage Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-range",
+    "name": "Fleet Mileage Series Range",
+    "source": true
+  },
+  {
+    "slug": "fleet-mileage-series-zero-count",
+    "name": "Fleet Mileage Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "fleet-policy-text-date-inventory",
     "name": "Fleet Policy Text Date Inventory",
     "source": true
@@ -5192,6 +6042,56 @@
   {
     "slug": "fuel-reconcile-value-frequency",
     "name": "Fuel Reconcile Value Frequency",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-consecutive-deltas",
+    "name": "Fuel Usage Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-distinct-count",
+    "name": "Fuel Usage Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-mean-absolute-deviation",
+    "name": "Fuel Usage Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-median",
+    "name": "Fuel Usage Series Median",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-negative-count",
+    "name": "Fuel Usage Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-population-variance",
+    "name": "Fuel Usage Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-positive-count",
+    "name": "Fuel Usage Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-quartiles",
+    "name": "Fuel Usage Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-range",
+    "name": "Fuel Usage Series Range",
+    "source": true
+  },
+  {
+    "slug": "fuel-usage-series-zero-count",
+    "name": "Fuel Usage Series Zero Count",
     "source": true
   },
   {
@@ -5615,6 +6515,56 @@
     "source": true
   },
   {
+    "slug": "hotel-occupancy-series-consecutive-deltas",
+    "name": "Hotel Occupancy Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-distinct-count",
+    "name": "Hotel Occupancy Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-mean-absolute-deviation",
+    "name": "Hotel Occupancy Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-median",
+    "name": "Hotel Occupancy Series Median",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-negative-count",
+    "name": "Hotel Occupancy Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-population-variance",
+    "name": "Hotel Occupancy Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-positive-count",
+    "name": "Hotel Occupancy Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-quartiles",
+    "name": "Hotel Occupancy Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-range",
+    "name": "Hotel Occupancy Series Range",
+    "source": true
+  },
+  {
+    "slug": "hotel-occupancy-series-zero-count",
+    "name": "Hotel Occupancy Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "hotel-policy-text-date-inventory",
     "name": "Hotel Policy Text Date Inventory",
     "source": true
@@ -5917,6 +6867,56 @@
   {
     "slug": "incident-communications-review",
     "name": "Incident Communications Review",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-consecutive-deltas",
+    "name": "Incident Duration Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-distinct-count",
+    "name": "Incident Duration Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-mean-absolute-deviation",
+    "name": "Incident Duration Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-median",
+    "name": "Incident Duration Series Median",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-negative-count",
+    "name": "Incident Duration Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-population-variance",
+    "name": "Incident Duration Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-positive-count",
+    "name": "Incident Duration Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-quartiles",
+    "name": "Incident Duration Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-range",
+    "name": "Incident Duration Series Range",
+    "source": true
+  },
+  {
+    "slug": "incident-duration-series-zero-count",
+    "name": "Incident Duration Series Zero Count",
     "source": true
   },
   {
@@ -6270,6 +7270,56 @@
     "source": true
   },
   {
+    "slug": "inventory-age-series-consecutive-deltas",
+    "name": "Inventory Age Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-distinct-count",
+    "name": "Inventory Age Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-mean-absolute-deviation",
+    "name": "Inventory Age Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-median",
+    "name": "Inventory Age Series Median",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-negative-count",
+    "name": "Inventory Age Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-population-variance",
+    "name": "Inventory Age Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-positive-count",
+    "name": "Inventory Age Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-quartiles",
+    "name": "Inventory Age Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-range",
+    "name": "Inventory Age Series Range",
+    "source": true
+  },
+  {
+    "slug": "inventory-age-series-zero-count",
+    "name": "Inventory Age Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "inventory-csv-date-range",
     "name": "Inventory Csv Date Range",
     "source": true
@@ -6437,6 +7487,56 @@
   {
     "slug": "invoice-aging-review",
     "name": "Invoice Aging Review",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-consecutive-deltas",
+    "name": "Invoice Amount Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-distinct-count",
+    "name": "Invoice Amount Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-mean-absolute-deviation",
+    "name": "Invoice Amount Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-median",
+    "name": "Invoice Amount Series Median",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-negative-count",
+    "name": "Invoice Amount Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-population-variance",
+    "name": "Invoice Amount Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-positive-count",
+    "name": "Invoice Amount Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-quartiles",
+    "name": "Invoice Amount Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-range",
+    "name": "Invoice Amount Series Range",
+    "source": true
+  },
+  {
+    "slug": "invoice-amount-series-zero-count",
+    "name": "Invoice Amount Series Zero Count",
     "source": true
   },
   {
@@ -6935,6 +8035,56 @@
     "source": true
   },
   {
+    "slug": "library-loans-series-consecutive-deltas",
+    "name": "Library Loans Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-distinct-count",
+    "name": "Library Loans Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-mean-absolute-deviation",
+    "name": "Library Loans Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-median",
+    "name": "Library Loans Series Median",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-negative-count",
+    "name": "Library Loans Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-population-variance",
+    "name": "Library Loans Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-positive-count",
+    "name": "Library Loans Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-quartiles",
+    "name": "Library Loans Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-range",
+    "name": "Library Loans Series Range",
+    "source": true
+  },
+  {
+    "slug": "library-loans-series-zero-count",
+    "name": "Library Loans Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "library-policy-text-date-inventory",
     "name": "Library Policy Text Date Inventory",
     "source": true
@@ -7067,6 +8217,56 @@
   {
     "slug": "machine-maintenance-plan",
     "name": "Machine Maintenance Plan",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-consecutive-deltas",
+    "name": "Machine Temperature Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-distinct-count",
+    "name": "Machine Temperature Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-mean-absolute-deviation",
+    "name": "Machine Temperature Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-median",
+    "name": "Machine Temperature Series Median",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-negative-count",
+    "name": "Machine Temperature Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-population-variance",
+    "name": "Machine Temperature Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-positive-count",
+    "name": "Machine Temperature Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-quartiles",
+    "name": "Machine Temperature Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-range",
+    "name": "Machine Temperature Series Range",
+    "source": true
+  },
+  {
+    "slug": "machine-temperature-series-zero-count",
+    "name": "Machine Temperature Series Zero Count",
     "source": true
   },
   {
@@ -7237,6 +8437,56 @@
   {
     "slug": "manufacturing-date-sequence-check",
     "name": "Manufacturing Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-consecutive-deltas",
+    "name": "Manufacturing Defects Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-distinct-count",
+    "name": "Manufacturing Defects Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-mean-absolute-deviation",
+    "name": "Manufacturing Defects Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-median",
+    "name": "Manufacturing Defects Series Median",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-negative-count",
+    "name": "Manufacturing Defects Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-population-variance",
+    "name": "Manufacturing Defects Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-positive-count",
+    "name": "Manufacturing Defects Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-quartiles",
+    "name": "Manufacturing Defects Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-range",
+    "name": "Manufacturing Defects Series Range",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-defects-series-zero-count",
+    "name": "Manufacturing Defects Series Zero Count",
     "source": true
   },
   {
@@ -7575,6 +8825,56 @@
     "source": true
   },
   {
+    "slug": "memory-usage-series-consecutive-deltas",
+    "name": "Memory Usage Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-distinct-count",
+    "name": "Memory Usage Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-mean-absolute-deviation",
+    "name": "Memory Usage Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-median",
+    "name": "Memory Usage Series Median",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-negative-count",
+    "name": "Memory Usage Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-population-variance",
+    "name": "Memory Usage Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-positive-count",
+    "name": "Memory Usage Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-quartiles",
+    "name": "Memory Usage Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-range",
+    "name": "Memory Usage Series Range",
+    "source": true
+  },
+  {
+    "slug": "memory-usage-series-zero-count",
+    "name": "Memory Usage Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "meta-agent",
     "name": "Meta Agent",
     "source": false
@@ -7712,6 +9012,56 @@
   {
     "slug": "network-change-window-review",
     "name": "Network Change Window Review",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-consecutive-deltas",
+    "name": "Network Throughput Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-distinct-count",
+    "name": "Network Throughput Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-mean-absolute-deviation",
+    "name": "Network Throughput Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-median",
+    "name": "Network Throughput Series Median",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-negative-count",
+    "name": "Network Throughput Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-population-variance",
+    "name": "Network Throughput Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-positive-count",
+    "name": "Network Throughput Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-quartiles",
+    "name": "Network Throughput Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-range",
+    "name": "Network Throughput Series Range",
+    "source": true
+  },
+  {
+    "slug": "network-throughput-series-zero-count",
+    "name": "Network Throughput Series Zero Count",
     "source": true
   },
   {
@@ -8480,8 +9830,158 @@
     "source": true
   },
   {
+    "slug": "order-value-series-consecutive-deltas",
+    "name": "Order Value Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-distinct-count",
+    "name": "Order Value Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-mean-absolute-deviation",
+    "name": "Order Value Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-median",
+    "name": "Order Value Series Median",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-negative-count",
+    "name": "Order Value Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-population-variance",
+    "name": "Order Value Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-positive-count",
+    "name": "Order Value Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-quartiles",
+    "name": "Order Value Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-range",
+    "name": "Order Value Series Range",
+    "source": true
+  },
+  {
+    "slug": "order-value-series-zero-count",
+    "name": "Order Value Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-consecutive-deltas",
+    "name": "Packaging Cost Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-distinct-count",
+    "name": "Packaging Cost Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-mean-absolute-deviation",
+    "name": "Packaging Cost Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-median",
+    "name": "Packaging Cost Series Median",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-negative-count",
+    "name": "Packaging Cost Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-population-variance",
+    "name": "Packaging Cost Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-positive-count",
+    "name": "Packaging Cost Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-quartiles",
+    "name": "Packaging Cost Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-range",
+    "name": "Packaging Cost Series Range",
+    "source": true
+  },
+  {
+    "slug": "packaging-cost-series-zero-count",
+    "name": "Packaging Cost Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "packing-list-reconcile",
     "name": "Packing List Reconcile",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-consecutive-deltas",
+    "name": "Parcel Distance Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-distinct-count",
+    "name": "Parcel Distance Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-mean-absolute-deviation",
+    "name": "Parcel Distance Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-median",
+    "name": "Parcel Distance Series Median",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-negative-count",
+    "name": "Parcel Distance Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-population-variance",
+    "name": "Parcel Distance Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-positive-count",
+    "name": "Parcel Distance Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-quartiles",
+    "name": "Parcel Distance Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-range",
+    "name": "Parcel Distance Series Range",
+    "source": true
+  },
+  {
+    "slug": "parcel-distance-series-zero-count",
+    "name": "Parcel Distance Series Zero Count",
     "source": true
   },
   {
@@ -9305,6 +10805,56 @@
     "source": true
   },
   {
+    "slug": "production-output-series-consecutive-deltas",
+    "name": "Production Output Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-distinct-count",
+    "name": "Production Output Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-mean-absolute-deviation",
+    "name": "Production Output Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-median",
+    "name": "Production Output Series Median",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-negative-count",
+    "name": "Production Output Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-population-variance",
+    "name": "Production Output Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-positive-count",
+    "name": "Production Output Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-quartiles",
+    "name": "Production Output Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-range",
+    "name": "Production Output Series Range",
+    "source": true
+  },
+  {
+    "slug": "production-output-series-zero-count",
+    "name": "Production Output Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "production-run-csv-date-range",
     "name": "Production Run Csv Date Range",
     "source": true
@@ -9407,6 +10957,56 @@
   {
     "slug": "project-charter-text-word-count",
     "name": "Project Charter Text Word Count",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-consecutive-deltas",
+    "name": "Project Hours Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-distinct-count",
+    "name": "Project Hours Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-mean-absolute-deviation",
+    "name": "Project Hours Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-median",
+    "name": "Project Hours Series Median",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-negative-count",
+    "name": "Project Hours Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-population-variance",
+    "name": "Project Hours Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-positive-count",
+    "name": "Project Hours Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-quartiles",
+    "name": "Project Hours Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-range",
+    "name": "Project Hours Series Range",
+    "source": true
+  },
+  {
+    "slug": "project-hours-series-zero-count",
+    "name": "Project Hours Series Zero Count",
     "source": true
   },
   {
@@ -10005,6 +11605,56 @@
     "source": true
   },
   {
+    "slug": "purchase-cost-series-consecutive-deltas",
+    "name": "Purchase Cost Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-distinct-count",
+    "name": "Purchase Cost Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-mean-absolute-deviation",
+    "name": "Purchase Cost Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-median",
+    "name": "Purchase Cost Series Median",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-negative-count",
+    "name": "Purchase Cost Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-population-variance",
+    "name": "Purchase Cost Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-positive-count",
+    "name": "Purchase Cost Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-quartiles",
+    "name": "Purchase Cost Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-range",
+    "name": "Purchase Cost Series Range",
+    "source": true
+  },
+  {
+    "slug": "purchase-cost-series-zero-count",
+    "name": "Purchase Cost Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "purchase-order-csv-date-range",
     "name": "Purchase Order Csv Date Range",
     "source": true
@@ -10365,6 +12015,56 @@
     "source": true
   },
   {
+    "slug": "queue-depth-series-consecutive-deltas",
+    "name": "Queue Depth Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-distinct-count",
+    "name": "Queue Depth Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-mean-absolute-deviation",
+    "name": "Queue Depth Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-median",
+    "name": "Queue Depth Series Median",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-negative-count",
+    "name": "Queue Depth Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-population-variance",
+    "name": "Queue Depth Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-positive-count",
+    "name": "Queue Depth Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-quartiles",
+    "name": "Queue Depth Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-range",
+    "name": "Queue Depth Series Range",
+    "source": true
+  },
+  {
+    "slug": "queue-depth-series-zero-count",
+    "name": "Queue Depth Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "quick-ratio-calculator",
     "name": "Quick Ratio Calculator",
     "source": true
@@ -10412,6 +12112,56 @@
   {
     "slug": "reference-list-consistency",
     "name": "Reference List Consistency",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-consecutive-deltas",
+    "name": "Refund Amount Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-distinct-count",
+    "name": "Refund Amount Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-mean-absolute-deviation",
+    "name": "Refund Amount Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-median",
+    "name": "Refund Amount Series Median",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-negative-count",
+    "name": "Refund Amount Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-population-variance",
+    "name": "Refund Amount Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-positive-count",
+    "name": "Refund Amount Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-quartiles",
+    "name": "Refund Amount Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-range",
+    "name": "Refund Amount Series Range",
+    "source": true
+  },
+  {
+    "slug": "refund-amount-series-zero-count",
+    "name": "Refund Amount Series Zero Count",
     "source": true
   },
   {
@@ -11075,6 +12825,56 @@
     "source": true
   },
   {
+    "slug": "retail-footfall-series-consecutive-deltas",
+    "name": "Retail Footfall Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-distinct-count",
+    "name": "Retail Footfall Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-mean-absolute-deviation",
+    "name": "Retail Footfall Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-median",
+    "name": "Retail Footfall Series Median",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-negative-count",
+    "name": "Retail Footfall Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-population-variance",
+    "name": "Retail Footfall Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-positive-count",
+    "name": "Retail Footfall Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-quartiles",
+    "name": "Retail Footfall Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-range",
+    "name": "Retail Footfall Series Range",
+    "source": true
+  },
+  {
+    "slug": "retail-footfall-series-zero-count",
+    "name": "Retail Footfall Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "retail-planogram-review",
     "name": "Retail Planogram Review",
     "source": true
@@ -11595,6 +13395,56 @@
     "source": true
   },
   {
+    "slug": "service-requests-series-consecutive-deltas",
+    "name": "Service Requests Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-distinct-count",
+    "name": "Service Requests Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-mean-absolute-deviation",
+    "name": "Service Requests Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-median",
+    "name": "Service Requests Series Median",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-negative-count",
+    "name": "Service Requests Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-population-variance",
+    "name": "Service Requests Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-positive-count",
+    "name": "Service Requests Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-quartiles",
+    "name": "Service Requests Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-range",
+    "name": "Service Requests Series Range",
+    "source": true
+  },
+  {
+    "slug": "service-requests-series-zero-count",
+    "name": "Service Requests Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "shelf-label-review",
     "name": "Shelf Label Review",
     "source": true
@@ -11702,6 +13552,56 @@
   {
     "slug": "shipment-reconcile-value-frequency",
     "name": "Shipment Reconcile Value Frequency",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-consecutive-deltas",
+    "name": "Shipment Weight Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-distinct-count",
+    "name": "Shipment Weight Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-mean-absolute-deviation",
+    "name": "Shipment Weight Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-median",
+    "name": "Shipment Weight Series Median",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-negative-count",
+    "name": "Shipment Weight Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-population-variance",
+    "name": "Shipment Weight Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-positive-count",
+    "name": "Shipment Weight Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-quartiles",
+    "name": "Shipment Weight Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-range",
+    "name": "Shipment Weight Series Range",
+    "source": true
+  },
+  {
+    "slug": "shipment-weight-series-zero-count",
+    "name": "Shipment Weight Series Zero Count",
     "source": true
   },
   {
@@ -12125,6 +14025,56 @@
     "source": true
   },
   {
+    "slug": "storage-usage-series-consecutive-deltas",
+    "name": "Storage Usage Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-distinct-count",
+    "name": "Storage Usage Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-mean-absolute-deviation",
+    "name": "Storage Usage Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-median",
+    "name": "Storage Usage Series Median",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-negative-count",
+    "name": "Storage Usage Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-population-variance",
+    "name": "Storage Usage Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-positive-count",
+    "name": "Storage Usage Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-quartiles",
+    "name": "Storage Usage Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-range",
+    "name": "Storage Usage Series Range",
+    "source": true
+  },
+  {
+    "slug": "storage-usage-series-zero-count",
+    "name": "Storage Usage Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "store-closing-checklist",
     "name": "Store Closing Checklist",
     "source": true
@@ -12132,6 +14082,56 @@
   {
     "slug": "store-opening-checklist",
     "name": "Store Opening Checklist",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-consecutive-deltas",
+    "name": "Store Sales Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-distinct-count",
+    "name": "Store Sales Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-mean-absolute-deviation",
+    "name": "Store Sales Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-median",
+    "name": "Store Sales Series Median",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-negative-count",
+    "name": "Store Sales Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-population-variance",
+    "name": "Store Sales Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-positive-count",
+    "name": "Store Sales Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-quartiles",
+    "name": "Store Sales Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-range",
+    "name": "Store Sales Series Range",
+    "source": true
+  },
+  {
+    "slug": "store-sales-series-zero-count",
+    "name": "Store Sales Series Zero Count",
     "source": true
   },
   {
@@ -12315,6 +14315,56 @@
     "source": true
   },
   {
+    "slug": "subscription-revenue-series-consecutive-deltas",
+    "name": "Subscription Revenue Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-distinct-count",
+    "name": "Subscription Revenue Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-mean-absolute-deviation",
+    "name": "Subscription Revenue Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-median",
+    "name": "Subscription Revenue Series Median",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-negative-count",
+    "name": "Subscription Revenue Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-population-variance",
+    "name": "Subscription Revenue Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-positive-count",
+    "name": "Subscription Revenue Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-quartiles",
+    "name": "Subscription Revenue Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-range",
+    "name": "Subscription Revenue Series Range",
+    "source": true
+  },
+  {
+    "slug": "subscription-revenue-series-zero-count",
+    "name": "Subscription Revenue Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "subtitle-translator",
     "name": "Subtitle Translator",
     "source": true
@@ -12377,6 +14427,56 @@
   {
     "slug": "supplier-delivery-csv-zero-values",
     "name": "Supplier Delivery Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-consecutive-deltas",
+    "name": "Supplier Delivery Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-distinct-count",
+    "name": "Supplier Delivery Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-mean-absolute-deviation",
+    "name": "Supplier Delivery Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-median",
+    "name": "Supplier Delivery Series Median",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-negative-count",
+    "name": "Supplier Delivery Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-population-variance",
+    "name": "Supplier Delivery Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-positive-count",
+    "name": "Supplier Delivery Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-quartiles",
+    "name": "Supplier Delivery Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-range",
+    "name": "Supplier Delivery Series Range",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-series-zero-count",
+    "name": "Supplier Delivery Series Zero Count",
     "source": true
   },
   {
@@ -12605,6 +14705,56 @@
     "source": true
   },
   {
+    "slug": "support-resolution-series-consecutive-deltas",
+    "name": "Support Resolution Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-distinct-count",
+    "name": "Support Resolution Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-mean-absolute-deviation",
+    "name": "Support Resolution Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-median",
+    "name": "Support Resolution Series Median",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-negative-count",
+    "name": "Support Resolution Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-population-variance",
+    "name": "Support Resolution Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-positive-count",
+    "name": "Support Resolution Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-quartiles",
+    "name": "Support Resolution Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-range",
+    "name": "Support Resolution Series Range",
+    "source": true
+  },
+  {
+    "slug": "support-resolution-series-zero-count",
+    "name": "Support Resolution Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "support-ticket-csv-date-range",
     "name": "Support Ticket Csv Date Range",
     "source": true
@@ -12717,6 +14867,56 @@
   {
     "slug": "survey-question-bias-review",
     "name": "Survey Question Bias Review",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-consecutive-deltas",
+    "name": "Survey Score Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-distinct-count",
+    "name": "Survey Score Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-mean-absolute-deviation",
+    "name": "Survey Score Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-median",
+    "name": "Survey Score Series Median",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-negative-count",
+    "name": "Survey Score Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-population-variance",
+    "name": "Survey Score Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-positive-count",
+    "name": "Survey Score Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-quartiles",
+    "name": "Survey Score Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-range",
+    "name": "Survey Score Series Range",
+    "source": true
+  },
+  {
+    "slug": "survey-score-series-zero-count",
+    "name": "Survey Score Series Zero Count",
     "source": true
   },
   {
@@ -12910,6 +15110,56 @@
     "source": false
   },
   {
+    "slug": "task-duration-series-consecutive-deltas",
+    "name": "Task Duration Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-distinct-count",
+    "name": "Task Duration Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-mean-absolute-deviation",
+    "name": "Task Duration Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-median",
+    "name": "Task Duration Series Median",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-negative-count",
+    "name": "Task Duration Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-population-variance",
+    "name": "Task Duration Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-positive-count",
+    "name": "Task Duration Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-quartiles",
+    "name": "Task Duration Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-range",
+    "name": "Task Duration Series Range",
+    "source": true
+  },
+  {
+    "slug": "task-duration-series-zero-count",
+    "name": "Task Duration Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "tax-assistant",
     "name": "Tax Assistant",
     "source": true
@@ -13022,6 +15272,56 @@
   {
     "slug": "test-data-boundary-review",
     "name": "Test Data Boundary Review",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-consecutive-deltas",
+    "name": "Test Duration Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-distinct-count",
+    "name": "Test Duration Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-mean-absolute-deviation",
+    "name": "Test Duration Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-median",
+    "name": "Test Duration Series Median",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-negative-count",
+    "name": "Test Duration Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-population-variance",
+    "name": "Test Duration Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-positive-count",
+    "name": "Test Duration Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-quartiles",
+    "name": "Test Duration Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-range",
+    "name": "Test Duration Series Range",
+    "source": true
+  },
+  {
+    "slug": "test-duration-series-zero-count",
+    "name": "Test Duration Series Zero Count",
     "source": true
   },
   {
@@ -13392,6 +15692,56 @@
   {
     "slug": "training-reconcile-value-frequency",
     "name": "Training Reconcile Value Frequency",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-consecutive-deltas",
+    "name": "Training Score Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-distinct-count",
+    "name": "Training Score Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-mean-absolute-deviation",
+    "name": "Training Score Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-median",
+    "name": "Training Score Series Median",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-negative-count",
+    "name": "Training Score Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-population-variance",
+    "name": "Training Score Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-positive-count",
+    "name": "Training Score Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-quartiles",
+    "name": "Training Score Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-range",
+    "name": "Training Score Series Range",
+    "source": true
+  },
+  {
+    "slug": "training-score-series-zero-count",
+    "name": "Training Score Series Zero Count",
     "source": true
   },
   {
@@ -14580,6 +16930,56 @@
     "source": true
   },
   {
+    "slug": "warehouse-stock-series-consecutive-deltas",
+    "name": "Warehouse Stock Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-distinct-count",
+    "name": "Warehouse Stock Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-mean-absolute-deviation",
+    "name": "Warehouse Stock Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-median",
+    "name": "Warehouse Stock Series Median",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-negative-count",
+    "name": "Warehouse Stock Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-population-variance",
+    "name": "Warehouse Stock Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-positive-count",
+    "name": "Warehouse Stock Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-quartiles",
+    "name": "Warehouse Stock Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-range",
+    "name": "Warehouse Stock Series Range",
+    "source": true
+  },
+  {
+    "slug": "warehouse-stock-series-zero-count",
+    "name": "Warehouse Stock Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "warehouse-transfer-csv-date-range",
     "name": "Warehouse Transfer Csv Date Range",
     "source": true
@@ -14655,6 +17055,56 @@
     "source": true
   },
   {
+    "slug": "water-usage-series-consecutive-deltas",
+    "name": "Water Usage Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-distinct-count",
+    "name": "Water Usage Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-mean-absolute-deviation",
+    "name": "Water Usage Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-median",
+    "name": "Water Usage Series Median",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-negative-count",
+    "name": "Water Usage Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-population-variance",
+    "name": "Water Usage Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-positive-count",
+    "name": "Water Usage Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-quartiles",
+    "name": "Water Usage Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-range",
+    "name": "Water Usage Series Range",
+    "source": true
+  },
+  {
+    "slug": "water-usage-series-zero-count",
+    "name": "Water Usage Series Zero Count",
+    "source": true
+  },
+  {
     "slug": "web-researcher",
     "name": "Web Researcher",
     "source": true
@@ -14717,6 +17167,56 @@
   {
     "slug": "website-event-csv-zero-values",
     "name": "Website Event Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-consecutive-deltas",
+    "name": "Website Latency Series Consecutive Deltas",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-distinct-count",
+    "name": "Website Latency Series Distinct Count",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-mean-absolute-deviation",
+    "name": "Website Latency Series Mean Absolute Deviation",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-median",
+    "name": "Website Latency Series Median",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-negative-count",
+    "name": "Website Latency Series Negative Count",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-population-variance",
+    "name": "Website Latency Series Population Variance",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-positive-count",
+    "name": "Website Latency Series Positive Count",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-quartiles",
+    "name": "Website Latency Series Quartiles",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-range",
+    "name": "Website Latency Series Range",
+    "source": true
+  },
+  {
+    "slug": "website-latency-series-zero-count",
+    "name": "Website Latency Series Zero Count",
     "source": true
   },
   {

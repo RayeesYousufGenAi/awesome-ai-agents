@@ -1,0 +1,5 @@
+# Email Delivery Series Negative Count
+
+Curated by Rayees Yousuf. Calculates negative-count on email-delivery observations locally. Enter comma-separated numbers in their original order. Optional AI interpretation requires explicit action.
+
+Run from repository root: `streamlit run agents/email-delivery-series-negative-count/app.py`.

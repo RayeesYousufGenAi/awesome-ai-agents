@@ -1,0 +1,5 @@
+# Order Value Series Positive Count
+
+Curated by Rayees Yousuf. Calculates positive-count on order-value observations locally. Enter comma-separated numbers in their original order. Optional AI interpretation requires explicit action.
+
+Run from repository root: `streamlit run agents/order-value-series-positive-count/app.py`.
