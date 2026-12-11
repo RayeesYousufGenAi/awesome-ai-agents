@@ -1,0 +1,7 @@
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+from agent_runtime.text_checks_ui import launch
+SPEC = {"name":"Construction Report Text Number Inventory","category":"Document text analytics","mode":"number-inventory","keywords":["site","progress","issue"],"task":"Analyze supplied construction-report text. Extract numeric tokens without interpreting their meaning. Domain context: site, progress, issue. Interpret computed evidence only; do not infer legal compliance or factual accuracy.","example":"# Sample construction-report\nsite: example\nDate: 2026-01-01\nTODO: review"}
+if __name__ == "__main__":
+    launch(SPEC)

@@ -80,6 +80,56 @@
     "source": true
   },
   {
+    "slug": "accessibility-report-text-date-inventory",
+    "name": "Accessibility Report Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-duplicate-lines",
+    "name": "Accessibility Report Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-heading-inventory",
+    "name": "Accessibility Report Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-keyword-coverage",
+    "name": "Accessibility Report Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-line-length-summary",
+    "name": "Accessibility Report Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-long-lines",
+    "name": "Accessibility Report Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-number-inventory",
+    "name": "Accessibility Report Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-placeholder-screen",
+    "name": "Accessibility Report Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-term-frequency",
+    "name": "Accessibility Report Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "accessibility-report-text-word-count",
+    "name": "Accessibility Report Text Word Count",
+    "source": true
+  },
+  {
     "slug": "accounts-payable-approval-evidence-check",
     "name": "Accounts Payable Approval Evidence Check",
     "source": true
@@ -420,6 +470,56 @@
     "source": true
   },
   {
+    "slug": "api-documentation-text-date-inventory",
+    "name": "Api Documentation Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-duplicate-lines",
+    "name": "Api Documentation Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-heading-inventory",
+    "name": "Api Documentation Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-keyword-coverage",
+    "name": "Api Documentation Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-line-length-summary",
+    "name": "Api Documentation Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-long-lines",
+    "name": "Api Documentation Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-number-inventory",
+    "name": "Api Documentation Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-placeholder-screen",
+    "name": "Api Documentation Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-term-frequency",
+    "name": "Api Documentation Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "api-documentation-text-word-count",
+    "name": "Api Documentation Text Word Count",
+    "source": true
+  },
+  {
     "slug": "api-endpoint-json-duplicate-ids",
     "name": "Api Endpoint Json Duplicate Ids",
     "source": true
@@ -745,6 +845,56 @@
     "source": true
   },
   {
+    "slug": "audit-report-text-date-inventory",
+    "name": "Audit Report Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-duplicate-lines",
+    "name": "Audit Report Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-heading-inventory",
+    "name": "Audit Report Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-keyword-coverage",
+    "name": "Audit Report Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-line-length-summary",
+    "name": "Audit Report Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-long-lines",
+    "name": "Audit Report Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-number-inventory",
+    "name": "Audit Report Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-placeholder-screen",
+    "name": "Audit Report Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-term-frequency",
+    "name": "Audit Report Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "audit-report-text-word-count",
+    "name": "Audit Report Text Word Count",
+    "source": true
+  },
+  {
     "slug": "aura-analyzer",
     "name": "Aura Analyzer",
     "source": false
@@ -995,6 +1145,56 @@
     "source": true
   },
   {
+    "slug": "budget-narrative-text-date-inventory",
+    "name": "Budget Narrative Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-duplicate-lines",
+    "name": "Budget Narrative Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-heading-inventory",
+    "name": "Budget Narrative Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-keyword-coverage",
+    "name": "Budget Narrative Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-line-length-summary",
+    "name": "Budget Narrative Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-long-lines",
+    "name": "Budget Narrative Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-number-inventory",
+    "name": "Budget Narrative Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-placeholder-screen",
+    "name": "Budget Narrative Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-term-frequency",
+    "name": "Budget Narrative Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "budget-narrative-text-word-count",
+    "name": "Budget Narrative Text Word Count",
+    "source": true
+  },
+  {
     "slug": "budget-transfer-review",
     "name": "Budget Transfer Review",
     "source": true
@@ -1022,6 +1222,51 @@
   {
     "slug": "business-continuity-gap",
     "name": "Business Continuity Gap",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-date-inventory",
+    "name": "Business Continuity Plan Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-duplicate-lines",
+    "name": "Business Continuity Plan Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-heading-inventory",
+    "name": "Business Continuity Plan Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-keyword-coverage",
+    "name": "Business Continuity Plan Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-long-lines",
+    "name": "Business Continuity Plan Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-number-inventory",
+    "name": "Business Continuity Plan Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-placeholder-screen",
+    "name": "Business Continuity Plan Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-term-frequency",
+    "name": "Business Continuity Plan Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-plan-text-word-count",
+    "name": "Business Continuity Plan Text Word Count",
     "source": true
   },
   {
@@ -1345,6 +1590,56 @@
     "source": true
   },
   {
+    "slug": "community-guideline-text-date-inventory",
+    "name": "Community Guideline Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-duplicate-lines",
+    "name": "Community Guideline Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-heading-inventory",
+    "name": "Community Guideline Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-keyword-coverage",
+    "name": "Community Guideline Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-line-length-summary",
+    "name": "Community Guideline Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-long-lines",
+    "name": "Community Guideline Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-number-inventory",
+    "name": "Community Guideline Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-placeholder-screen",
+    "name": "Community Guideline Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-term-frequency",
+    "name": "Community Guideline Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "community-guideline-text-word-count",
+    "name": "Community Guideline Text Word Count",
+    "source": true
+  },
+  {
     "slug": "competitor-monitor",
     "name": "Competitor Monitor",
     "source": true
@@ -1402,6 +1697,56 @@
   {
     "slug": "construction-reference-reconciliation",
     "name": "Construction Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-date-inventory",
+    "name": "Construction Report Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-duplicate-lines",
+    "name": "Construction Report Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-heading-inventory",
+    "name": "Construction Report Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-keyword-coverage",
+    "name": "Construction Report Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-line-length-summary",
+    "name": "Construction Report Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-long-lines",
+    "name": "Construction Report Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-number-inventory",
+    "name": "Construction Report Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-placeholder-screen",
+    "name": "Construction Report Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-term-frequency",
+    "name": "Construction Report Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "construction-report-text-word-count",
+    "name": "Construction Report Text Word Count",
     "source": true
   },
   {
@@ -1790,6 +2135,56 @@
     "source": true
   },
   {
+    "slug": "customer-email-text-date-inventory",
+    "name": "Customer Email Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-duplicate-lines",
+    "name": "Customer Email Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-heading-inventory",
+    "name": "Customer Email Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-keyword-coverage",
+    "name": "Customer Email Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-line-length-summary",
+    "name": "Customer Email Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-long-lines",
+    "name": "Customer Email Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-number-inventory",
+    "name": "Customer Email Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-placeholder-screen",
+    "name": "Customer Email Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-term-frequency",
+    "name": "Customer Email Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "customer-email-text-word-count",
+    "name": "Customer Email Text Word Count",
+    "source": true
+  },
+  {
     "slug": "customer-escalation-brief",
     "name": "Customer Escalation Brief",
     "source": true
@@ -2070,6 +2465,56 @@
     "source": true
   },
   {
+    "slug": "data-dictionary-text-date-inventory",
+    "name": "Data Dictionary Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-duplicate-lines",
+    "name": "Data Dictionary Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-heading-inventory",
+    "name": "Data Dictionary Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-keyword-coverage",
+    "name": "Data Dictionary Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-line-length-summary",
+    "name": "Data Dictionary Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-long-lines",
+    "name": "Data Dictionary Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-number-inventory",
+    "name": "Data Dictionary Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-placeholder-screen",
+    "name": "Data Dictionary Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-term-frequency",
+    "name": "Data Dictionary Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "data-dictionary-text-word-count",
+    "name": "Data Dictionary Text Word Count",
+    "source": true
+  },
+  {
     "slug": "data-export-scope-review",
     "name": "Data Export Scope Review",
     "source": true
@@ -2290,8 +2735,108 @@
     "source": true
   },
   {
+    "slug": "deployment-runbook-text-date-inventory",
+    "name": "Deployment Runbook Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-duplicate-lines",
+    "name": "Deployment Runbook Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-heading-inventory",
+    "name": "Deployment Runbook Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-keyword-coverage",
+    "name": "Deployment Runbook Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-line-length-summary",
+    "name": "Deployment Runbook Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-long-lines",
+    "name": "Deployment Runbook Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-number-inventory",
+    "name": "Deployment Runbook Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-placeholder-screen",
+    "name": "Deployment Runbook Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-term-frequency",
+    "name": "Deployment Runbook Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "deployment-runbook-text-word-count",
+    "name": "Deployment Runbook Text Word Count",
+    "source": true
+  },
+  {
     "slug": "deployment-success-rate",
     "name": "Deployment Success Rate",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-date-inventory",
+    "name": "Design Brief Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-duplicate-lines",
+    "name": "Design Brief Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-heading-inventory",
+    "name": "Design Brief Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-keyword-coverage",
+    "name": "Design Brief Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-line-length-summary",
+    "name": "Design Brief Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-long-lines",
+    "name": "Design Brief Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-number-inventory",
+    "name": "Design Brief Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-placeholder-screen",
+    "name": "Design Brief Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-term-frequency",
+    "name": "Design Brief Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "design-brief-text-word-count",
+    "name": "Design Brief Text Word Count",
     "source": true
   },
   {
@@ -2442,6 +2987,56 @@
   {
     "slug": "donor-record-json-unknown-keys",
     "name": "Donor Record Json Unknown Keys",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-date-inventory",
+    "name": "Donor Update Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-duplicate-lines",
+    "name": "Donor Update Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-heading-inventory",
+    "name": "Donor Update Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-keyword-coverage",
+    "name": "Donor Update Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-line-length-summary",
+    "name": "Donor Update Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-long-lines",
+    "name": "Donor Update Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-number-inventory",
+    "name": "Donor Update Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-placeholder-screen",
+    "name": "Donor Update Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-term-frequency",
+    "name": "Donor Update Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "donor-update-text-word-count",
+    "name": "Donor Update Text Word Count",
     "source": true
   },
   {
@@ -2627,6 +3222,56 @@
   {
     "slug": "ecommerce-status-consistency-check",
     "name": "Ecommerce Status Consistency Check",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-date-inventory",
+    "name": "Editorial Brief Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-duplicate-lines",
+    "name": "Editorial Brief Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-heading-inventory",
+    "name": "Editorial Brief Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-keyword-coverage",
+    "name": "Editorial Brief Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-line-length-summary",
+    "name": "Editorial Brief Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-long-lines",
+    "name": "Editorial Brief Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-number-inventory",
+    "name": "Editorial Brief Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-placeholder-screen",
+    "name": "Editorial Brief Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-term-frequency",
+    "name": "Editorial Brief Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "editorial-brief-text-word-count",
+    "name": "Editorial Brief Text Word Count",
     "source": true
   },
   {
@@ -2920,6 +3565,56 @@
     "source": true
   },
   {
+    "slug": "environmental-report-text-date-inventory",
+    "name": "Environmental Report Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-duplicate-lines",
+    "name": "Environmental Report Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-heading-inventory",
+    "name": "Environmental Report Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-keyword-coverage",
+    "name": "Environmental Report Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-line-length-summary",
+    "name": "Environmental Report Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-long-lines",
+    "name": "Environmental Report Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-number-inventory",
+    "name": "Environmental Report Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-placeholder-screen",
+    "name": "Environmental Report Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-term-frequency",
+    "name": "Environmental Report Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "environmental-report-text-word-count",
+    "name": "Environmental Report Text Word Count",
+    "source": true
+  },
+  {
     "slug": "equipment-calibration-register",
     "name": "Equipment Calibration Register",
     "source": true
@@ -2982,6 +3677,56 @@
   {
     "slug": "event-accessibility-plan",
     "name": "Event Accessibility Plan",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-date-inventory",
+    "name": "Event Plan Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-duplicate-lines",
+    "name": "Event Plan Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-heading-inventory",
+    "name": "Event Plan Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-keyword-coverage",
+    "name": "Event Plan Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-line-length-summary",
+    "name": "Event Plan Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-long-lines",
+    "name": "Event Plan Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-number-inventory",
+    "name": "Event Plan Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-placeholder-screen",
+    "name": "Event Plan Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-term-frequency",
+    "name": "Event Plan Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "event-plan-text-word-count",
+    "name": "Event Plan Text Word Count",
     "source": true
   },
   {
@@ -3185,6 +3930,56 @@
     "source": true
   },
   {
+    "slug": "financial-commentary-text-date-inventory",
+    "name": "Financial Commentary Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-duplicate-lines",
+    "name": "Financial Commentary Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-heading-inventory",
+    "name": "Financial Commentary Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-keyword-coverage",
+    "name": "Financial Commentary Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-line-length-summary",
+    "name": "Financial Commentary Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-long-lines",
+    "name": "Financial Commentary Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-number-inventory",
+    "name": "Financial Commentary Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-placeholder-screen",
+    "name": "Financial Commentary Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-term-frequency",
+    "name": "Financial Commentary Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "financial-commentary-text-word-count",
+    "name": "Financial Commentary Text Word Count",
+    "source": true
+  },
+  {
     "slug": "financial-period-cutoff-review",
     "name": "Financial Period Cutoff Review",
     "source": true
@@ -3207,6 +4002,56 @@
   {
     "slug": "flashcard-gen",
     "name": "Flashcard Gen",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-date-inventory",
+    "name": "Fleet Policy Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-duplicate-lines",
+    "name": "Fleet Policy Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-heading-inventory",
+    "name": "Fleet Policy Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-keyword-coverage",
+    "name": "Fleet Policy Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-line-length-summary",
+    "name": "Fleet Policy Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-long-lines",
+    "name": "Fleet Policy Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-number-inventory",
+    "name": "Fleet Policy Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-placeholder-screen",
+    "name": "Fleet Policy Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-term-frequency",
+    "name": "Fleet Policy Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "fleet-policy-text-word-count",
+    "name": "Fleet Policy Text Word Count",
     "source": true
   },
   {
@@ -3475,6 +4320,56 @@
     "source": true
   },
   {
+    "slug": "grant-proposal-text-date-inventory",
+    "name": "Grant Proposal Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-duplicate-lines",
+    "name": "Grant Proposal Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-heading-inventory",
+    "name": "Grant Proposal Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-keyword-coverage",
+    "name": "Grant Proposal Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-line-length-summary",
+    "name": "Grant Proposal Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-long-lines",
+    "name": "Grant Proposal Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-number-inventory",
+    "name": "Grant Proposal Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-placeholder-screen",
+    "name": "Grant Proposal Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-term-frequency",
+    "name": "Grant Proposal Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "grant-proposal-text-word-count",
+    "name": "Grant Proposal Text Word Count",
+    "source": true
+  },
+  {
     "slug": "grant-record-json-duplicate-ids",
     "name": "Grant Record Json Duplicate Ids",
     "source": true
@@ -3667,6 +4562,56 @@
   {
     "slug": "hotel-booking-csv-zero-values",
     "name": "Hotel Booking Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-date-inventory",
+    "name": "Hotel Policy Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-duplicate-lines",
+    "name": "Hotel Policy Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-heading-inventory",
+    "name": "Hotel Policy Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-keyword-coverage",
+    "name": "Hotel Policy Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-line-length-summary",
+    "name": "Hotel Policy Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-long-lines",
+    "name": "Hotel Policy Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-number-inventory",
+    "name": "Hotel Policy Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-placeholder-screen",
+    "name": "Hotel Policy Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-term-frequency",
+    "name": "Hotel Policy Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "hotel-policy-text-word-count",
+    "name": "Hotel Policy Text Word Count",
     "source": true
   },
   {
@@ -3985,6 +4930,56 @@
     "source": true
   },
   {
+    "slug": "incident-report-text-date-inventory",
+    "name": "Incident Report Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-duplicate-lines",
+    "name": "Incident Report Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-heading-inventory",
+    "name": "Incident Report Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-keyword-coverage",
+    "name": "Incident Report Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-line-length-summary",
+    "name": "Incident Report Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-long-lines",
+    "name": "Incident Report Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-number-inventory",
+    "name": "Incident Report Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-placeholder-screen",
+    "name": "Incident Report Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-term-frequency",
+    "name": "Incident Report Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "incident-report-text-word-count",
+    "name": "Incident Report Text Word Count",
+    "source": true
+  },
+  {
     "slug": "index-term-review",
     "name": "Index Term Review",
     "source": true
@@ -4062,6 +5057,56 @@
   {
     "slug": "insurance-coverage-gap",
     "name": "Insurance Coverage Gap",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-date-inventory",
+    "name": "Insurance Notice Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-duplicate-lines",
+    "name": "Insurance Notice Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-heading-inventory",
+    "name": "Insurance Notice Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-keyword-coverage",
+    "name": "Insurance Notice Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-line-length-summary",
+    "name": "Insurance Notice Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-long-lines",
+    "name": "Insurance Notice Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-number-inventory",
+    "name": "Insurance Notice Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-placeholder-screen",
+    "name": "Insurance Notice Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-term-frequency",
+    "name": "Insurance Notice Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "insurance-notice-text-word-count",
+    "name": "Insurance Notice Text Word Count",
     "source": true
   },
   {
@@ -4315,6 +5360,56 @@
     "source": true
   },
   {
+    "slug": "job-description-text-date-inventory",
+    "name": "Job Description Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-duplicate-lines",
+    "name": "Job Description Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-heading-inventory",
+    "name": "Job Description Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-keyword-coverage",
+    "name": "Job Description Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-line-length-summary",
+    "name": "Job Description Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-long-lines",
+    "name": "Job Description Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-number-inventory",
+    "name": "Job Description Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-placeholder-screen",
+    "name": "Job Description Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-term-frequency",
+    "name": "Job Description Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "job-description-text-word-count",
+    "name": "Job Description Text Word Count",
+    "source": true
+  },
+  {
     "slug": "job-post-gen",
     "name": "Job Post Gen",
     "source": true
@@ -4540,6 +5635,56 @@
     "source": true
   },
   {
+    "slug": "library-policy-text-date-inventory",
+    "name": "Library Policy Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-duplicate-lines",
+    "name": "Library Policy Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-heading-inventory",
+    "name": "Library Policy Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-keyword-coverage",
+    "name": "Library Policy Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-line-length-summary",
+    "name": "Library Policy Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-long-lines",
+    "name": "Library Policy Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-number-inventory",
+    "name": "Library Policy Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-placeholder-screen",
+    "name": "Library Policy Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-term-frequency",
+    "name": "Library Policy Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "library-policy-text-word-count",
+    "name": "Library Policy Text Word Count",
+    "source": true
+  },
+  {
     "slug": "linkedin-generator",
     "name": "Linkedin Generator",
     "source": true
@@ -4572,6 +5717,56 @@
   {
     "slug": "machine-maintenance-plan",
     "name": "Machine Maintenance Plan",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-date-inventory",
+    "name": "Maintenance Manual Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-duplicate-lines",
+    "name": "Maintenance Manual Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-heading-inventory",
+    "name": "Maintenance Manual Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-keyword-coverage",
+    "name": "Maintenance Manual Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-line-length-summary",
+    "name": "Maintenance Manual Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-long-lines",
+    "name": "Maintenance Manual Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-number-inventory",
+    "name": "Maintenance Manual Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-placeholder-screen",
+    "name": "Maintenance Manual Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-term-frequency",
+    "name": "Maintenance Manual Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "maintenance-manual-text-word-count",
+    "name": "Maintenance Manual Text Word Count",
     "source": true
   },
   {
@@ -4687,6 +5882,56 @@
   {
     "slug": "manuscript-style-review",
     "name": "Manuscript Style Review",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-date-inventory",
+    "name": "Marketing Brief Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-duplicate-lines",
+    "name": "Marketing Brief Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-heading-inventory",
+    "name": "Marketing Brief Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-keyword-coverage",
+    "name": "Marketing Brief Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-line-length-summary",
+    "name": "Marketing Brief Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-long-lines",
+    "name": "Marketing Brief Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-number-inventory",
+    "name": "Marketing Brief Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-placeholder-screen",
+    "name": "Marketing Brief Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-term-frequency",
+    "name": "Marketing Brief Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "marketing-brief-text-word-count",
+    "name": "Marketing Brief Text Word Count",
     "source": true
   },
   {
@@ -4830,6 +6075,56 @@
     "source": true
   },
   {
+    "slug": "meeting-minutes-text-date-inventory",
+    "name": "Meeting Minutes Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-duplicate-lines",
+    "name": "Meeting Minutes Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-heading-inventory",
+    "name": "Meeting Minutes Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-keyword-coverage",
+    "name": "Meeting Minutes Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-line-length-summary",
+    "name": "Meeting Minutes Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-long-lines",
+    "name": "Meeting Minutes Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-number-inventory",
+    "name": "Meeting Minutes Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-placeholder-screen",
+    "name": "Meeting Minutes Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-term-frequency",
+    "name": "Meeting Minutes Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes-text-word-count",
+    "name": "Meeting Minutes Text Word Count",
+    "source": true
+  },
+  {
     "slug": "meta-agent",
     "name": "Meta Agent",
     "source": false
@@ -4882,6 +6177,56 @@
   {
     "slug": "mobile-permission-review",
     "name": "Mobile Permission Review",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-date-inventory",
+    "name": "Model Card Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-duplicate-lines",
+    "name": "Model Card Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-heading-inventory",
+    "name": "Model Card Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-keyword-coverage",
+    "name": "Model Card Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-line-length-summary",
+    "name": "Model Card Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-long-lines",
+    "name": "Model Card Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-number-inventory",
+    "name": "Model Card Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-placeholder-screen",
+    "name": "Model Card Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-term-frequency",
+    "name": "Model Card Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "model-card-text-word-count",
+    "name": "Model Card Text Word Count",
     "source": true
   },
   {
@@ -5625,6 +6970,56 @@
     "source": true
   },
   {
+    "slug": "onboarding-guide-text-date-inventory",
+    "name": "Onboarding Guide Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-duplicate-lines",
+    "name": "Onboarding Guide Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-heading-inventory",
+    "name": "Onboarding Guide Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-keyword-coverage",
+    "name": "Onboarding Guide Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-line-length-summary",
+    "name": "Onboarding Guide Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-long-lines",
+    "name": "Onboarding Guide Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-number-inventory",
+    "name": "Onboarding Guide Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-placeholder-screen",
+    "name": "Onboarding Guide Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-term-frequency",
+    "name": "Onboarding Guide Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "onboarding-guide-text-word-count",
+    "name": "Onboarding Guide Text Word Count",
+    "source": true
+  },
+  {
     "slug": "oral-history-transcript-review",
     "name": "Oral History Transcript Review",
     "source": true
@@ -5787,6 +7182,56 @@
   {
     "slug": "privacy-notice-consistency",
     "name": "Privacy Notice Consistency",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-date-inventory",
+    "name": "Privacy Notice Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-duplicate-lines",
+    "name": "Privacy Notice Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-heading-inventory",
+    "name": "Privacy Notice Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-keyword-coverage",
+    "name": "Privacy Notice Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-line-length-summary",
+    "name": "Privacy Notice Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-long-lines",
+    "name": "Privacy Notice Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-number-inventory",
+    "name": "Privacy Notice Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-placeholder-screen",
+    "name": "Privacy Notice Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-term-frequency",
+    "name": "Privacy Notice Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-text-word-count",
+    "name": "Privacy Notice Text Word Count",
     "source": true
   },
   {
@@ -5995,6 +7440,56 @@
     "source": true
   },
   {
+    "slug": "procurement-policy-text-date-inventory",
+    "name": "Procurement Policy Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-duplicate-lines",
+    "name": "Procurement Policy Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-heading-inventory",
+    "name": "Procurement Policy Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-keyword-coverage",
+    "name": "Procurement Policy Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-line-length-summary",
+    "name": "Procurement Policy Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-long-lines",
+    "name": "Procurement Policy Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-number-inventory",
+    "name": "Procurement Policy Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-placeholder-screen",
+    "name": "Procurement Policy Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-term-frequency",
+    "name": "Procurement Policy Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "procurement-policy-text-word-count",
+    "name": "Procurement Policy Text Word Count",
+    "source": true
+  },
+  {
     "slug": "procurement-reference-reconciliation",
     "name": "Procurement Reference Reconciliation",
     "source": true
@@ -6077,6 +7572,56 @@
   {
     "slug": "product-compare",
     "name": "Product Compare",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-date-inventory",
+    "name": "Product Description Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-duplicate-lines",
+    "name": "Product Description Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-heading-inventory",
+    "name": "Product Description Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-keyword-coverage",
+    "name": "Product Description Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-line-length-summary",
+    "name": "Product Description Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-long-lines",
+    "name": "Product Description Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-number-inventory",
+    "name": "Product Description Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-placeholder-screen",
+    "name": "Product Description Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-term-frequency",
+    "name": "Product Description Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "product-description-text-word-count",
+    "name": "Product Description Text Word Count",
     "source": true
   },
   {
@@ -6215,6 +7760,56 @@
     "source": true
   },
   {
+    "slug": "project-charter-text-date-inventory",
+    "name": "Project Charter Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-duplicate-lines",
+    "name": "Project Charter Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-heading-inventory",
+    "name": "Project Charter Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-keyword-coverage",
+    "name": "Project Charter Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-line-length-summary",
+    "name": "Project Charter Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-long-lines",
+    "name": "Project Charter Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-number-inventory",
+    "name": "Project Charter Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-placeholder-screen",
+    "name": "Project Charter Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-term-frequency",
+    "name": "Project Charter Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "project-charter-text-word-count",
+    "name": "Project Charter Text Word Count",
+    "source": true
+  },
+  {
     "slug": "project-schedule-variance",
     "name": "Project Schedule Variance",
     "source": true
@@ -6307,6 +7902,56 @@
   {
     "slug": "property-listing-consistency",
     "name": "Property Listing Consistency",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-date-inventory",
+    "name": "Property Listing Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-duplicate-lines",
+    "name": "Property Listing Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-heading-inventory",
+    "name": "Property Listing Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-keyword-coverage",
+    "name": "Property Listing Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-line-length-summary",
+    "name": "Property Listing Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-long-lines",
+    "name": "Property Listing Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-number-inventory",
+    "name": "Property Listing Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-placeholder-screen",
+    "name": "Property Listing Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-term-frequency",
+    "name": "Property Listing Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "property-listing-text-word-count",
+    "name": "Property Listing Text Word Count",
     "source": true
   },
   {
@@ -6665,6 +8310,56 @@
     "source": true
   },
   {
+    "slug": "purchase-specification-text-date-inventory",
+    "name": "Purchase Specification Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-duplicate-lines",
+    "name": "Purchase Specification Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-heading-inventory",
+    "name": "Purchase Specification Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-keyword-coverage",
+    "name": "Purchase Specification Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-line-length-summary",
+    "name": "Purchase Specification Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-long-lines",
+    "name": "Purchase Specification Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-number-inventory",
+    "name": "Purchase Specification Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-placeholder-screen",
+    "name": "Purchase Specification Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-term-frequency",
+    "name": "Purchase Specification Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "purchase-specification-text-word-count",
+    "name": "Purchase Specification Text Word Count",
+    "source": true
+  },
+  {
     "slug": "python-function-inventory",
     "name": "Python Function Inventory",
     "source": true
@@ -6985,6 +8680,56 @@
     "source": true
   },
   {
+    "slug": "release-notes-text-date-inventory",
+    "name": "Release Notes Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-duplicate-lines",
+    "name": "Release Notes Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-heading-inventory",
+    "name": "Release Notes Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-keyword-coverage",
+    "name": "Release Notes Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-line-length-summary",
+    "name": "Release Notes Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-long-lines",
+    "name": "Release Notes Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-number-inventory",
+    "name": "Release Notes Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-placeholder-screen",
+    "name": "Release Notes Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-term-frequency",
+    "name": "Release Notes Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "release-notes-text-word-count",
+    "name": "Release Notes Text Word Count",
+    "source": true
+  },
+  {
     "slug": "release-rollback-readiness",
     "name": "Release Rollback Readiness",
     "source": true
@@ -7130,6 +8875,56 @@
     "source": true
   },
   {
+    "slug": "research-protocol-text-date-inventory",
+    "name": "Research Protocol Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-duplicate-lines",
+    "name": "Research Protocol Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-heading-inventory",
+    "name": "Research Protocol Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-keyword-coverage",
+    "name": "Research Protocol Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-line-length-summary",
+    "name": "Research Protocol Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-long-lines",
+    "name": "Research Protocol Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-number-inventory",
+    "name": "Research Protocol Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-placeholder-screen",
+    "name": "Research Protocol Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-term-frequency",
+    "name": "Research Protocol Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-text-word-count",
+    "name": "Research Protocol Text Word Count",
+    "source": true
+  },
+  {
     "slug": "research-reference-reconciliation",
     "name": "Research Reference Reconciliation",
     "source": true
@@ -7272,6 +9067,56 @@
   {
     "slug": "restaurant-menu-json-unknown-keys",
     "name": "Restaurant Menu Json Unknown Keys",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-date-inventory",
+    "name": "Restaurant Procedure Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-duplicate-lines",
+    "name": "Restaurant Procedure Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-heading-inventory",
+    "name": "Restaurant Procedure Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-keyword-coverage",
+    "name": "Restaurant Procedure Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-line-length-summary",
+    "name": "Restaurant Procedure Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-long-lines",
+    "name": "Restaurant Procedure Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-number-inventory",
+    "name": "Restaurant Procedure Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-placeholder-screen",
+    "name": "Restaurant Procedure Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-term-frequency",
+    "name": "Restaurant Procedure Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "restaurant-procedure-text-word-count",
+    "name": "Restaurant Procedure Text Word Count",
     "source": true
   },
   {
@@ -7485,6 +9330,56 @@
     "source": true
   },
   {
+    "slug": "sales-proposal-text-date-inventory",
+    "name": "Sales Proposal Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-duplicate-lines",
+    "name": "Sales Proposal Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-heading-inventory",
+    "name": "Sales Proposal Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-keyword-coverage",
+    "name": "Sales Proposal Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-line-length-summary",
+    "name": "Sales Proposal Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-long-lines",
+    "name": "Sales Proposal Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-number-inventory",
+    "name": "Sales Proposal Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-placeholder-screen",
+    "name": "Sales Proposal Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-term-frequency",
+    "name": "Sales Proposal Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "sales-proposal-text-word-count",
+    "name": "Sales Proposal Text Word Count",
+    "source": true
+  },
+  {
     "slug": "scope-change-impact",
     "name": "Scope Change Impact",
     "source": true
@@ -7502,6 +9397,56 @@
   {
     "slug": "security-exception-register",
     "name": "Security Exception Register",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-date-inventory",
+    "name": "Security Policy Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-duplicate-lines",
+    "name": "Security Policy Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-heading-inventory",
+    "name": "Security Policy Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-keyword-coverage",
+    "name": "Security Policy Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-line-length-summary",
+    "name": "Security Policy Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-long-lines",
+    "name": "Security Policy Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-number-inventory",
+    "name": "Security Policy Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-placeholder-screen",
+    "name": "Security Policy Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-term-frequency",
+    "name": "Security Policy Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "security-policy-text-word-count",
+    "name": "Security Policy Text Word Count",
     "source": true
   },
   {
@@ -7532,6 +9477,56 @@
   {
     "slug": "service-account-inventory",
     "name": "Service Account Inventory",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-date-inventory",
+    "name": "Service Agreement Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-duplicate-lines",
+    "name": "Service Agreement Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-heading-inventory",
+    "name": "Service Agreement Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-keyword-coverage",
+    "name": "Service Agreement Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-line-length-summary",
+    "name": "Service Agreement Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-long-lines",
+    "name": "Service Agreement Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-number-inventory",
+    "name": "Service Agreement Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-placeholder-screen",
+    "name": "Service Agreement Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-term-frequency",
+    "name": "Service Agreement Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "service-agreement-text-word-count",
+    "name": "Service Agreement Text Word Count",
     "source": true
   },
   {
@@ -7662,6 +9657,56 @@
   {
     "slug": "shipping-exception-review",
     "name": "Shipping Exception Review",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-date-inventory",
+    "name": "Shipping Instruction Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-duplicate-lines",
+    "name": "Shipping Instruction Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-heading-inventory",
+    "name": "Shipping Instruction Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-keyword-coverage",
+    "name": "Shipping Instruction Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-line-length-summary",
+    "name": "Shipping Instruction Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-long-lines",
+    "name": "Shipping Instruction Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-number-inventory",
+    "name": "Shipping Instruction Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-placeholder-screen",
+    "name": "Shipping Instruction Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-term-frequency",
+    "name": "Shipping Instruction Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "shipping-instruction-text-word-count",
+    "name": "Shipping Instruction Text Word Count",
     "source": true
   },
   {
@@ -8200,6 +10245,106 @@
     "source": true
   },
   {
+    "slug": "supplier-proposal-text-date-inventory",
+    "name": "Supplier Proposal Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-duplicate-lines",
+    "name": "Supplier Proposal Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-heading-inventory",
+    "name": "Supplier Proposal Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-keyword-coverage",
+    "name": "Supplier Proposal Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-line-length-summary",
+    "name": "Supplier Proposal Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-long-lines",
+    "name": "Supplier Proposal Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-number-inventory",
+    "name": "Supplier Proposal Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-placeholder-screen",
+    "name": "Supplier Proposal Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-term-frequency",
+    "name": "Supplier Proposal Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "supplier-proposal-text-word-count",
+    "name": "Supplier Proposal Text Word Count",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-date-inventory",
+    "name": "Support Article Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-duplicate-lines",
+    "name": "Support Article Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-heading-inventory",
+    "name": "Support Article Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-keyword-coverage",
+    "name": "Support Article Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-line-length-summary",
+    "name": "Support Article Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-long-lines",
+    "name": "Support Article Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-number-inventory",
+    "name": "Support Article Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-placeholder-screen",
+    "name": "Support Article Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-term-frequency",
+    "name": "Support Article Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "support-article-text-word-count",
+    "name": "Support Article Text Word Count",
+    "source": true
+  },
+  {
     "slug": "support-knowledge-gap",
     "name": "Support Knowledge Gap",
     "source": true
@@ -8585,6 +10730,56 @@
     "source": true
   },
   {
+    "slug": "test-plan-text-date-inventory",
+    "name": "Test Plan Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-duplicate-lines",
+    "name": "Test Plan Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-heading-inventory",
+    "name": "Test Plan Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-keyword-coverage",
+    "name": "Test Plan Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-line-length-summary",
+    "name": "Test Plan Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-long-lines",
+    "name": "Test Plan Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-number-inventory",
+    "name": "Test Plan Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-placeholder-screen",
+    "name": "Test Plan Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-term-frequency",
+    "name": "Test Plan Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "test-plan-text-word-count",
+    "name": "Test Plan Text Word Count",
+    "source": true
+  },
+  {
     "slug": "third-party-data-flow-map",
     "name": "Third Party Data Flow Map",
     "source": true
@@ -8750,6 +10945,56 @@
     "source": true
   },
   {
+    "slug": "training-guide-text-date-inventory",
+    "name": "Training Guide Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-duplicate-lines",
+    "name": "Training Guide Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-heading-inventory",
+    "name": "Training Guide Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-keyword-coverage",
+    "name": "Training Guide Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-line-length-summary",
+    "name": "Training Guide Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-long-lines",
+    "name": "Training Guide Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-number-inventory",
+    "name": "Training Guide Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-placeholder-screen",
+    "name": "Training Guide Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-term-frequency",
+    "name": "Training Guide Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "training-guide-text-word-count",
+    "name": "Training Guide Text Word Count",
+    "source": true
+  },
+  {
     "slug": "training-session-csv-date-range",
     "name": "Training Session Csv Date Range",
     "source": true
@@ -8797,6 +11042,56 @@
   {
     "slug": "training-session-csv-zero-values",
     "name": "Training Session Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-date-inventory",
+    "name": "Translation Brief Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-duplicate-lines",
+    "name": "Translation Brief Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-heading-inventory",
+    "name": "Translation Brief Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-keyword-coverage",
+    "name": "Translation Brief Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-line-length-summary",
+    "name": "Translation Brief Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-long-lines",
+    "name": "Translation Brief Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-number-inventory",
+    "name": "Translation Brief Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-placeholder-screen",
+    "name": "Translation Brief Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-term-frequency",
+    "name": "Translation Brief Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "translation-brief-text-word-count",
+    "name": "Translation Brief Text Word Count",
     "source": true
   },
   {
@@ -9092,6 +11387,56 @@
   {
     "slug": "utility-meter-json-unknown-keys",
     "name": "Utility Meter Json Unknown Keys",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-date-inventory",
+    "name": "Utility Notice Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-duplicate-lines",
+    "name": "Utility Notice Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-heading-inventory",
+    "name": "Utility Notice Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-keyword-coverage",
+    "name": "Utility Notice Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-line-length-summary",
+    "name": "Utility Notice Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-long-lines",
+    "name": "Utility Notice Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-number-inventory",
+    "name": "Utility Notice Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-placeholder-screen",
+    "name": "Utility Notice Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-term-frequency",
+    "name": "Utility Notice Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "utility-notice-text-word-count",
+    "name": "Utility Notice Text Word Count",
     "source": true
   },
   {
@@ -9662,6 +12007,56 @@
   {
     "slug": "warehouse-handover-readiness-check",
     "name": "Warehouse Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-date-inventory",
+    "name": "Warehouse Procedure Text Date Inventory",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-duplicate-lines",
+    "name": "Warehouse Procedure Text Duplicate Lines",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-heading-inventory",
+    "name": "Warehouse Procedure Text Heading Inventory",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-keyword-coverage",
+    "name": "Warehouse Procedure Text Keyword Coverage",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-line-length-summary",
+    "name": "Warehouse Procedure Text Line Length Summary",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-long-lines",
+    "name": "Warehouse Procedure Text Long Lines",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-number-inventory",
+    "name": "Warehouse Procedure Text Number Inventory",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-placeholder-screen",
+    "name": "Warehouse Procedure Text Placeholder Screen",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-term-frequency",
+    "name": "Warehouse Procedure Text Term Frequency",
+    "source": true
+  },
+  {
+    "slug": "warehouse-procedure-text-word-count",
+    "name": "Warehouse Procedure Text Word Count",
     "source": true
   },
   {
