@@ -15,11 +15,12 @@ jobs:
       - run: python scripts/build_catalog.py
       - run: python scripts/audit_expansion.py
       - run: python -m unittest discover -s tests -p test_expansion.py -v
+      - run: python -m unittest discover -s tests -p test_tabular.py -v
       - run: pip install 'streamlit>=1.40,<2' pip-audit
       - run: pip-audit
       - run: |
           for app in agents/*/app.py; do
-            if grep -q '^from agent_runtime.ui import launch' "$app"; then
+            if grep -Eq '^from agent_runtime\.(ui|tabular_ui) import launch' "$app"; then
               python tests/runtime_smoke.py "$app"
             fi
           done
