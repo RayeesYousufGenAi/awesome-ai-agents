@@ -3277,17 +3277,17 @@
   {
     "slug": "aura-sync-med",
     "name": "Aura Sync Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "aura-tracker-med",
     "name": "Aura Tracker Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "aura-weaver",
     "name": "Aura Weaver",
-    "source": false
+    "source": true
   },
   {
     "slug": "author-bio-review",
@@ -3297,27 +3297,27 @@
   {
     "slug": "auto-agent",
     "name": "Auto Agent",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-analyzer",
     "name": "Auto Analyzer",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-bot",
     "name": "Auto Bot",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-bot-dev",
     "name": "Auto Bot Dev",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-bot-med",
     "name": "Auto Bot Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-engine",
