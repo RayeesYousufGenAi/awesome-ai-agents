@@ -18,7 +18,33 @@ def specs():
 def tokens(text):
     return set(re.findall(r"[a-z0-9]+",text.lower()))
 
+def implementation_audit():
+    """Report identical normalized implementations, including shared-runtime wrappers."""
+    import hashlib
+    from collections import defaultdict
+    groups = defaultdict(list)
+    for path in sorted(Path("agents").glob("*/app.py")):
+        tree = ast.parse(path.read_text(encoding="utf-8"))
+        # Remove docstrings and descriptive SPEC metadata, not executable logic.
+        tree.body = [node for node in tree.body if not (
+            isinstance(node, ast.Expr) and isinstance(node.value, ast.Constant)
+            and isinstance(node.value.value, str)
+        ) and not (
+            isinstance(node, ast.Assign) and any(
+                isinstance(target, ast.Name) and target.id == "SPEC"
+                for target in node.targets)
+        )]
+        digest = hashlib.sha256(ast.dump(tree, include_attributes=False).encode()).hexdigest()
+        groups[digest].append(str(path))
+    duplicates = [paths for paths in groups.values() if len(paths) > 1]
+    print(f"Implementation audit: {sum(map(len, groups.values()))} files; {len(groups)} normalized AST groups")
+    print(f"Identical implementation groups: {len(duplicates)}; files in those groups: {sum(map(len, duplicates))}")
+    for paths in sorted(duplicates, key=len, reverse=True)[:30]:
+        print(f"Shared implementation ({len(paths)} files):", ", ".join(paths[:5]))
+    print("Identical wrappers may delegate to distinct runtime specifications; manual behavior review required.")
+
 def main():
+    implementation_audit()
     entries=list(specs())
     seen={}
     prepared=[]
