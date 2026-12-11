@@ -1107,12 +1107,12 @@
   {
     "slug": "apex-agent-474",
     "name": "Apex Agent 474",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-analyzer",
     "name": "Apex Analyzer",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-analyzer-330",
@@ -1122,47 +1122,47 @@
   {
     "slug": "apex-architect-623",
     "name": "Apex Architect 623",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-bot-317",
     "name": "Apex Bot 317",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-bot-344",
     "name": "Apex Bot 344",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-copilot",
     "name": "Apex Copilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-engine-168",
     "name": "Apex Engine 168",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-engine-med",
     "name": "Apex Engine Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-forge-882",
     "name": "Apex Forge 882",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-forge-903",
     "name": "Apex Forge 903",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-forge-967",
     "name": "Apex Forge 967",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-guardian-551",
