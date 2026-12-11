@@ -1,0 +1,22 @@
+name: Expansion validation
+on:
+  push:
+    branches: [expansion/10000-agents]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build_catalog.py
+      - run: python -m unittest discover -s tests -p test_expansion.py -v
+      - run: pip install 'streamlit>=1.40,<2' pip-audit
+      - run: pip-audit
+      - run: |
+          for agent in sla-breach-triage incident-postmortem vendor-risk-review purchase-order-reconcile access-review-planner customer-escalation-brief inventory-reorder-review migration-cutover-planner candidate-onboarding-audit website-accessibility-review data-retention-review experiment-design-review; do
+            python tests/runtime_smoke.py "agents/$agent/app.py"
+          done
