@@ -1,0 +1,25 @@
+name: Apply collection branding
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  brand:
+    if: github.ref == 'refs/heads/improve/discovery-and-trust'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/brand_agents.py
+      - run: python scripts/brand_agents.py --check
+      - run: python scripts/build_catalog.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add agents
+          if ! git diff --cached --quiet; then
+            git commit -m "Apply consistent collection branding while preserving author credits"
+            git push origin HEAD:improve/discovery-and-trust
+          fi
