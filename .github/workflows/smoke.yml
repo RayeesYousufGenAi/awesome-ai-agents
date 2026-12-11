@@ -3,33 +3,21 @@ on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
-  inventory:
-    runs-on: ubuntu-latest
-    outputs:
-      agents: ${{ steps.matrix.outputs.agents }}
-    steps:
-      - uses: actions/checkout@v4
-      - id: matrix
-        run: echo "agents=$(python scripts/dependency_matrix.py)" >> "$GITHUB_OUTPUT"
   smoke:
-    needs: inventory
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       max-parallel: 8
       matrix:
-        app: ${{ fromJSON(needs.inventory.outputs.agents) }}
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install -r "agents/$APP/requirements.txt"
+      - run: python scripts/smoke_shards.py "$SHARD" 64
         env:
-          APP: ${{ matrix.app }}
-      - run: python tests/runtime_smoke.py "agents/$APP/app.py"
-        env:
-          APP: ${{ matrix.app }}
+          SHARD: ${{ matrix.shard }}
   playground:
     runs-on: ubuntu-latest
     steps:
