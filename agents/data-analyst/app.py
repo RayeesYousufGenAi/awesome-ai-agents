@@ -16,7 +16,8 @@ st.set_page_config(page_title="📊 AI Data Analyst", page_icon="📊", layout="
 st.title("📊 AI Data Analyst")
 st.caption("Upload a CSV and get instant AI-powered insights, summaries, and analysis")
 
-client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
+api_key = os.environ.get("OPENAI_API_KEY", "").strip()
+st.caption("AI analysis sends sample rows and statistics to OpenAI.")
 
 # File upload
 uploaded_file = st.file_uploader("📁 Upload your CSV file", type=["csv"])
@@ -65,6 +66,10 @@ Dataset Info:
         question = analysis_type
 
     if st.button("🧠 Analyze", type="primary") and question:
+        if not api_key:
+            st.warning("Set OPENAI_API_KEY before requesting AI analysis.")
+            st.stop()
+        client = OpenAI(api_key=api_key, timeout=60, max_retries=0)
         with st.spinner("Analyzing your data..."):
             response = client.chat.completions.create(
                 model="gpt-4",

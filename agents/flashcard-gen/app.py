@@ -1,16 +1,16 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain_community.document_loaders import PyPDFLoader
+from pypdf import PdfReader
 import os
 from dotenv import load_dotenv
-import tempfile
+
 
 load_dotenv()
 
 st.set_page_config(page_title="PDF Flashcard Creator", page_icon="📇")
 
 st.title("📇 PDF Flashcard Creator")
-st.markdown("Turn your lecture slides or textbooks into Anki-style flashcards instantly.")
+st.markdown("Create flashcards from the first 10 PDF pages (up to 30,000 characters). Extracted text is sent to OpenAI.")
 
 with st.sidebar:
     st.header("Settings")
@@ -25,15 +25,12 @@ if uploaded_file and st.button("Generate Flashcards ✨"):
     else:
         try:
             with st.spinner("Reading PDF and extracting concepts..."):
-                with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp_file:
-                    tmp_file.write(uploaded_file.getvalue())
-                    tmp_path = tmp_file.name
-                
-                loader = PyPDFLoader(tmp_path)
-                pages = loader.load_and_split()
-                
-                # Use only the first few identifying pages to save tokens if it's a huge book
-                context = "\n".join([p.page_content for p in pages[:10]])
+                if uploaded_file.size > 10 * 1024 * 1024:
+                    raise ValueError("PDF exceeds 10 MB")
+                reader = PdfReader(uploaded_file)
+                context = "\n".join(p.extract_text() or "" for p in reader.pages[:10])[:30000]
+                if not context.strip():
+                    raise ValueError("No extractable text")
                 
                 llm = ChatOpenAI(api_key=api_key, model="gpt-4o")
                 
@@ -51,9 +48,9 @@ if uploaded_file and st.button("Generate Flashcards ✨"):
                 st.success("Flashcards Generated!")
                 st.markdown(response)
                 
-                os.unlink(tmp_path)
+
         except Exception as e:
-            st.error(f"Error: {str(e)}")
+            st.error("Unable to generate flashcards. Check the PDF and model settings.")
 
 st.markdown("---")
 st.markdown("Built for the [Awesome AI Agents](https://github.com/RayeesYousufGenAi/awesome-ai-agents) collection.")
