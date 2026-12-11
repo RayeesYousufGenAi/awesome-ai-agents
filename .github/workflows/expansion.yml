@@ -24,12 +24,13 @@ jobs:
       - run: python -m unittest discover -s tests -p test_record_checks.py -v
       - run: python -m unittest discover -s tests -p test_json_records.py -v
       - run: python -m unittest discover -s tests -p test_text_checks.py -v
+      - run: python -m unittest discover -s tests -p test_reconcile.py -v
       - run: pip install 'streamlit>=1.40,<2' pip-audit
       - run: pip-audit
       - run: |
           set -euo pipefail
           for app in agents/*/app.py; do
-            if grep -Eq '^from agent_runtime\.(ui|tabular_ui|business_ui|operations_ui|developer_ui|metrics_ui|record_checks_ui|json_records_ui|text_checks_ui) import launch' "$app"; then
+            if grep -Eq '^from agent_runtime\.(ui|tabular_ui|business_ui|operations_ui|developer_ui|metrics_ui|record_checks_ui|json_records_ui|text_checks_ui|reconcile_ui) import launch' "$app"; then
               python tests/runtime_smoke.py "$app"
             fi
           done
