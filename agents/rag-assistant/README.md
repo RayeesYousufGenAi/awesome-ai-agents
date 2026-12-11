@@ -1,3 +1,11 @@
+# RAG Assistant
+
+PDF question answering using local lexical retrieval and OpenAI generation. No vector database. Set OPENAI_API_KEY, install requirements, run `streamlit run app.py`. Selected excerpts and questions are transmitted to OpenAI. Limits: 10 MB, 100 pages; scanned PDFs require OCR elsewhere. Lexical retrieval may miss semantic matches.
+
+## Historical documentation and credits
+
+The following original documentation is retained for attribution and history; its ChromaDB setup is superseded.
+
 # 📄 RAG Document Assistant
 
 Upload any PDF and ask questions — the agent retrieves relevant chunks and generates accurate answers using RAG (Retrieval-Augmented Generation).
