@@ -845,6 +845,106 @@
     "source": true
   },
   {
+    "slug": "advertising-requirement-set-dice",
+    "name": "Advertising Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-disjoint",
+    "name": "Advertising Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-equality",
+    "name": "Advertising Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-intersection",
+    "name": "Advertising Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-jaccard",
+    "name": "Advertising Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-left-coverage",
+    "name": "Advertising Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-left-duplicates",
+    "name": "Advertising Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-left-only",
+    "name": "Advertising Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-left-size",
+    "name": "Advertising Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-overlap-coefficient",
+    "name": "Advertising Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-right-coverage",
+    "name": "Advertising Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-right-duplicates",
+    "name": "Advertising Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-right-only",
+    "name": "Advertising Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-right-size",
+    "name": "Advertising Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-shared-count",
+    "name": "Advertising Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-subset",
+    "name": "Advertising Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-superset",
+    "name": "Advertising Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-symmetric-difference",
+    "name": "Advertising Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-union",
+    "name": "Advertising Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "advertising-requirement-set-union-count",
+    "name": "Advertising Requirement Set Union Count",
+    "source": true
+  },
+  {
     "slug": "advertising-review-dependency-blocked-tasks",
     "name": "Advertising Review Dependency Blocked Tasks",
     "source": true
@@ -3725,6 +3825,106 @@
     "source": true
   },
   {
+    "slug": "booking-requirement-set-dice",
+    "name": "Booking Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-disjoint",
+    "name": "Booking Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-equality",
+    "name": "Booking Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-intersection",
+    "name": "Booking Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-jaccard",
+    "name": "Booking Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-left-coverage",
+    "name": "Booking Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-left-duplicates",
+    "name": "Booking Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-left-only",
+    "name": "Booking Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-left-size",
+    "name": "Booking Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-overlap-coefficient",
+    "name": "Booking Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-right-coverage",
+    "name": "Booking Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-right-duplicates",
+    "name": "Booking Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-right-only",
+    "name": "Booking Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-right-size",
+    "name": "Booking Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-shared-count",
+    "name": "Booking Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-subset",
+    "name": "Booking Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-superset",
+    "name": "Booking Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-symmetric-difference",
+    "name": "Booking Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-union",
+    "name": "Booking Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "booking-requirement-set-union-count",
+    "name": "Booking Requirement Set Union Count",
+    "source": true
+  },
+  {
     "slug": "booking-tag-set-dice",
     "name": "Booking Tag Set Dice",
     "source": true
@@ -5182,6 +5382,106 @@
   {
     "slug": "campaign-record-json-unknown-keys",
     "name": "Campaign Record Json Unknown Keys",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-dice",
+    "name": "Campaign Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-disjoint",
+    "name": "Campaign Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-equality",
+    "name": "Campaign Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-intersection",
+    "name": "Campaign Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-jaccard",
+    "name": "Campaign Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-left-coverage",
+    "name": "Campaign Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-left-duplicates",
+    "name": "Campaign Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-left-only",
+    "name": "Campaign Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-left-size",
+    "name": "Campaign Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-overlap-coefficient",
+    "name": "Campaign Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-right-coverage",
+    "name": "Campaign Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-right-duplicates",
+    "name": "Campaign Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-right-only",
+    "name": "Campaign Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-right-size",
+    "name": "Campaign Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-shared-count",
+    "name": "Campaign Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-subset",
+    "name": "Campaign Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-superset",
+    "name": "Campaign Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-symmetric-difference",
+    "name": "Campaign Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-union",
+    "name": "Campaign Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "campaign-requirement-set-union-count",
+    "name": "Campaign Requirement Set Union Count",
     "source": true
   },
   {
@@ -12565,6 +12865,106 @@
     "source": true
   },
   {
+    "slug": "email-requirement-set-dice",
+    "name": "Email Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-disjoint",
+    "name": "Email Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-equality",
+    "name": "Email Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-intersection",
+    "name": "Email Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-jaccard",
+    "name": "Email Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-left-coverage",
+    "name": "Email Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-left-duplicates",
+    "name": "Email Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-left-only",
+    "name": "Email Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-left-size",
+    "name": "Email Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-overlap-coefficient",
+    "name": "Email Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-right-coverage",
+    "name": "Email Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-right-duplicates",
+    "name": "Email Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-right-only",
+    "name": "Email Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-right-size",
+    "name": "Email Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-shared-count",
+    "name": "Email Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-subset",
+    "name": "Email Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-superset",
+    "name": "Email Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-symmetric-difference",
+    "name": "Email Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-union",
+    "name": "Email Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "email-requirement-set-union-count",
+    "name": "Email Requirement Set Union Count",
+    "source": true
+  },
+  {
     "slug": "email-tag-set-dice",
     "name": "Email Tag Set Dice",
     "source": true
@@ -13237,6 +13637,106 @@
   {
     "slug": "energy-permission-set-union-count",
     "name": "Energy Permission Set Union Count",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-dice",
+    "name": "Energy Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-disjoint",
+    "name": "Energy Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-equality",
+    "name": "Energy Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-intersection",
+    "name": "Energy Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-jaccard",
+    "name": "Energy Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-left-coverage",
+    "name": "Energy Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-left-duplicates",
+    "name": "Energy Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-left-only",
+    "name": "Energy Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-left-size",
+    "name": "Energy Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-overlap-coefficient",
+    "name": "Energy Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-right-coverage",
+    "name": "Energy Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-right-duplicates",
+    "name": "Energy Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-right-only",
+    "name": "Energy Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-right-size",
+    "name": "Energy Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-shared-count",
+    "name": "Energy Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-subset",
+    "name": "Energy Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-superset",
+    "name": "Energy Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-symmetric-difference",
+    "name": "Energy Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-union",
+    "name": "Energy Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "energy-requirement-set-union-count",
+    "name": "Energy Requirement Set Union Count",
     "source": true
   },
   {
@@ -15255,6 +15755,106 @@
     "source": true
   },
   {
+    "slug": "fleet-requirement-set-dice",
+    "name": "Fleet Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-disjoint",
+    "name": "Fleet Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-equality",
+    "name": "Fleet Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-intersection",
+    "name": "Fleet Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-jaccard",
+    "name": "Fleet Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-left-coverage",
+    "name": "Fleet Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-left-duplicates",
+    "name": "Fleet Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-left-only",
+    "name": "Fleet Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-left-size",
+    "name": "Fleet Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-overlap-coefficient",
+    "name": "Fleet Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-right-coverage",
+    "name": "Fleet Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-right-duplicates",
+    "name": "Fleet Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-right-only",
+    "name": "Fleet Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-right-size",
+    "name": "Fleet Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-shared-count",
+    "name": "Fleet Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-subset",
+    "name": "Fleet Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-superset",
+    "name": "Fleet Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-symmetric-difference",
+    "name": "Fleet Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-union",
+    "name": "Fleet Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "fleet-requirement-set-union-count",
+    "name": "Fleet Requirement Set Union Count",
+    "source": true
+  },
+  {
     "slug": "fleet-tag-set-dice",
     "name": "Fleet Tag Set Dice",
     "source": true
@@ -16042,6 +16642,106 @@
   {
     "slug": "fuel-reconciliation-dependency-total-effort",
     "name": "Fuel Reconciliation Dependency Total Effort",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-dice",
+    "name": "Fuel Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-disjoint",
+    "name": "Fuel Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-equality",
+    "name": "Fuel Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-intersection",
+    "name": "Fuel Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-jaccard",
+    "name": "Fuel Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-left-coverage",
+    "name": "Fuel Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-left-duplicates",
+    "name": "Fuel Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-left-only",
+    "name": "Fuel Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-left-size",
+    "name": "Fuel Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-overlap-coefficient",
+    "name": "Fuel Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-right-coverage",
+    "name": "Fuel Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-right-duplicates",
+    "name": "Fuel Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-right-only",
+    "name": "Fuel Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-right-size",
+    "name": "Fuel Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-shared-count",
+    "name": "Fuel Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-subset",
+    "name": "Fuel Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-superset",
+    "name": "Fuel Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-symmetric-difference",
+    "name": "Fuel Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-union",
+    "name": "Fuel Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "fuel-requirement-set-union-count",
+    "name": "Fuel Requirement Set Union Count",
     "source": true
   },
   {
@@ -17162,6 +17862,106 @@
   {
     "slug": "hotel-policy-text-word-count",
     "name": "Hotel Policy Text Word Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-dice",
+    "name": "Hotel Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-disjoint",
+    "name": "Hotel Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-equality",
+    "name": "Hotel Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-intersection",
+    "name": "Hotel Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-jaccard",
+    "name": "Hotel Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-left-coverage",
+    "name": "Hotel Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-left-duplicates",
+    "name": "Hotel Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-left-only",
+    "name": "Hotel Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-left-size",
+    "name": "Hotel Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-overlap-coefficient",
+    "name": "Hotel Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-right-coverage",
+    "name": "Hotel Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-right-duplicates",
+    "name": "Hotel Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-right-only",
+    "name": "Hotel Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-right-size",
+    "name": "Hotel Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-shared-count",
+    "name": "Hotel Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-subset",
+    "name": "Hotel Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-superset",
+    "name": "Hotel Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-symmetric-difference",
+    "name": "Hotel Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-union",
+    "name": "Hotel Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "hotel-requirement-set-union-count",
+    "name": "Hotel Requirement Set Union Count",
     "source": true
   },
   {
@@ -21617,6 +22417,106 @@
   {
     "slug": "machine-permission-set-union-count",
     "name": "Machine Permission Set Union Count",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-dice",
+    "name": "Machine Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-disjoint",
+    "name": "Machine Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-equality",
+    "name": "Machine Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-intersection",
+    "name": "Machine Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-jaccard",
+    "name": "Machine Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-left-coverage",
+    "name": "Machine Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-left-duplicates",
+    "name": "Machine Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-left-only",
+    "name": "Machine Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-left-size",
+    "name": "Machine Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-overlap-coefficient",
+    "name": "Machine Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-right-coverage",
+    "name": "Machine Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-right-duplicates",
+    "name": "Machine Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-right-only",
+    "name": "Machine Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-right-size",
+    "name": "Machine Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-shared-count",
+    "name": "Machine Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-subset",
+    "name": "Machine Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-superset",
+    "name": "Machine Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-symmetric-difference",
+    "name": "Machine Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-union",
+    "name": "Machine Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "machine-requirement-set-union-count",
+    "name": "Machine Requirement Set Union Count",
     "source": true
   },
   {
@@ -28310,6 +29210,16 @@
     "source": true
   },
   {
+    "slug": "production-requirement-set-disjoint",
+    "name": "Production Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "production-requirement-set-equality",
+    "name": "Production Requirement Set Equality",
+    "source": true
+  },
+  {
     "slug": "production-requirement-set-intersection",
     "name": "Production Requirement Set Intersection",
     "source": true
@@ -28325,8 +29235,18 @@
     "source": true
   },
   {
+    "slug": "production-requirement-set-left-duplicates",
+    "name": "Production Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
     "slug": "production-requirement-set-left-only",
     "name": "Production Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "production-requirement-set-left-size",
+    "name": "Production Requirement Set Left Size",
     "source": true
   },
   {
@@ -28340,8 +29260,33 @@
     "source": true
   },
   {
+    "slug": "production-requirement-set-right-duplicates",
+    "name": "Production Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
     "slug": "production-requirement-set-right-only",
     "name": "Production Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "production-requirement-set-right-size",
+    "name": "Production Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "production-requirement-set-shared-count",
+    "name": "Production Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "production-requirement-set-subset",
+    "name": "Production Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "production-requirement-set-superset",
+    "name": "Production Requirement Set Superset",
     "source": true
   },
   {
@@ -28352,6 +29297,11 @@
   {
     "slug": "production-requirement-set-union",
     "name": "Production Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "production-requirement-set-union-count",
+    "name": "Production Requirement Set Union Count",
     "source": true
   },
   {
@@ -33135,6 +34085,106 @@
     "source": true
   },
   {
+    "slug": "retail-requirement-set-dice",
+    "name": "Retail Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-disjoint",
+    "name": "Retail Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-equality",
+    "name": "Retail Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-intersection",
+    "name": "Retail Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-jaccard",
+    "name": "Retail Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-left-coverage",
+    "name": "Retail Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-left-duplicates",
+    "name": "Retail Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-left-only",
+    "name": "Retail Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-left-size",
+    "name": "Retail Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-overlap-coefficient",
+    "name": "Retail Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-right-coverage",
+    "name": "Retail Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-right-duplicates",
+    "name": "Retail Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-right-only",
+    "name": "Retail Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-right-size",
+    "name": "Retail Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-shared-count",
+    "name": "Retail Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-subset",
+    "name": "Retail Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-superset",
+    "name": "Retail Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-symmetric-difference",
+    "name": "Retail Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-union",
+    "name": "Retail Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "retail-requirement-set-union-count",
+    "name": "Retail Requirement Set Union Count",
+    "source": true
+  },
+  {
     "slug": "retail-tag-set-dice",
     "name": "Retail Tag Set Dice",
     "source": true
@@ -36632,6 +37682,106 @@
   {
     "slug": "store-permission-set-union-count",
     "name": "Store Permission Set Union Count",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-dice",
+    "name": "Store Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-disjoint",
+    "name": "Store Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-equality",
+    "name": "Store Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-intersection",
+    "name": "Store Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-jaccard",
+    "name": "Store Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-left-coverage",
+    "name": "Store Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-left-duplicates",
+    "name": "Store Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-left-only",
+    "name": "Store Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-left-size",
+    "name": "Store Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-overlap-coefficient",
+    "name": "Store Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-right-coverage",
+    "name": "Store Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-right-duplicates",
+    "name": "Store Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-right-only",
+    "name": "Store Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-right-size",
+    "name": "Store Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-shared-count",
+    "name": "Store Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-subset",
+    "name": "Store Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-superset",
+    "name": "Store Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-symmetric-difference",
+    "name": "Store Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-union",
+    "name": "Store Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "store-requirement-set-union-count",
+    "name": "Store Requirement Set Union Count",
     "source": true
   },
   {
@@ -45052,6 +46202,106 @@
   {
     "slug": "water-quality-record-review",
     "name": "Water Quality Record Review",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-dice",
+    "name": "Water Requirement Set Dice",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-disjoint",
+    "name": "Water Requirement Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-equality",
+    "name": "Water Requirement Set Equality",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-intersection",
+    "name": "Water Requirement Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-jaccard",
+    "name": "Water Requirement Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-left-coverage",
+    "name": "Water Requirement Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-left-duplicates",
+    "name": "Water Requirement Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-left-only",
+    "name": "Water Requirement Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-left-size",
+    "name": "Water Requirement Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-overlap-coefficient",
+    "name": "Water Requirement Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-right-coverage",
+    "name": "Water Requirement Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-right-duplicates",
+    "name": "Water Requirement Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-right-only",
+    "name": "Water Requirement Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-right-size",
+    "name": "Water Requirement Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-shared-count",
+    "name": "Water Requirement Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-subset",
+    "name": "Water Requirement Set Subset",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-superset",
+    "name": "Water Requirement Set Superset",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-symmetric-difference",
+    "name": "Water Requirement Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-union",
+    "name": "Water Requirement Set Union",
+    "source": true
+  },
+  {
+    "slug": "water-requirement-set-union-count",
+    "name": "Water Requirement Set Union Count",
     "source": true
   },
   {
