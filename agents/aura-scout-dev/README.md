@@ -1,4 +1,11 @@
-# Aura Scout Dev\n\n> Scalable Insights for DevSecOps\n\n**Tech Stack:** TensorFlow, LangChain\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# Build artifact checksum comparison
+
+Offline deterministic utility, not an LLM agent. Review outputs before operational use.
+
+```bash
+python app.py '{"expected":{"a":"abc","b":"def"},"actual":{"a":"abc"}}'
+```
+Expected: `["b"]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

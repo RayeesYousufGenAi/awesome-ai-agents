@@ -3247,32 +3247,32 @@
   {
     "slug": "aura-analyzer",
     "name": "Aura Analyzer",
-    "source": false
+    "source": true
   },
   {
     "slug": "aura-forge",
     "name": "Aura Forge",
-    "source": false
+    "source": true
   },
   {
     "slug": "aura-link-med",
     "name": "Aura Link Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "aura-node-fx",
     "name": "Aura Node Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "aura-optimizer",
     "name": "Aura Optimizer",
-    "source": false
+    "source": true
   },
   {
     "slug": "aura-scout-dev",
     "name": "Aura Scout Dev",
-    "source": false
+    "source": true
   },
   {
     "slug": "aura-sync-med",
