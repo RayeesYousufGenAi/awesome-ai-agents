@@ -30,6 +30,7 @@ jobs:
       - run: python -m unittest discover -s tests -p test_graph.py -v
       - run: python -m unittest discover -s tests -p test_interval.py -v
       - run: python -m unittest discover -s tests -p test_categorical.py -v
+      - run: python -m unittest discover -s tests -p test_set_compare.py -v
       - run: pip install 'streamlit>=1.40,<2' pip-audit
       - run: pip-audit
   startup:
