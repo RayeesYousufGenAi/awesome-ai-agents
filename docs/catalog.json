@@ -495,6 +495,16 @@
     "source": false
   },
   {
+    "slug": "average-handle-time",
+    "name": "Average Handle Time",
+    "source": true
+  },
+  {
+    "slug": "average-order-value",
+    "name": "Average Order Value",
+    "source": true
+  },
+  {
     "slug": "backup-restore-drill",
     "name": "Backup Restore Drill",
     "source": true
@@ -552,6 +562,11 @@
   {
     "slug": "budget-transfer-review",
     "name": "Budget Transfer Review",
+    "source": true
+  },
+  {
+    "slug": "budget-utilization-calculator",
+    "name": "Budget Utilization Calculator",
     "source": true
   },
   {
@@ -940,6 +955,16 @@
     "source": true
   },
   {
+    "slug": "cost-per-hire",
+    "name": "Cost Per Hire",
+    "source": true
+  },
+  {
+    "slug": "cost-per-ticket",
+    "name": "Cost Per Ticket",
+    "source": true
+  },
+  {
     "slug": "course-feedback-synthesis",
     "name": "Course Feedback Synthesis",
     "source": true
@@ -980,8 +1005,18 @@
     "source": true
   },
   {
+    "slug": "current-ratio-calculator",
+    "name": "Current Ratio Calculator",
+    "source": true
+  },
+  {
     "slug": "curriculum-version-diff",
     "name": "Curriculum Version Diff",
+    "source": true
+  },
+  {
+    "slug": "customer-acquisition-cost",
+    "name": "Customer Acquisition Cost",
     "source": true
   },
   {
@@ -1468,6 +1503,11 @@
     "slug": "elite-scout-dev",
     "name": "Elite Scout Dev",
     "source": false
+  },
+  {
+    "slug": "email-click-rate",
+    "name": "Email Click Rate",
+    "source": true
   },
   {
     "slug": "email-deliverability-review",
@@ -1960,8 +2000,18 @@
     "source": true
   },
   {
+    "slug": "inventory-days-on-hand",
+    "name": "Inventory Days On Hand",
+    "source": true
+  },
+  {
     "slug": "inventory-reorder-review",
     "name": "Inventory Reorder Review",
+    "source": true
+  },
+  {
+    "slug": "inventory-turnover-ratio",
+    "name": "Inventory Turnover Ratio",
     "source": true
   },
   {
@@ -2080,8 +2130,23 @@
     "source": true
   },
   {
+    "slug": "manufacturing-yield-rate",
+    "name": "Manufacturing Yield Rate",
+    "source": true
+  },
+  {
     "slug": "material-delivery-check",
     "name": "Material Delivery Check",
+    "source": true
+  },
+  {
+    "slug": "mean-time-between-failures",
+    "name": "Mean Time Between Failures",
+    "source": true
+  },
+  {
+    "slug": "mean-time-to-repair",
+    "name": "Mean Time To Repair",
     "source": true
   },
   {
@@ -2167,6 +2232,11 @@
   {
     "slug": "museum-exhibit-label-review",
     "name": "Museum Exhibit Label Review",
+    "source": true
+  },
+  {
+    "slug": "net-profit-margin-calculator",
+    "name": "Net Profit Margin Calculator",
     "source": true
   },
   {
@@ -2820,8 +2890,18 @@
     "source": false
   },
   {
+    "slug": "on-time-delivery-rate",
+    "name": "On Time Delivery Rate",
+    "source": true
+  },
+  {
     "slug": "oral-history-transcript-review",
     "name": "Oral History Transcript Review",
+    "source": true
+  },
+  {
+    "slug": "order-fill-rate",
+    "name": "Order Fill Rate",
     "source": true
   },
   {
@@ -3440,6 +3520,11 @@
     "source": true
   },
   {
+    "slug": "quick-ratio-calculator",
+    "name": "Quick Ratio Calculator",
+    "source": true
+  },
+  {
     "slug": "quote-completeness-review",
     "name": "Quote Completeness Review",
     "source": true
@@ -3540,8 +3625,23 @@
     "source": true
   },
   {
+    "slug": "return-on-ad-spend",
+    "name": "Return On Ad Spend",
+    "source": true
+  },
+  {
     "slug": "return-rate-calculator",
     "name": "Return Rate Calculator",
+    "source": true
+  },
+  {
+    "slug": "revenue-growth-calculator",
+    "name": "Revenue Growth Calculator",
+    "source": true
+  },
+  {
+    "slug": "revenue-per-employee",
+    "name": "Revenue Per Employee",
     "source": true
   },
   {
@@ -3570,6 +3670,11 @@
     "source": true
   },
   {
+    "slug": "scrap-rate-calculator",
+    "name": "Scrap Rate Calculator",
+    "source": true
+  },
+  {
     "slug": "security-control-evidence",
     "name": "Security Control Evidence",
     "source": true
@@ -3582,6 +3687,11 @@
   {
     "slug": "service-account-inventory",
     "name": "Service Account Inventory",
+    "source": true
+  },
+  {
+    "slug": "service-availability-calculator",
+    "name": "Service Availability Calculator",
     "source": true
   },
   {
@@ -3712,6 +3822,11 @@
   {
     "slug": "student-attendance-review",
     "name": "Student Attendance Review",
+    "source": true
+  },
+  {
+    "slug": "subscription-churn-rate",
+    "name": "Subscription Churn Rate",
     "source": true
   },
   {
@@ -4727,6 +4842,11 @@
   {
     "slug": "workforce-coverage-review",
     "name": "Workforce Coverage Review",
+    "source": true
+  },
+  {
+    "slug": "working-capital-calculator",
+    "name": "Working Capital Calculator",
     "source": true
   },
   {

@@ -20,12 +20,13 @@ jobs:
       - run: python -m unittest discover -s tests -p test_business.py -v
       - run: python -m unittest discover -s tests -p test_operations.py -v
       - run: python -m unittest discover -s tests -p test_developer.py -v
+      - run: python -m unittest discover -s tests -p test_metrics.py -v
       - run: pip install 'streamlit>=1.40,<2' pip-audit
       - run: pip-audit
       - run: |
           set -euo pipefail
           for app in agents/*/app.py; do
-            if grep -Eq '^from agent_runtime\.(ui|tabular_ui|business_ui|operations_ui|developer_ui) import launch' "$app"; then
+            if grep -Eq '^from agent_runtime\.(ui|tabular_ui|business_ui|operations_ui|developer_ui|metrics_ui) import launch' "$app"; then
               python tests/runtime_smoke.py "$app"
             fi
           done
