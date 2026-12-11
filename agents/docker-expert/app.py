@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -42,7 +42,7 @@ if st.button("Optimize Dockerfile 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(dockerfile=docker_content))
+            response = llm.invoke(prompt.format(dockerfile=docker_content)).content
             
             st.success("Optimization Report Ready!")
             st.markdown(response)

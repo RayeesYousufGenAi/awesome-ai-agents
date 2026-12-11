@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -40,7 +40,7 @@ if st.button("Generate Strategy 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(niche=niche, platforms=", ".join(platform)))
+            response = llm.invoke(prompt.format(niche=niche, platforms=", ".join(platform))).content
             
             st.success("Calendar Ready!")
             st.markdown(response)

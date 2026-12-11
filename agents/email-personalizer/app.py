@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -47,7 +47,7 @@ if st.button("Generate Personalized Email ✉️"):
                 """
             )
             
-            response = llm.predict(prompt.format(bio=prospect_info, offer=your_offer, tone=tone))
+            response = llm.invoke(prompt.format(bio=prospect_info, offer=your_offer, tone=tone)).content
             
             st.success("Email Generated!")
             st.code(response, language="markdown")

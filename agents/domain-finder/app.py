@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -41,7 +41,7 @@ if st.button("Find Domains 🔍"):
                 """
             )
             
-            response = llm.predict(prompt.format(idea=idea, tld=tld))
+            response = llm.invoke(prompt.format(idea=idea, tld=tld)).content
             
             st.success("Domain Ideas Ready!")
             st.markdown(response)

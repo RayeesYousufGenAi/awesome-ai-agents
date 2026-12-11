@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -42,7 +42,7 @@ if st.button("Write Letter 🖋️"):
                 """
             )
             
-            response = llm.predict(prompt.format(job=job_desc, bio=user_bio))
+            response = llm.invoke(prompt.format(job=job_desc, bio=user_bio)).content
             
             st.success("Cover Letter Generated!")
             st.markdown(response)

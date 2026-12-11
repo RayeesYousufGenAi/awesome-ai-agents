@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -43,7 +43,7 @@ if st.button("Analyze Strategy 🕵️"):
                 """
             )
             
-            response = llm.predict(prompt.format(info=competitor_info))
+            response = llm.invoke(prompt.format(info=competitor_info)).content
             
             st.success("Strategy Report Ready!")
             st.markdown(response)
