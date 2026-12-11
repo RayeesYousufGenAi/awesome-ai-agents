@@ -1212,27 +1212,27 @@
   {
     "slug": "apex-pilot-884",
     "name": "Apex Pilot 884",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-pilot-med",
     "name": "Apex Pilot Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-scout-721",
     "name": "Apex Scout 721",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-scout-852",
     "name": "Apex Scout 852",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-scout-sec-654",
     "name": "Apex Scout Sec 654",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-sync-452",

@@ -1,20 +1,14 @@
-# Apex Scout
+# Activity duration aggregation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-TensorFlow%20LangChain-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python CLI utility; no model or API required. Illustrative results require human review; not a safety, clinical or security certification.
 
-> Scalable Synthesis for Fitness & Nutrition
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-scout-852
-pip install -r requirements.txt
-python app.py
+python app.py '{"activities":[{"type":"walk","minutes":20},{"type":"walk","minutes":10},{"type":"cycle","minutes":15}]}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `{"by_type":{"walk":30,"cycle":15},"total":45}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

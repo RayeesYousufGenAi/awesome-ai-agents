@@ -1,20 +1,14 @@
-# Apex Pilot
+# Equipment threshold trend projection
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-AutoGen%20GPT-4o-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python CLI utility; no model or API required. Illustrative results require human review; not a safety, clinical or security certification.
 
-> Predictive Management for Robotics & IoT
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-pilot-884
-pip install -r requirements.txt
-python app.py
+python app.py '{"readings":[2,4,6],"limit":10}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `{"rate":2,"steps":2}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

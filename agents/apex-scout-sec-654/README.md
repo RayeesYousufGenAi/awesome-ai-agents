@@ -1,20 +1,14 @@
-# Apex Scout Sec
+# Offline security configuration checklist
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-LlamaIndex%20Gemini-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python CLI utility; no model or API required. Illustrative results require human review; not a safety, clinical or security certification.
 
-> Automated Optimization for Cybersecurity & DefSec
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-scout-sec-654
-pip install -r requirements.txt
-python app.py
+python app.py '{"config":{"mfa":true,"public_admin":false,"audit_logging":false,"default_password":false}}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `[{"setting":"audit_logging","expected":true,"actual":false}]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
