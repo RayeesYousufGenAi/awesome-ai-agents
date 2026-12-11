@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -42,7 +42,7 @@ if st.button("Categorize 🧾"):
                 """
             )
             
-            response = llm.predict(prompt.format(data=data))
+            response = llm.invoke(prompt.format(data=data)).content
             
             st.success("Analysis Ready!")
             st.markdown(response)

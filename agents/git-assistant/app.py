@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -40,7 +40,7 @@ if st.button("Generate Commit Message 📝"):
                 """
             )
             
-            response = llm.predict(prompt.format(diff=diff_text, format=conv_instruct))
+            response = llm.invoke(prompt.format(diff=diff_text, format=conv_instruct)).content
             
             st.success("Commit Messages Ready!")
             st.markdown(response)

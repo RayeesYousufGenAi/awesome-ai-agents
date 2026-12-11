@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -43,7 +43,7 @@ if st.button("Write Captions ✨"):
                 """
             )
             
-            response = llm.predict(prompt.format(desc=image_desc, tone=tone))
+            response = llm.invoke(prompt.format(desc=image_desc, tone=tone)).content
             
             st.success("Captions Generated!")
             st.markdown(response)

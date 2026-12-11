@@ -46,7 +46,7 @@ if uploaded_file and st.button("Generate Flashcards ✨"):
                 {context}
                 """
                 
-                response = llm.predict(prompt)
+                response = llm.invoke(prompt).content
                 
                 st.success("Flashcards Generated!")
                 st.markdown(response)

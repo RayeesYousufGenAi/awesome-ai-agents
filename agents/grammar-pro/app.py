@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -42,7 +42,7 @@ if st.button("Fix & Polish ✨"):
                 """
             )
             
-            response = llm.predict(prompt.format(text=text_input, vibe=vibe))
+            response = llm.invoke(prompt.format(text=text_input, vibe=vibe)).content
             
             st.success("Polish Complete!")
             st.markdown(response)
