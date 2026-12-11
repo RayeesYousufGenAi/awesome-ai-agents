@@ -17,3 +17,8 @@ Convert your raw backend code into human-readable, professional Markdown documen
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="YouTube Description Gen", page_icon="🎬")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🎬 AI YouTube Description Generator")
 st.markdown("Generate SEO-optimized descriptions, timestamps, and tags for your videos.")
@@ -43,7 +46,7 @@ if st.button("Generate Description 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(topic=video_topic, points=key_points))
+            response = llm.invoke(prompt.format(topic=video_topic, points=key_points)).content
             
             st.success("Metadata Ready!")
             st.markdown(response)

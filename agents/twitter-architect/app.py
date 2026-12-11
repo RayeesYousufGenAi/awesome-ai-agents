@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Twitter Thread Architect", page_icon="🐦")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🐦 Twitter/X Thread Architect")
 st.markdown("Convert any article, link, or long text into an engaging, viral Twitter thread.")
@@ -48,7 +51,7 @@ if st.button("Architect Thread 🏗️"):
                 """
             )
             
-            response = llm.predict(prompt.format(text=input_text, length=thread_length, style=style))
+            response = llm.invoke(prompt.format(text=input_text, length=thread_length, style=style)).content
             
             st.success("Thread Ready!")
             st.markdown(response)

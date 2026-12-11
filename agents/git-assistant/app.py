@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Git Commit Assistant", page_icon="🎋")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🎋 AI Git Commit Assistant")
 st.markdown("Paste your `git diff` to get meaningful, industry-standard commit messages.")
@@ -40,7 +43,7 @@ if st.button("Generate Commit Message 📝"):
                 """
             )
             
-            response = llm.predict(prompt.format(diff=diff_text, format=conv_instruct))
+            response = llm.invoke(prompt.format(diff=diff_text, format=conv_instruct)).content
             
             st.success("Commit Messages Ready!")
             st.markdown(response)

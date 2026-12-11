@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Brand Name Generator", page_icon="🏷️")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🏷️ AI Brand Name Generator")
 st.markdown("Generate catchy, meaningful names for your startup, product, or next big idea.")
@@ -44,7 +47,7 @@ if st.button("Generate Names 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(desc=description, industry=industry, vibe=vibe))
+            response = llm.invoke(prompt.format(desc=description, industry=industry, vibe=vibe)).content
             
             st.success("Branding Ideas Ready!")
             st.markdown(response)

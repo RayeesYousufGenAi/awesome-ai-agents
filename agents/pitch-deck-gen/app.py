@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Pitch Deck Gen", page_icon="🚀")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🚀 AI Startup Pitch Deck Gen")
 st.markdown("Generate a winner's pitch deck outline for your startup to impress VCs.")
@@ -50,7 +53,7 @@ if st.button("Generate Deck Outline 📊"):
                 """
             )
             
-            response = llm.predict(prompt.format(idea=idea, model=business_model))
+            response = llm.invoke(prompt.format(idea=idea, model=business_model)).content
             
             st.success("Pitch Deck Ready!")
             st.markdown(response)

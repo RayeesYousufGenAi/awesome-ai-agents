@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Plant Doctor", page_icon="🪴")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🪴 AI House Plant Doctor")
 st.markdown("Diagnose what's wrong with your plants based on symptoms and get a recovery plan.")
@@ -43,7 +46,7 @@ if st.button("Diagnose 🩺"):
                 """
             )
             
-            response = llm.predict(prompt.format(name=plant_name, symptoms=symptoms))
+            response = llm.invoke(prompt.format(name=plant_name, symptoms=symptoms)).content
             
             st.success("Diagnosis Ready!")
             st.markdown(response)

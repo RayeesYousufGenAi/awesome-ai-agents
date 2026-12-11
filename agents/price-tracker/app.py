@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Price Monitor", page_icon="🏷️")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🏷️ Smart Price Alert Analyst")
 st.markdown("Analyze product details and price history to determine if it's the right time to buy.")
@@ -43,7 +46,7 @@ if st.button("Evaluate Deal 📊"):
                 """
             )
             
-            response = llm.predict(prompt.format(product=product_url, price=current_price))
+            response = llm.invoke(prompt.format(product=product_url, price=current_price)).content
             
             st.success("Analysis Complete!")
             st.markdown(response)

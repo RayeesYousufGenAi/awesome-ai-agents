@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Cover Letter Writer", page_icon="💌")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("💌 AI High-Conversion Cover Letter")
 st.markdown("Write a cover letter that actually resonates with hiring managers by matching your bio to a job description.")
@@ -42,7 +45,7 @@ if st.button("Write Letter 🖋️"):
                 """
             )
             
-            response = llm.predict(prompt.format(job=job_desc, bio=user_bio))
+            response = llm.invoke(prompt.format(job=job_desc, bio=user_bio)).content
             
             st.success("Cover Letter Generated!")
             st.markdown(response)

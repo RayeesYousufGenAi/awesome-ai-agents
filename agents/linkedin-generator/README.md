@@ -28,3 +28,8 @@ An AI agent that creates high-engagement LinkedIn posts from topics, articles, o
    - Enter your OpenAI API Key in the sidebar.
    - Paste your topic or URL.
    - Choose a style and click **Generate**.
+
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

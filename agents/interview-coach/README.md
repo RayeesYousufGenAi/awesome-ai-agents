@@ -17,3 +17,8 @@ Prepare for your next big tech role with an AI-powered interviewer that conducts
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

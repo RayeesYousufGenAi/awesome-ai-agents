@@ -12,10 +12,13 @@ from dotenv import load_dotenv
 load_dotenv()
 
 st.set_page_config(page_title="🔍 AI Code Reviewer", page_icon="🔍", layout="wide")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("🔍 AI Code Reviewer")
 st.caption("Paste your code and get instant AI-powered review — bugs, optimizations, and best practices")
 
-client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
+api_key = os.environ.get("OPENAI_API_KEY", "").strip()
 
 SYSTEM_PROMPT = """You are an expert code reviewer. When given code, provide a thorough review that includes:
 
@@ -47,7 +50,10 @@ col1, col2 = st.columns([1, 5])
 with col1:
     review_btn = st.button("🔍 Review Code", type="primary", use_container_width=True)
 
-if review_btn and code:
+if review_btn and code and not api_key:
+    st.warning("Set OPENAI_API_KEY before requesting a review.")
+elif review_btn and code:
+    client = OpenAI(api_key=api_key, timeout=60, max_retries=0)
     with st.spinner("🧠 Analyzing your code..."):
         response = client.chat.completions.create(
             model="gpt-4",

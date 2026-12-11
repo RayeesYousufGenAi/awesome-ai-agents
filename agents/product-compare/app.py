@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Product Compare", page_icon="⚖️")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("⚖️ AI Product Comparison Helper")
 st.markdown("Compare two products side-by-side to find the winner for your specific needs.")
@@ -45,7 +48,7 @@ if st.button("Battle of Specs ⚔️"):
                 """
             )
             
-            response = llm.predict(prompt.format(p1=p1, p2=p2, use=use_case))
+            response = llm.invoke(prompt.format(p1=p1, p2=p2, use=use_case)).content
             
             st.success("Comparison Complete!")
             st.markdown(response)

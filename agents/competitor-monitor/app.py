@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Competitor Monitor", page_icon="📡")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("📡 Competitive Intelligence Bot")
 st.markdown("Analyze competitor strategies, pricing, and messaging to stay ahead.")
@@ -43,7 +46,7 @@ if st.button("Analyze Strategy 🕵️"):
                 """
             )
             
-            response = llm.predict(prompt.format(info=competitor_info))
+            response = llm.invoke(prompt.format(info=competitor_info)).content
             
             st.success("Strategy Report Ready!")
             st.markdown(response)

@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Expense Categorizer", page_icon="💸")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("💸 AI Expense Categorizer")
 st.markdown("Paste your transaction logs or bank statements to categorize spending automatically.")
@@ -42,7 +45,7 @@ if st.button("Categorize 🧾"):
                 """
             )
             
-            response = llm.predict(prompt.format(data=data))
+            response = llm.invoke(prompt.format(data=data)).content
             
             st.success("Analysis Ready!")
             st.markdown(response)

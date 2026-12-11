@@ -7,6 +7,9 @@ load_dotenv()
 
 st.set_page_config(page_title="📧 AI Email Writer", page_icon="📧")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("📧 AI Email Writer")
 st.caption("Generate professional, tone-aware emails in any language — powered by GPT-4o.")
 
@@ -29,7 +32,7 @@ if not api_key:
 try:
     llm = ChatOpenAI(model="gpt-4o", api_key=api_key)
 except Exception as e:
-    st.error(f"Error initializing OpenAI: {e}")
+    st.error("Could not initialize OpenAI. Check your settings.")
     st.stop()
 
 # Input area
@@ -68,7 +71,7 @@ if st.button("Generate Email 🚀"):
             """
             
             try:
-                response = llm.predict(prompt)
+                response = llm.invoke(prompt).content
                 
                 if response:
                     st.success(f"Email Generated in {target_lang}!")
@@ -80,7 +83,7 @@ if st.button("Generate Email 🚀"):
                 else:
                     st.error("The model returned an empty response. Please try reframing your context.")
             except Exception as e:
-                st.error(f"An error occurred: {e}")
+                st.error("Generation failed. Check your credentials and model availability.")
 
 st.markdown("---")
 st.markdown("Built for the [Awesome AI Agents](https://github.com/RayeesYousufGenAi/awesome-ai-agents) collection.")
