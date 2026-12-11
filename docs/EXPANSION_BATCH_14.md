@@ -1,0 +1,204 @@
+# Batch 14
+
+200 domain-configured review applications: 20 record domains × 10 review methods, minus 0 exact slug collisions. These are variants of ten shared review patterns, not 200 distinct algorithms. Semantic overlap and runtime quality unverified.
+
+- accounts-payable-required-field-check: Accounts Payable / required-field-check
+- accounts-payable-reference-reconciliation: Accounts Payable / reference-reconciliation
+- accounts-payable-date-sequence-check: Accounts Payable / date-sequence-check
+- accounts-payable-approval-evidence-check: Accounts Payable / approval-evidence-check
+- accounts-payable-exception-register: Accounts Payable / exception-register
+- accounts-payable-duplicate-record-screen: Accounts Payable / duplicate-record-screen
+- accounts-payable-status-consistency-check: Accounts Payable / status-consistency-check
+- accounts-payable-handover-readiness-check: Accounts Payable / handover-readiness-check
+- accounts-payable-change-history-review: Accounts Payable / change-history-review
+- accounts-payable-audit-sample-plan: Accounts Payable / audit-sample-plan
+- accounts-receivable-required-field-check: Accounts Receivable / required-field-check
+- accounts-receivable-reference-reconciliation: Accounts Receivable / reference-reconciliation
+- accounts-receivable-date-sequence-check: Accounts Receivable / date-sequence-check
+- accounts-receivable-approval-evidence-check: Accounts Receivable / approval-evidence-check
+- accounts-receivable-exception-register: Accounts Receivable / exception-register
+- accounts-receivable-duplicate-record-screen: Accounts Receivable / duplicate-record-screen
+- accounts-receivable-status-consistency-check: Accounts Receivable / status-consistency-check
+- accounts-receivable-handover-readiness-check: Accounts Receivable / handover-readiness-check
+- accounts-receivable-change-history-review: Accounts Receivable / change-history-review
+- accounts-receivable-audit-sample-plan: Accounts Receivable / audit-sample-plan
+- it-assets-required-field-check: IT Assets / required-field-check
+- it-assets-reference-reconciliation: IT Assets / reference-reconciliation
+- it-assets-date-sequence-check: IT Assets / date-sequence-check
+- it-assets-approval-evidence-check: IT Assets / approval-evidence-check
+- it-assets-exception-register: IT Assets / exception-register
+- it-assets-duplicate-record-screen: IT Assets / duplicate-record-screen
+- it-assets-status-consistency-check: IT Assets / status-consistency-check
+- it-assets-handover-readiness-check: IT Assets / handover-readiness-check
+- it-assets-change-history-review: IT Assets / change-history-review
+- it-assets-audit-sample-plan: IT Assets / audit-sample-plan
+- software-licenses-required-field-check: Software Licenses / required-field-check
+- software-licenses-reference-reconciliation: Software Licenses / reference-reconciliation
+- software-licenses-date-sequence-check: Software Licenses / date-sequence-check
+- software-licenses-approval-evidence-check: Software Licenses / approval-evidence-check
+- software-licenses-exception-register: Software Licenses / exception-register
+- software-licenses-duplicate-record-screen: Software Licenses / duplicate-record-screen
+- software-licenses-status-consistency-check: Software Licenses / status-consistency-check
+- software-licenses-handover-readiness-check: Software Licenses / handover-readiness-check
+- software-licenses-change-history-review: Software Licenses / change-history-review
+- software-licenses-audit-sample-plan: Software Licenses / audit-sample-plan
+- facilities-required-field-check: Facilities / required-field-check
+- facilities-reference-reconciliation: Facilities / reference-reconciliation
+- facilities-date-sequence-check: Facilities / date-sequence-check
+- facilities-approval-evidence-check: Facilities / approval-evidence-check
+- facilities-exception-register: Facilities / exception-register
+- facilities-duplicate-record-screen: Facilities / duplicate-record-screen
+- facilities-status-consistency-check: Facilities / status-consistency-check
+- facilities-handover-readiness-check: Facilities / handover-readiness-check
+- facilities-change-history-review: Facilities / change-history-review
+- facilities-audit-sample-plan: Facilities / audit-sample-plan
+- customer-success-required-field-check: Customer Success / required-field-check
+- customer-success-reference-reconciliation: Customer Success / reference-reconciliation
+- customer-success-date-sequence-check: Customer Success / date-sequence-check
+- customer-success-approval-evidence-check: Customer Success / approval-evidence-check
+- customer-success-exception-register: Customer Success / exception-register
+- customer-success-duplicate-record-screen: Customer Success / duplicate-record-screen
+- customer-success-status-consistency-check: Customer Success / status-consistency-check
+- customer-success-handover-readiness-check: Customer Success / handover-readiness-check
+- customer-success-change-history-review: Customer Success / change-history-review
+- customer-success-audit-sample-plan: Customer Success / audit-sample-plan
+- procurement-required-field-check: Procurement / required-field-check
+- procurement-reference-reconciliation: Procurement / reference-reconciliation
+- procurement-date-sequence-check: Procurement / date-sequence-check
+- procurement-approval-evidence-check: Procurement / approval-evidence-check
+- procurement-exception-register: Procurement / exception-register
+- procurement-duplicate-record-screen: Procurement / duplicate-record-screen
+- procurement-status-consistency-check: Procurement / status-consistency-check
+- procurement-handover-readiness-check: Procurement / handover-readiness-check
+- procurement-change-history-review: Procurement / change-history-review
+- procurement-audit-sample-plan: Procurement / audit-sample-plan
+- warehouse-required-field-check: Warehouse / required-field-check
+- warehouse-reference-reconciliation: Warehouse / reference-reconciliation
+- warehouse-date-sequence-check: Warehouse / date-sequence-check
+- warehouse-approval-evidence-check: Warehouse / approval-evidence-check
+- warehouse-exception-register: Warehouse / exception-register
+- warehouse-duplicate-record-screen: Warehouse / duplicate-record-screen
+- warehouse-status-consistency-check: Warehouse / status-consistency-check
+- warehouse-handover-readiness-check: Warehouse / handover-readiness-check
+- warehouse-change-history-review: Warehouse / change-history-review
+- warehouse-audit-sample-plan: Warehouse / audit-sample-plan
+- transport-required-field-check: Transport / required-field-check
+- transport-reference-reconciliation: Transport / reference-reconciliation
+- transport-date-sequence-check: Transport / date-sequence-check
+- transport-approval-evidence-check: Transport / approval-evidence-check
+- transport-exception-register: Transport / exception-register
+- transport-duplicate-record-screen: Transport / duplicate-record-screen
+- transport-status-consistency-check: Transport / status-consistency-check
+- transport-handover-readiness-check: Transport / handover-readiness-check
+- transport-change-history-review: Transport / change-history-review
+- transport-audit-sample-plan: Transport / audit-sample-plan
+- manufacturing-required-field-check: Manufacturing / required-field-check
+- manufacturing-reference-reconciliation: Manufacturing / reference-reconciliation
+- manufacturing-date-sequence-check: Manufacturing / date-sequence-check
+- manufacturing-approval-evidence-check: Manufacturing / approval-evidence-check
+- manufacturing-exception-register: Manufacturing / exception-register
+- manufacturing-duplicate-record-screen: Manufacturing / duplicate-record-screen
+- manufacturing-status-consistency-check: Manufacturing / status-consistency-check
+- manufacturing-handover-readiness-check: Manufacturing / handover-readiness-check
+- manufacturing-change-history-review: Manufacturing / change-history-review
+- manufacturing-audit-sample-plan: Manufacturing / audit-sample-plan
+- education-required-field-check: Education / required-field-check
+- education-reference-reconciliation: Education / reference-reconciliation
+- education-date-sequence-check: Education / date-sequence-check
+- education-approval-evidence-check: Education / approval-evidence-check
+- education-exception-register: Education / exception-register
+- education-duplicate-record-screen: Education / duplicate-record-screen
+- education-status-consistency-check: Education / status-consistency-check
+- education-handover-readiness-check: Education / handover-readiness-check
+- education-change-history-review: Education / change-history-review
+- education-audit-sample-plan: Education / audit-sample-plan
+- research-required-field-check: Research / required-field-check
+- research-reference-reconciliation: Research / reference-reconciliation
+- research-date-sequence-check: Research / date-sequence-check
+- research-approval-evidence-check: Research / approval-evidence-check
+- research-exception-register: Research / exception-register
+- research-duplicate-record-screen: Research / duplicate-record-screen
+- research-status-consistency-check: Research / status-consistency-check
+- research-handover-readiness-check: Research / handover-readiness-check
+- research-change-history-review: Research / change-history-review
+- research-audit-sample-plan: Research / audit-sample-plan
+- publishing-required-field-check: Publishing / required-field-check
+- publishing-reference-reconciliation: Publishing / reference-reconciliation
+- publishing-date-sequence-check: Publishing / date-sequence-check
+- publishing-approval-evidence-check: Publishing / approval-evidence-check
+- publishing-exception-register: Publishing / exception-register
+- publishing-duplicate-record-screen: Publishing / duplicate-record-screen
+- publishing-status-consistency-check: Publishing / status-consistency-check
+- publishing-handover-readiness-check: Publishing / handover-readiness-check
+- publishing-change-history-review: Publishing / change-history-review
+- publishing-audit-sample-plan: Publishing / audit-sample-plan
+- construction-required-field-check: Construction / required-field-check
+- construction-reference-reconciliation: Construction / reference-reconciliation
+- construction-date-sequence-check: Construction / date-sequence-check
+- construction-approval-evidence-check: Construction / approval-evidence-check
+- construction-exception-register: Construction / exception-register
+- construction-duplicate-record-screen: Construction / duplicate-record-screen
+- construction-status-consistency-check: Construction / status-consistency-check
+- construction-handover-readiness-check: Construction / handover-readiness-check
+- construction-change-history-review: Construction / change-history-review
+- construction-audit-sample-plan: Construction / audit-sample-plan
+- hospitality-required-field-check: Hospitality / required-field-check
+- hospitality-reference-reconciliation: Hospitality / reference-reconciliation
+- hospitality-date-sequence-check: Hospitality / date-sequence-check
+- hospitality-approval-evidence-check: Hospitality / approval-evidence-check
+- hospitality-exception-register: Hospitality / exception-register
+- hospitality-duplicate-record-screen: Hospitality / duplicate-record-screen
+- hospitality-status-consistency-check: Hospitality / status-consistency-check
+- hospitality-handover-readiness-check: Hospitality / handover-readiness-check
+- hospitality-change-history-review: Hospitality / change-history-review
+- hospitality-audit-sample-plan: Hospitality / audit-sample-plan
+- nonprofit-required-field-check: Nonprofit / required-field-check
+- nonprofit-reference-reconciliation: Nonprofit / reference-reconciliation
+- nonprofit-date-sequence-check: Nonprofit / date-sequence-check
+- nonprofit-approval-evidence-check: Nonprofit / approval-evidence-check
+- nonprofit-exception-register: Nonprofit / exception-register
+- nonprofit-duplicate-record-screen: Nonprofit / duplicate-record-screen
+- nonprofit-status-consistency-check: Nonprofit / status-consistency-check
+- nonprofit-handover-readiness-check: Nonprofit / handover-readiness-check
+- nonprofit-change-history-review: Nonprofit / change-history-review
+- nonprofit-audit-sample-plan: Nonprofit / audit-sample-plan
+- data-governance-required-field-check: Data Governance / required-field-check
+- data-governance-reference-reconciliation: Data Governance / reference-reconciliation
+- data-governance-date-sequence-check: Data Governance / date-sequence-check
+- data-governance-approval-evidence-check: Data Governance / approval-evidence-check
+- data-governance-exception-register: Data Governance / exception-register
+- data-governance-duplicate-record-screen: Data Governance / duplicate-record-screen
+- data-governance-status-consistency-check: Data Governance / status-consistency-check
+- data-governance-handover-readiness-check: Data Governance / handover-readiness-check
+- data-governance-change-history-review: Data Governance / change-history-review
+- data-governance-audit-sample-plan: Data Governance / audit-sample-plan
+- cloud-operations-required-field-check: Cloud Operations / required-field-check
+- cloud-operations-reference-reconciliation: Cloud Operations / reference-reconciliation
+- cloud-operations-date-sequence-check: Cloud Operations / date-sequence-check
+- cloud-operations-approval-evidence-check: Cloud Operations / approval-evidence-check
+- cloud-operations-exception-register: Cloud Operations / exception-register
+- cloud-operations-duplicate-record-screen: Cloud Operations / duplicate-record-screen
+- cloud-operations-status-consistency-check: Cloud Operations / status-consistency-check
+- cloud-operations-handover-readiness-check: Cloud Operations / handover-readiness-check
+- cloud-operations-change-history-review: Cloud Operations / change-history-review
+- cloud-operations-audit-sample-plan: Cloud Operations / audit-sample-plan
+- ecommerce-required-field-check: Ecommerce / required-field-check
+- ecommerce-reference-reconciliation: Ecommerce / reference-reconciliation
+- ecommerce-date-sequence-check: Ecommerce / date-sequence-check
+- ecommerce-approval-evidence-check: Ecommerce / approval-evidence-check
+- ecommerce-exception-register: Ecommerce / exception-register
+- ecommerce-duplicate-record-screen: Ecommerce / duplicate-record-screen
+- ecommerce-status-consistency-check: Ecommerce / status-consistency-check
+- ecommerce-handover-readiness-check: Ecommerce / handover-readiness-check
+- ecommerce-change-history-review: Ecommerce / change-history-review
+- ecommerce-audit-sample-plan: Ecommerce / audit-sample-plan
+- hr-operations-required-field-check: HR Operations / required-field-check
+- hr-operations-reference-reconciliation: HR Operations / reference-reconciliation
+- hr-operations-date-sequence-check: HR Operations / date-sequence-check
+- hr-operations-approval-evidence-check: HR Operations / approval-evidence-check
+- hr-operations-exception-register: HR Operations / exception-register
+- hr-operations-duplicate-record-screen: HR Operations / duplicate-record-screen
+- hr-operations-status-consistency-check: HR Operations / status-consistency-check
+- hr-operations-handover-readiness-check: HR Operations / handover-readiness-check
+- hr-operations-change-history-review: HR Operations / change-history-review
+- hr-operations-audit-sample-plan: HR Operations / audit-sample-plan

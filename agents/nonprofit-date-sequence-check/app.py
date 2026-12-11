@@ -1,0 +1,7 @@
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+from agent_runtime.ui import launch
+SPEC = {"name":"Nonprofit Date Sequence Check","category":"Nonprofit","task":"Review grant expenditure records using these fields: grant ID, expense category, amount, date. Reference criteria: grant budget and donor restrictions. Check chronological ordering and flag dates that contradict documented event sequence. Cite supplied record identifiers, separate observations from assumptions, and do not invent missing evidence.","input":"Paste grant expenditure records (grant ID, expense category, amount, date) and grant budget and donor restrictions. Remove confidential data."}
+if __name__ == "__main__":
+    launch(SPEC)

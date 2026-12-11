@@ -30,13 +30,113 @@
     "source": true
   },
   {
+    "slug": "accounts-payable-approval-evidence-check",
+    "name": "Accounts Payable Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-audit-sample-plan",
+    "name": "Accounts Payable Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-change-history-review",
+    "name": "Accounts Payable Change History Review",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-date-sequence-check",
+    "name": "Accounts Payable Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-duplicate-record-screen",
+    "name": "Accounts Payable Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-exception-register",
+    "name": "Accounts Payable Exception Register",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-handover-readiness-check",
+    "name": "Accounts Payable Handover Readiness Check",
+    "source": true
+  },
+  {
     "slug": "accounts-payable-match",
     "name": "Accounts Payable Match",
     "source": true
   },
   {
+    "slug": "accounts-payable-reference-reconciliation",
+    "name": "Accounts Payable Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-required-field-check",
+    "name": "Accounts Payable Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-status-consistency-check",
+    "name": "Accounts Payable Status Consistency Check",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-approval-evidence-check",
+    "name": "Accounts Receivable Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-audit-sample-plan",
+    "name": "Accounts Receivable Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-change-history-review",
+    "name": "Accounts Receivable Change History Review",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-date-sequence-check",
+    "name": "Accounts Receivable Date Sequence Check",
+    "source": true
+  },
+  {
     "slug": "accounts-receivable-dispute",
     "name": "Accounts Receivable Dispute",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-duplicate-record-screen",
+    "name": "Accounts Receivable Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-exception-register",
+    "name": "Accounts Receivable Exception Register",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-handover-readiness-check",
+    "name": "Accounts Receivable Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-reference-reconciliation",
+    "name": "Accounts Receivable Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-required-field-check",
+    "name": "Accounts Receivable Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-status-consistency-check",
+    "name": "Accounts Receivable Status Consistency Check",
     "source": true
   },
   {
@@ -720,6 +820,56 @@
     "source": true
   },
   {
+    "slug": "cloud-operations-approval-evidence-check",
+    "name": "Cloud Operations Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-audit-sample-plan",
+    "name": "Cloud Operations Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-change-history-review",
+    "name": "Cloud Operations Change History Review",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-date-sequence-check",
+    "name": "Cloud Operations Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-duplicate-record-screen",
+    "name": "Cloud Operations Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-exception-register",
+    "name": "Cloud Operations Exception Register",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-handover-readiness-check",
+    "name": "Cloud Operations Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-reference-reconciliation",
+    "name": "Cloud Operations Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-required-field-check",
+    "name": "Cloud Operations Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "cloud-operations-status-consistency-check",
+    "name": "Cloud Operations Status Consistency Check",
+    "source": true
+  },
+  {
     "slug": "cloud-quota-readiness",
     "name": "Cloud Quota Readiness",
     "source": true
@@ -760,13 +910,63 @@
     "source": true
   },
   {
+    "slug": "construction-approval-evidence-check",
+    "name": "Construction Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "construction-audit-sample-plan",
+    "name": "Construction Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "construction-change-history-review",
+    "name": "Construction Change History Review",
+    "source": true
+  },
+  {
     "slug": "construction-change-order-review",
     "name": "Construction Change Order Review",
     "source": true
   },
   {
+    "slug": "construction-date-sequence-check",
+    "name": "Construction Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "construction-duplicate-record-screen",
+    "name": "Construction Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "construction-exception-register",
+    "name": "Construction Exception Register",
+    "source": true
+  },
+  {
+    "slug": "construction-handover-readiness-check",
+    "name": "Construction Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "construction-reference-reconciliation",
+    "name": "Construction Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "construction-required-field-check",
+    "name": "Construction Required Field Check",
+    "source": true
+  },
+  {
     "slug": "construction-rfi-review",
     "name": "Construction Rfi Review",
+    "source": true
+  },
+  {
+    "slug": "construction-status-consistency-check",
+    "name": "Construction Status Consistency Check",
     "source": true
   },
   {
@@ -1105,6 +1305,56 @@
     "source": true
   },
   {
+    "slug": "customer-success-approval-evidence-check",
+    "name": "Customer Success Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "customer-success-audit-sample-plan",
+    "name": "Customer Success Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "customer-success-change-history-review",
+    "name": "Customer Success Change History Review",
+    "source": true
+  },
+  {
+    "slug": "customer-success-date-sequence-check",
+    "name": "Customer Success Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "customer-success-duplicate-record-screen",
+    "name": "Customer Success Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "customer-success-exception-register",
+    "name": "Customer Success Exception Register",
+    "source": true
+  },
+  {
+    "slug": "customer-success-handover-readiness-check",
+    "name": "Customer Success Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "customer-success-reference-reconciliation",
+    "name": "Customer Success Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "customer-success-required-field-check",
+    "name": "Customer Success Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "customer-success-status-consistency-check",
+    "name": "Customer Success Status Consistency Check",
+    "source": true
+  },
+  {
     "slug": "cyber-agent-840",
     "name": "Cyber Agent 840",
     "source": false
@@ -1272,6 +1522,56 @@
   {
     "slug": "data-export-scope-review",
     "name": "Data Export Scope Review",
+    "source": true
+  },
+  {
+    "slug": "data-governance-approval-evidence-check",
+    "name": "Data Governance Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "data-governance-audit-sample-plan",
+    "name": "Data Governance Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "data-governance-change-history-review",
+    "name": "Data Governance Change History Review",
+    "source": true
+  },
+  {
+    "slug": "data-governance-date-sequence-check",
+    "name": "Data Governance Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "data-governance-duplicate-record-screen",
+    "name": "Data Governance Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "data-governance-exception-register",
+    "name": "Data Governance Exception Register",
+    "source": true
+  },
+  {
+    "slug": "data-governance-handover-readiness-check",
+    "name": "Data Governance Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "data-governance-reference-reconciliation",
+    "name": "Data Governance Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "data-governance-required-field-check",
+    "name": "Data Governance Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "data-governance-status-consistency-check",
+    "name": "Data Governance Status Consistency Check",
     "source": true
   },
   {
@@ -1530,6 +1830,56 @@
     "source": false
   },
   {
+    "slug": "ecommerce-approval-evidence-check",
+    "name": "Ecommerce Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-audit-sample-plan",
+    "name": "Ecommerce Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-change-history-review",
+    "name": "Ecommerce Change History Review",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-date-sequence-check",
+    "name": "Ecommerce Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-duplicate-record-screen",
+    "name": "Ecommerce Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-exception-register",
+    "name": "Ecommerce Exception Register",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-handover-readiness-check",
+    "name": "Ecommerce Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-reference-reconciliation",
+    "name": "Ecommerce Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-required-field-check",
+    "name": "Ecommerce Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "ecommerce-status-consistency-check",
+    "name": "Ecommerce Status Consistency Check",
+    "source": true
+  },
+  {
     "slug": "editorial-calendar-conflict",
     "name": "Editorial Calendar Conflict",
     "source": true
@@ -1537,6 +1887,56 @@
   {
     "slug": "editorial-fact-check-plan",
     "name": "Editorial Fact Check Plan",
+    "source": true
+  },
+  {
+    "slug": "education-approval-evidence-check",
+    "name": "Education Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "education-audit-sample-plan",
+    "name": "Education Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "education-change-history-review",
+    "name": "Education Change History Review",
+    "source": true
+  },
+  {
+    "slug": "education-date-sequence-check",
+    "name": "Education Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "education-duplicate-record-screen",
+    "name": "Education Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "education-exception-register",
+    "name": "Education Exception Register",
+    "source": true
+  },
+  {
+    "slug": "education-handover-readiness-check",
+    "name": "Education Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "education-reference-reconciliation",
+    "name": "Education Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "education-required-field-check",
+    "name": "Education Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "education-status-consistency-check",
+    "name": "Education Status Consistency Check",
     "source": true
   },
   {
@@ -1707,6 +2107,56 @@
   {
     "slug": "experiment-design-review",
     "name": "Experiment Design Review",
+    "source": true
+  },
+  {
+    "slug": "facilities-approval-evidence-check",
+    "name": "Facilities Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "facilities-audit-sample-plan",
+    "name": "Facilities Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "facilities-change-history-review",
+    "name": "Facilities Change History Review",
+    "source": true
+  },
+  {
+    "slug": "facilities-date-sequence-check",
+    "name": "Facilities Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "facilities-duplicate-record-screen",
+    "name": "Facilities Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "facilities-exception-register",
+    "name": "Facilities Exception Register",
+    "source": true
+  },
+  {
+    "slug": "facilities-handover-readiness-check",
+    "name": "Facilities Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "facilities-reference-reconciliation",
+    "name": "Facilities Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "facilities-required-field-check",
+    "name": "Facilities Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "facilities-status-consistency-check",
+    "name": "Facilities Status Consistency Check",
     "source": true
   },
   {
@@ -1965,6 +2415,56 @@
     "source": true
   },
   {
+    "slug": "hospitality-approval-evidence-check",
+    "name": "Hospitality Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "hospitality-audit-sample-plan",
+    "name": "Hospitality Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "hospitality-change-history-review",
+    "name": "Hospitality Change History Review",
+    "source": true
+  },
+  {
+    "slug": "hospitality-date-sequence-check",
+    "name": "Hospitality Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "hospitality-duplicate-record-screen",
+    "name": "Hospitality Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "hospitality-exception-register",
+    "name": "Hospitality Exception Register",
+    "source": true
+  },
+  {
+    "slug": "hospitality-handover-readiness-check",
+    "name": "Hospitality Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "hospitality-reference-reconciliation",
+    "name": "Hospitality Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "hospitality-required-field-check",
+    "name": "Hospitality Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "hospitality-status-consistency-check",
+    "name": "Hospitality Status Consistency Check",
+    "source": true
+  },
+  {
     "slug": "hospitality-stock-waste",
     "name": "Hospitality Stock Waste",
     "source": true
@@ -1977,6 +2477,56 @@
   {
     "slug": "housekeeping-inspection-review",
     "name": "Housekeeping Inspection Review",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-approval-evidence-check",
+    "name": "Hr Operations Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-audit-sample-plan",
+    "name": "Hr Operations Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-change-history-review",
+    "name": "Hr Operations Change History Review",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-date-sequence-check",
+    "name": "Hr Operations Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-duplicate-record-screen",
+    "name": "Hr Operations Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-exception-register",
+    "name": "Hr Operations Exception Register",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-handover-readiness-check",
+    "name": "Hr Operations Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-reference-reconciliation",
+    "name": "Hr Operations Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-required-field-check",
+    "name": "Hr Operations Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "hr-operations-status-consistency-check",
+    "name": "Hr Operations Status Consistency Check",
     "source": true
   },
   {
@@ -2215,6 +2765,56 @@
     "source": true
   },
   {
+    "slug": "it-assets-approval-evidence-check",
+    "name": "It Assets Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "it-assets-audit-sample-plan",
+    "name": "It Assets Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "it-assets-change-history-review",
+    "name": "It Assets Change History Review",
+    "source": true
+  },
+  {
+    "slug": "it-assets-date-sequence-check",
+    "name": "It Assets Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "it-assets-duplicate-record-screen",
+    "name": "It Assets Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "it-assets-exception-register",
+    "name": "It Assets Exception Register",
+    "source": true
+  },
+  {
+    "slug": "it-assets-handover-readiness-check",
+    "name": "It Assets Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "it-assets-reference-reconciliation",
+    "name": "It Assets Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "it-assets-required-field-check",
+    "name": "It Assets Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "it-assets-status-consistency-check",
+    "name": "It Assets Status Consistency Check",
+    "source": true
+  },
+  {
     "slug": "job-post-gen",
     "name": "Job Post Gen",
     "source": true
@@ -2325,8 +2925,58 @@
     "source": true
   },
   {
+    "slug": "manufacturing-approval-evidence-check",
+    "name": "Manufacturing Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-audit-sample-plan",
+    "name": "Manufacturing Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-change-history-review",
+    "name": "Manufacturing Change History Review",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-date-sequence-check",
+    "name": "Manufacturing Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-duplicate-record-screen",
+    "name": "Manufacturing Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-exception-register",
+    "name": "Manufacturing Exception Register",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-handover-readiness-check",
+    "name": "Manufacturing Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-reference-reconciliation",
+    "name": "Manufacturing Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-required-field-check",
+    "name": "Manufacturing Required Field Check",
+    "source": true
+  },
+  {
     "slug": "manufacturing-scrap-review",
     "name": "Manufacturing Scrap Review",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-status-consistency-check",
+    "name": "Manufacturing Status Consistency Check",
     "source": true
   },
   {
@@ -2848,6 +3498,56 @@
     "slug": "nexus-wrangler-dev",
     "name": "Nexus Wrangler Dev",
     "source": false
+  },
+  {
+    "slug": "nonprofit-approval-evidence-check",
+    "name": "Nonprofit Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-audit-sample-plan",
+    "name": "Nonprofit Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-change-history-review",
+    "name": "Nonprofit Change History Review",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-date-sequence-check",
+    "name": "Nonprofit Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-duplicate-record-screen",
+    "name": "Nonprofit Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-exception-register",
+    "name": "Nonprofit Exception Register",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-handover-readiness-check",
+    "name": "Nonprofit Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-reference-reconciliation",
+    "name": "Nonprofit Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-required-field-check",
+    "name": "Nonprofit Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "nonprofit-status-consistency-check",
+    "name": "Nonprofit Status Consistency Check",
+    "source": true
   },
   {
     "slug": "nova-analyzer-216",
@@ -3410,8 +4110,58 @@
     "source": true
   },
   {
+    "slug": "procurement-approval-evidence-check",
+    "name": "Procurement Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "procurement-audit-sample-plan",
+    "name": "Procurement Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "procurement-change-history-review",
+    "name": "Procurement Change History Review",
+    "source": true
+  },
+  {
+    "slug": "procurement-date-sequence-check",
+    "name": "Procurement Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "procurement-duplicate-record-screen",
+    "name": "Procurement Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "procurement-exception-register",
+    "name": "Procurement Exception Register",
+    "source": true
+  },
+  {
+    "slug": "procurement-handover-readiness-check",
+    "name": "Procurement Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "procurement-reference-reconciliation",
+    "name": "Procurement Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "procurement-required-field-check",
+    "name": "Procurement Required Field Check",
+    "source": true
+  },
+  {
     "slug": "procurement-spend-classification",
     "name": "Procurement Spend Classification",
+    "source": true
+  },
+  {
+    "slug": "procurement-status-consistency-check",
+    "name": "Procurement Status Consistency Check",
     "source": true
   },
   {
@@ -3537,6 +4287,56 @@
   {
     "slug": "publication-proof-review",
     "name": "Publication Proof Review",
+    "source": true
+  },
+  {
+    "slug": "publishing-approval-evidence-check",
+    "name": "Publishing Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "publishing-audit-sample-plan",
+    "name": "Publishing Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "publishing-change-history-review",
+    "name": "Publishing Change History Review",
+    "source": true
+  },
+  {
+    "slug": "publishing-date-sequence-check",
+    "name": "Publishing Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "publishing-duplicate-record-screen",
+    "name": "Publishing Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "publishing-exception-register",
+    "name": "Publishing Exception Register",
+    "source": true
+  },
+  {
+    "slug": "publishing-handover-readiness-check",
+    "name": "Publishing Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "publishing-reference-reconciliation",
+    "name": "Publishing Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "publishing-required-field-check",
+    "name": "Publishing Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "publishing-status-consistency-check",
+    "name": "Publishing Status Consistency Check",
     "source": true
   },
   {
@@ -3930,6 +4730,21 @@
     "source": true
   },
   {
+    "slug": "research-approval-evidence-check",
+    "name": "Research Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "research-audit-sample-plan",
+    "name": "Research Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "research-change-history-review",
+    "name": "Research Change History Review",
+    "source": true
+  },
+  {
     "slug": "research-consent-language-review",
     "name": "Research Consent Language Review",
     "source": true
@@ -3940,13 +4755,48 @@
     "source": true
   },
   {
+    "slug": "research-date-sequence-check",
+    "name": "Research Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "research-duplicate-record-screen",
+    "name": "Research Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "research-exception-register",
+    "name": "Research Exception Register",
+    "source": true
+  },
+  {
+    "slug": "research-handover-readiness-check",
+    "name": "Research Handover Readiness Check",
+    "source": true
+  },
+  {
     "slug": "research-protocol-deviation",
     "name": "Research Protocol Deviation",
     "source": true
   },
   {
+    "slug": "research-reference-reconciliation",
+    "name": "Research Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "research-required-field-check",
+    "name": "Research Required Field Check",
+    "source": true
+  },
+  {
     "slug": "research-source-comparison",
     "name": "Research Source Comparison",
+    "source": true
+  },
+  {
+    "slug": "research-status-consistency-check",
+    "name": "Research Status Consistency Check",
     "source": true
   },
   {
@@ -4177,6 +5027,56 @@
   {
     "slug": "software-license-inventory",
     "name": "Software License Inventory",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-approval-evidence-check",
+    "name": "Software Licenses Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-audit-sample-plan",
+    "name": "Software Licenses Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-change-history-review",
+    "name": "Software Licenses Change History Review",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-date-sequence-check",
+    "name": "Software Licenses Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-duplicate-record-screen",
+    "name": "Software Licenses Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-exception-register",
+    "name": "Software Licenses Exception Register",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-handover-readiness-check",
+    "name": "Software Licenses Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-reference-reconciliation",
+    "name": "Software Licenses Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-required-field-check",
+    "name": "Software Licenses Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "software-licenses-status-consistency-check",
+    "name": "Software Licenses Status Consistency Check",
     "source": true
   },
   {
@@ -4702,6 +5602,56 @@
   {
     "slug": "translation-terminology-review",
     "name": "Translation Terminology Review",
+    "source": true
+  },
+  {
+    "slug": "transport-approval-evidence-check",
+    "name": "Transport Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "transport-audit-sample-plan",
+    "name": "Transport Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "transport-change-history-review",
+    "name": "Transport Change History Review",
+    "source": true
+  },
+  {
+    "slug": "transport-date-sequence-check",
+    "name": "Transport Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "transport-duplicate-record-screen",
+    "name": "Transport Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "transport-exception-register",
+    "name": "Transport Exception Register",
+    "source": true
+  },
+  {
+    "slug": "transport-handover-readiness-check",
+    "name": "Transport Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "transport-reference-reconciliation",
+    "name": "Transport Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "transport-required-field-check",
+    "name": "Transport Required Field Check",
+    "source": true
+  },
+  {
+    "slug": "transport-status-consistency-check",
+    "name": "Transport Status Consistency Check",
     "source": true
   },
   {
@@ -5275,13 +6225,63 @@
     "source": true
   },
   {
+    "slug": "warehouse-approval-evidence-check",
+    "name": "Warehouse Approval Evidence Check",
+    "source": true
+  },
+  {
+    "slug": "warehouse-audit-sample-plan",
+    "name": "Warehouse Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "warehouse-change-history-review",
+    "name": "Warehouse Change History Review",
+    "source": true
+  },
+  {
     "slug": "warehouse-cycle-count",
     "name": "Warehouse Cycle Count",
     "source": true
   },
   {
+    "slug": "warehouse-date-sequence-check",
+    "name": "Warehouse Date Sequence Check",
+    "source": true
+  },
+  {
+    "slug": "warehouse-duplicate-record-screen",
+    "name": "Warehouse Duplicate Record Screen",
+    "source": true
+  },
+  {
+    "slug": "warehouse-exception-register",
+    "name": "Warehouse Exception Register",
+    "source": true
+  },
+  {
+    "slug": "warehouse-handover-readiness-check",
+    "name": "Warehouse Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "warehouse-reference-reconciliation",
+    "name": "Warehouse Reference Reconciliation",
+    "source": true
+  },
+  {
+    "slug": "warehouse-required-field-check",
+    "name": "Warehouse Required Field Check",
+    "source": true
+  },
+  {
     "slug": "warehouse-slotting-review",
     "name": "Warehouse Slotting Review",
+    "source": true
+  },
+  {
+    "slug": "warehouse-status-consistency-check",
+    "name": "Warehouse Status Consistency Check",
     "source": true
   },
   {
