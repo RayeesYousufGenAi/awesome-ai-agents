@@ -1,20 +1,11 @@
-# Core Analyzer DJ
+# Audio clipping count
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Rust%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Automated Analytics for Music & Audio Synthesis
-
-## 🚀 Quick Start
 ```bash
-cd core-analyzer-dj-866
-pip install -r requirements.txt
-python app.py
+python app.py '{"samples":[0,1,-1,0.5]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `2`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

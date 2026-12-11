@@ -18,10 +18,10 @@ Maintained by [Rayees Yousuf](https://github.com/RayeesYousufGenAi), with commun
 | Inventory | Count |
 |---|---:|
 | Agent directories (expansion milestone) | 10,000 |
-| Python source entries (catalog snapshot) | 9,393 |
-| Documentation scaffolds (catalog snapshot) | 607 |
+| Python source entries (catalog snapshot) | 9,408 |
+| Documentation scaffolds (catalog snapshot) | 592 |
 
-Python source coverage: **93.93%**. The collection includes deterministic Python utilities, shared-runtime examples and LLM-powered projects. These counts describe repository structure, not tested or production-ready applications. The expansion milestone includes shared-runtime variants, not 10,000 independently validated agents. Counts are a milestone snapshot; regenerate the inventory with `python scripts/build_catalog.py` from the repository root. Release readiness requires runtime, security and functional-overlap review.
+Python source coverage: **94.08%**. The collection includes deterministic Python utilities, shared-runtime examples and LLM-powered projects. These counts describe repository structure, not tested or production-ready applications. The expansion milestone includes shared-runtime variants, not 10,000 independently validated agents. Counts are a milestone snapshot; regenerate the inventory with `python scripts/build_catalog.py` from the repository root. Release readiness requires runtime, security and functional-overlap review.
 
 ## Start here
 

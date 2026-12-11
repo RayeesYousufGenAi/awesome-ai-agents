@@ -3322,52 +3322,52 @@
   {
     "slug": "auto-engine",
     "name": "Auto Engine",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-flow",
     "name": "Auto Flow",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-forge",
     "name": "Auto Forge",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-guardian",
     "name": "Auto Guardian",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-link-fx",
     "name": "Auto Link Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-node-dev",
     "name": "Auto Node Dev",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-oracle",
     "name": "Auto Oracle",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-sync",
     "name": "Auto Sync",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-weaver",
     "name": "Auto Weaver",
-    "source": false
+    "source": true
   },
   {
     "slug": "auto-wrangler-fx",
     "name": "Auto Wrangler Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "average-handle-time",
@@ -7162,27 +7162,27 @@
   {
     "slug": "core-agent",
     "name": "Core Agent",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-agent-239",
     "name": "Core Agent 239",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-agent-674",
     "name": "Core Agent 674",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-analyzer-dj-866",
     "name": "Core Analyzer Dj 866",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-architect",
     "name": "Core Architect",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-architect-414",
