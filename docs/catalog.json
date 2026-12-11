@@ -1235,6 +1235,106 @@
     "source": true
   },
   {
+    "slug": "appointment-interval-contained-intervals",
+    "name": "Appointment Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-count",
+    "name": "Appointment Interval Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-covered-duration",
+    "name": "Appointment Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-duplicate-intervals",
+    "name": "Appointment Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-first-start",
+    "name": "Appointment Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-gap-duration",
+    "name": "Appointment Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-gap-intervals",
+    "name": "Appointment Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-last-end",
+    "name": "Appointment Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-max-duration",
+    "name": "Appointment Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-mean-duration",
+    "name": "Appointment Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-median-duration",
+    "name": "Appointment Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-merged-intervals",
+    "name": "Appointment Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-min-duration",
+    "name": "Appointment Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-overlap-pairs",
+    "name": "Appointment Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-peak-concurrency",
+    "name": "Appointment Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-span",
+    "name": "Appointment Interval Span",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-total-duration",
+    "name": "Appointment Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-touching-pairs",
+    "name": "Appointment Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-utilization",
+    "name": "Appointment Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "appointment-interval-zero-duration",
+    "name": "Appointment Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "appointment-reminder-review",
     "name": "Appointment Reminder Review",
     "source": true
@@ -2805,6 +2905,106 @@
     "source": true
   },
   {
+    "slug": "clinic-interval-contained-intervals",
+    "name": "Clinic Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-count",
+    "name": "Clinic Interval Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-covered-duration",
+    "name": "Clinic Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-duplicate-intervals",
+    "name": "Clinic Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-first-start",
+    "name": "Clinic Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-gap-duration",
+    "name": "Clinic Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-gap-intervals",
+    "name": "Clinic Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-last-end",
+    "name": "Clinic Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-max-duration",
+    "name": "Clinic Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-mean-duration",
+    "name": "Clinic Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-median-duration",
+    "name": "Clinic Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-merged-intervals",
+    "name": "Clinic Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-min-duration",
+    "name": "Clinic Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-overlap-pairs",
+    "name": "Clinic Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-peak-concurrency",
+    "name": "Clinic Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-span",
+    "name": "Clinic Interval Span",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-total-duration",
+    "name": "Clinic Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-touching-pairs",
+    "name": "Clinic Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-utilization",
+    "name": "Clinic Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "clinic-interval-zero-duration",
+    "name": "Clinic Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "clinic-registration-dependency-blocked-tasks",
     "name": "Clinic Registration Dependency Blocked Tasks",
     "source": true
@@ -3785,6 +3985,106 @@
     "source": true
   },
   {
+    "slug": "course-interval-contained-intervals",
+    "name": "Course Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "course-interval-count",
+    "name": "Course Interval Count",
+    "source": true
+  },
+  {
+    "slug": "course-interval-covered-duration",
+    "name": "Course Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "course-interval-duplicate-intervals",
+    "name": "Course Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "course-interval-first-start",
+    "name": "Course Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "course-interval-gap-duration",
+    "name": "Course Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "course-interval-gap-intervals",
+    "name": "Course Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "course-interval-last-end",
+    "name": "Course Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "course-interval-max-duration",
+    "name": "Course Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "course-interval-mean-duration",
+    "name": "Course Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "course-interval-median-duration",
+    "name": "Course Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "course-interval-merged-intervals",
+    "name": "Course Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "course-interval-min-duration",
+    "name": "Course Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "course-interval-overlap-pairs",
+    "name": "Course Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "course-interval-peak-concurrency",
+    "name": "Course Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "course-interval-span",
+    "name": "Course Interval Span",
+    "source": true
+  },
+  {
+    "slug": "course-interval-total-duration",
+    "name": "Course Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "course-interval-touching-pairs",
+    "name": "Course Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "course-interval-utilization",
+    "name": "Course Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "course-interval-zero-duration",
+    "name": "Course Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "course-prerequisite-map",
     "name": "Course Prerequisite Map",
     "source": true
@@ -3845,6 +4145,11 @@
     "source": true
   },
   {
+    "slug": "cpu-interval-contained-intervals",
+    "name": "Cpu Interval Contained Intervals",
+    "source": true
+  },
+  {
     "slug": "cpu-interval-count",
     "name": "Cpu Interval Count",
     "source": true
@@ -3855,8 +4160,28 @@
     "source": true
   },
   {
+    "slug": "cpu-interval-duplicate-intervals",
+    "name": "Cpu Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "cpu-interval-first-start",
+    "name": "Cpu Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "cpu-interval-gap-duration",
+    "name": "Cpu Interval Gap Duration",
+    "source": true
+  },
+  {
     "slug": "cpu-interval-gap-intervals",
     "name": "Cpu Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "cpu-interval-last-end",
+    "name": "Cpu Interval Last End",
     "source": true
   },
   {
@@ -3890,8 +4215,33 @@
     "source": true
   },
   {
+    "slug": "cpu-interval-peak-concurrency",
+    "name": "Cpu Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "cpu-interval-span",
+    "name": "Cpu Interval Span",
+    "source": true
+  },
+  {
     "slug": "cpu-interval-total-duration",
     "name": "Cpu Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "cpu-interval-touching-pairs",
+    "name": "Cpu Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "cpu-interval-utilization",
+    "name": "Cpu Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "cpu-interval-zero-duration",
+    "name": "Cpu Interval Zero Duration",
     "source": true
   },
   {
@@ -4795,6 +5145,106 @@
     "source": true
   },
   {
+    "slug": "database-interval-contained-intervals",
+    "name": "Database Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "database-interval-count",
+    "name": "Database Interval Count",
+    "source": true
+  },
+  {
+    "slug": "database-interval-covered-duration",
+    "name": "Database Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "database-interval-duplicate-intervals",
+    "name": "Database Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "database-interval-first-start",
+    "name": "Database Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "database-interval-gap-duration",
+    "name": "Database Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "database-interval-gap-intervals",
+    "name": "Database Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "database-interval-last-end",
+    "name": "Database Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "database-interval-max-duration",
+    "name": "Database Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "database-interval-mean-duration",
+    "name": "Database Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "database-interval-median-duration",
+    "name": "Database Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "database-interval-merged-intervals",
+    "name": "Database Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "database-interval-min-duration",
+    "name": "Database Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "database-interval-overlap-pairs",
+    "name": "Database Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "database-interval-peak-concurrency",
+    "name": "Database Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "database-interval-span",
+    "name": "Database Interval Span",
+    "source": true
+  },
+  {
+    "slug": "database-interval-total-duration",
+    "name": "Database Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "database-interval-touching-pairs",
+    "name": "Database Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "database-interval-utilization",
+    "name": "Database Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "database-interval-zero-duration",
+    "name": "Database Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "database-latency-series-consecutive-deltas",
     "name": "Database Latency Series Consecutive Deltas",
     "source": true
@@ -4967,6 +5417,106 @@
   {
     "slug": "delivery-duration-series-zero-count",
     "name": "Delivery Duration Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-contained-intervals",
+    "name": "Delivery Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-count",
+    "name": "Delivery Interval Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-covered-duration",
+    "name": "Delivery Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-duplicate-intervals",
+    "name": "Delivery Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-first-start",
+    "name": "Delivery Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-gap-duration",
+    "name": "Delivery Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-gap-intervals",
+    "name": "Delivery Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-last-end",
+    "name": "Delivery Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-max-duration",
+    "name": "Delivery Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-mean-duration",
+    "name": "Delivery Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-median-duration",
+    "name": "Delivery Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-merged-intervals",
+    "name": "Delivery Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-min-duration",
+    "name": "Delivery Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-overlap-pairs",
+    "name": "Delivery Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-peak-concurrency",
+    "name": "Delivery Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-span",
+    "name": "Delivery Interval Span",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-total-duration",
+    "name": "Delivery Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-touching-pairs",
+    "name": "Delivery Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-utilization",
+    "name": "Delivery Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "delivery-interval-zero-duration",
+    "name": "Delivery Interval Zero Duration",
     "source": true
   },
   {
@@ -5432,6 +5982,106 @@
   {
     "slug": "donation-csv-zero-values",
     "name": "Donation Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-contained-intervals",
+    "name": "Donation Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-count",
+    "name": "Donation Interval Count",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-covered-duration",
+    "name": "Donation Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-duplicate-intervals",
+    "name": "Donation Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-first-start",
+    "name": "Donation Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-gap-duration",
+    "name": "Donation Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-gap-intervals",
+    "name": "Donation Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-last-end",
+    "name": "Donation Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-max-duration",
+    "name": "Donation Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-mean-duration",
+    "name": "Donation Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-median-duration",
+    "name": "Donation Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-merged-intervals",
+    "name": "Donation Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-min-duration",
+    "name": "Donation Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-overlap-pairs",
+    "name": "Donation Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-peak-concurrency",
+    "name": "Donation Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-span",
+    "name": "Donation Interval Span",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-total-duration",
+    "name": "Donation Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-touching-pairs",
+    "name": "Donation Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-utilization",
+    "name": "Donation Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "donation-interval-zero-duration",
+    "name": "Donation Interval Zero Duration",
     "source": true
   },
   {
@@ -6827,6 +7477,106 @@
   {
     "slug": "event-attendance-series-zero-count",
     "name": "Event Attendance Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "event-interval-contained-intervals",
+    "name": "Event Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "event-interval-count",
+    "name": "Event Interval Count",
+    "source": true
+  },
+  {
+    "slug": "event-interval-covered-duration",
+    "name": "Event Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "event-interval-duplicate-intervals",
+    "name": "Event Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "event-interval-first-start",
+    "name": "Event Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "event-interval-gap-duration",
+    "name": "Event Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "event-interval-gap-intervals",
+    "name": "Event Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "event-interval-last-end",
+    "name": "Event Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "event-interval-max-duration",
+    "name": "Event Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "event-interval-mean-duration",
+    "name": "Event Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "event-interval-median-duration",
+    "name": "Event Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "event-interval-merged-intervals",
+    "name": "Event Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "event-interval-min-duration",
+    "name": "Event Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "event-interval-overlap-pairs",
+    "name": "Event Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "event-interval-peak-concurrency",
+    "name": "Event Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "event-interval-span",
+    "name": "Event Interval Span",
+    "source": true
+  },
+  {
+    "slug": "event-interval-total-duration",
+    "name": "Event Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "event-interval-touching-pairs",
+    "name": "Event Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "event-interval-utilization",
+    "name": "Event Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "event-interval-zero-duration",
+    "name": "Event Interval Zero Duration",
     "source": true
   },
   {
@@ -10485,6 +11235,106 @@
     "source": true
   },
   {
+    "slug": "library-interval-contained-intervals",
+    "name": "Library Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "library-interval-count",
+    "name": "Library Interval Count",
+    "source": true
+  },
+  {
+    "slug": "library-interval-covered-duration",
+    "name": "Library Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "library-interval-duplicate-intervals",
+    "name": "Library Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "library-interval-first-start",
+    "name": "Library Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "library-interval-gap-duration",
+    "name": "Library Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "library-interval-gap-intervals",
+    "name": "Library Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "library-interval-last-end",
+    "name": "Library Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "library-interval-max-duration",
+    "name": "Library Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "library-interval-mean-duration",
+    "name": "Library Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "library-interval-median-duration",
+    "name": "Library Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "library-interval-merged-intervals",
+    "name": "Library Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "library-interval-min-duration",
+    "name": "Library Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "library-interval-overlap-pairs",
+    "name": "Library Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "library-interval-peak-concurrency",
+    "name": "Library Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "library-interval-span",
+    "name": "Library Interval Span",
+    "source": true
+  },
+  {
+    "slug": "library-interval-total-duration",
+    "name": "Library Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "library-interval-touching-pairs",
+    "name": "Library Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "library-interval-utilization",
+    "name": "Library Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "library-interval-zero-duration",
+    "name": "Library Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "library-item-json-duplicate-ids",
     "name": "Library Item Json Duplicate Ids",
     "source": true
@@ -11302,6 +12152,106 @@
   {
     "slug": "manufacturing-inspection-dependency-total-effort",
     "name": "Manufacturing Inspection Dependency Total Effort",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-contained-intervals",
+    "name": "Manufacturing Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-count",
+    "name": "Manufacturing Interval Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-covered-duration",
+    "name": "Manufacturing Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-duplicate-intervals",
+    "name": "Manufacturing Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-first-start",
+    "name": "Manufacturing Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-gap-duration",
+    "name": "Manufacturing Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-gap-intervals",
+    "name": "Manufacturing Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-last-end",
+    "name": "Manufacturing Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-max-duration",
+    "name": "Manufacturing Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-mean-duration",
+    "name": "Manufacturing Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-median-duration",
+    "name": "Manufacturing Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-merged-intervals",
+    "name": "Manufacturing Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-min-duration",
+    "name": "Manufacturing Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-overlap-pairs",
+    "name": "Manufacturing Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-peak-concurrency",
+    "name": "Manufacturing Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-span",
+    "name": "Manufacturing Interval Span",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-total-duration",
+    "name": "Manufacturing Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-touching-pairs",
+    "name": "Manufacturing Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-utilization",
+    "name": "Manufacturing Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-interval-zero-duration",
+    "name": "Manufacturing Interval Zero Duration",
     "source": true
   },
   {
@@ -13177,6 +14127,106 @@
   {
     "slug": "packaging-cost-series-zero-count",
     "name": "Packaging Cost Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-contained-intervals",
+    "name": "Packaging Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-count",
+    "name": "Packaging Interval Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-covered-duration",
+    "name": "Packaging Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-duplicate-intervals",
+    "name": "Packaging Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-first-start",
+    "name": "Packaging Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-gap-duration",
+    "name": "Packaging Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-gap-intervals",
+    "name": "Packaging Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-last-end",
+    "name": "Packaging Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-max-duration",
+    "name": "Packaging Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-mean-duration",
+    "name": "Packaging Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-median-duration",
+    "name": "Packaging Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-merged-intervals",
+    "name": "Packaging Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-min-duration",
+    "name": "Packaging Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-overlap-pairs",
+    "name": "Packaging Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-peak-concurrency",
+    "name": "Packaging Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-span",
+    "name": "Packaging Interval Span",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-total-duration",
+    "name": "Packaging Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-touching-pairs",
+    "name": "Packaging Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-utilization",
+    "name": "Packaging Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "packaging-interval-zero-duration",
+    "name": "Packaging Interval Zero Duration",
     "source": true
   },
   {
@@ -15965,6 +17015,106 @@
     "source": true
   },
   {
+    "slug": "queue-interval-contained-intervals",
+    "name": "Queue Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-count",
+    "name": "Queue Interval Count",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-covered-duration",
+    "name": "Queue Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-duplicate-intervals",
+    "name": "Queue Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-first-start",
+    "name": "Queue Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-gap-duration",
+    "name": "Queue Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-gap-intervals",
+    "name": "Queue Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-last-end",
+    "name": "Queue Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-max-duration",
+    "name": "Queue Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-mean-duration",
+    "name": "Queue Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-median-duration",
+    "name": "Queue Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-merged-intervals",
+    "name": "Queue Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-min-duration",
+    "name": "Queue Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-overlap-pairs",
+    "name": "Queue Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-peak-concurrency",
+    "name": "Queue Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-span",
+    "name": "Queue Interval Span",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-total-duration",
+    "name": "Queue Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-touching-pairs",
+    "name": "Queue Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-utilization",
+    "name": "Queue Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "queue-interval-zero-duration",
+    "name": "Queue Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "queue-maintenance-dependency-blocked-tasks",
     "name": "Queue Maintenance Dependency Blocked Tasks",
     "source": true
@@ -17587,6 +18737,106 @@
   {
     "slug": "service-credit-review",
     "name": "Service Credit Review",
+    "source": true
+  },
+  {
+    "slug": "service-interval-contained-intervals",
+    "name": "Service Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "service-interval-count",
+    "name": "Service Interval Count",
+    "source": true
+  },
+  {
+    "slug": "service-interval-covered-duration",
+    "name": "Service Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "service-interval-duplicate-intervals",
+    "name": "Service Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "service-interval-first-start",
+    "name": "Service Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "service-interval-gap-duration",
+    "name": "Service Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "service-interval-gap-intervals",
+    "name": "Service Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "service-interval-last-end",
+    "name": "Service Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "service-interval-max-duration",
+    "name": "Service Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "service-interval-mean-duration",
+    "name": "Service Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "service-interval-median-duration",
+    "name": "Service Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "service-interval-merged-intervals",
+    "name": "Service Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "service-interval-min-duration",
+    "name": "Service Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "service-interval-overlap-pairs",
+    "name": "Service Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "service-interval-peak-concurrency",
+    "name": "Service Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "service-interval-span",
+    "name": "Service Interval Span",
+    "source": true
+  },
+  {
+    "slug": "service-interval-total-duration",
+    "name": "Service Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "service-interval-touching-pairs",
+    "name": "Service Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "service-interval-utilization",
+    "name": "Service Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "service-interval-zero-duration",
+    "name": "Service Interval Zero Duration",
     "source": true
   },
   {
