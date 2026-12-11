@@ -1,22 +1,12 @@
-# Apex Forge
+# Task deadline feasibility
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Golang%20Claude%203-blue?style=for-the-badge" />
-</p>
+Offline Python 3.10+ utility; no model inference. Uses supplied data only. Healthcare audit checks completeness, not clinical accuracy. Irrigation target is supplied by the operator, not inferred. Scheduling assumes all tasks available at time zero, one worker and no interruptions. Delivery timestamps must use consistent units.
 
-> Scalable Strategy for Personal Assistants
-
-## 🚀 Quick Start
 ```bash
-cd apex-forge-967
-pip install -r requirements.txt
-python app.py
+echo '{"tasks":[{"id":"B","duration":3,"deadline":4},{"id":"A","duration":2,"deadline":2}]}' | python agents/apex-forge-967/app.py
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
-
 <!-- awesome-ai-agents-brand -->
-**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi)
 
 Original authors and contributors retain their respective credits.

@@ -1,22 +1,12 @@
-# Apex Engine
+# Schema validation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Streamlit%20OpenAI-blue?style=for-the-badge" />
-</p>
+Offline Python 3.10+ utility; no model inference. Uses supplied data only. Healthcare audit checks completeness, not clinical accuracy. Irrigation target is supplied by the operator, not inferred. Scheduling assumes all tasks available at time zero, one worker and no interruptions. Delivery timestamps must use consistent units.
 
-> Smart Synthesis for Data Engineering AI
-
-## 🚀 Quick Start
 ```bash
-cd apex-engine-168
-pip install -r requirements.txt
-python app.py
+echo '{"rows":[{"id":"1"}],"schema":{"id":"integer"}}' | python agents/apex-engine-168/app.py
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
-
 <!-- awesome-ai-agents-brand -->
-**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi)
 
 Original authors and contributors retain their respective credits.

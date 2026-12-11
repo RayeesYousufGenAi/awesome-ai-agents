@@ -1,22 +1,12 @@
-# Apex Forge
+# Irrigation volume calculator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Supabase%20OpenAI-blue?style=for-the-badge" />
-</p>
+Offline Python 3.10+ utility; no model inference. Uses supplied data only. Healthcare audit checks completeness, not clinical accuracy. Irrigation target is supplied by the operator, not inferred. Scheduling assumes all tasks available at time zero, one worker and no interruptions. Delivery timestamps must use consistent units.
 
-> Intelligent Routing for AgriTech & Farming
-
-## 🚀 Quick Start
 ```bash
-cd apex-forge-882
-pip install -r requirements.txt
-python app.py
+echo '{"area_m2":100,"target_mm":5,"rainfall_mm":1,"efficiency":0.8}' | python agents/apex-forge-882/app.py
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
-
 <!-- awesome-ai-agents-brand -->
-**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi)
 
 Original authors and contributors retain their respective credits.
