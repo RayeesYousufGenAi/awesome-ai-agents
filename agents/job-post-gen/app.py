@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -46,7 +46,7 @@ if st.button("Draft Job Post ✍️"):
                 """
             )
             
-            response = llm.predict(prompt.format(title=title, vibe=company_vibe, reqs=key_reqs))
+            response = llm.invoke(prompt.format(title=title, vibe=company_vibe, reqs=key_reqs)).content
             
             st.success("Job Post Drafted!")
             st.markdown(response)

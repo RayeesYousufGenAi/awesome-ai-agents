@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -46,7 +46,7 @@ if st.button("Generate Invoice Structure 🛠️"):
                 """
             )
             
-            response = llm.predict(prompt.format(log=work_log, rate=rate))
+            response = llm.invoke(prompt.format(log=work_log, rate=rate)).content
             
             st.success("Invoice Ready!")
             st.markdown(response)

@@ -21,12 +21,13 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin improve/discovery-and-trust
             git reset --hard FETCH_HEAD
+            python scripts/migrate_prompts.py
             python scripts/brand_agents.py
             python scripts/brand_agents.py --check
             python scripts/build_catalog.py
             git add agents
             if git diff --cached --quiet; then exit 0; fi
-            git commit -m "Apply consistent collection branding while preserving author credits"
+            git commit -m "Apply collection-wide prompt migrations and branding"
             if git push origin HEAD:improve/discovery-and-trust; then exit 0; fi
           done
           exit 1
