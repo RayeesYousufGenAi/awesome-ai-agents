@@ -1,20 +1,14 @@
-# Apex Analyzer
+# Support queue shortest-job scheduling
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-PyTorch%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Deterministic Python CLI utility; no model or API required. Results depend on supplied inputs; review before operational use.
 
-> Real-Time Optimization for Customer Support AI
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-analyzer-330
-pip install -r requirements.txt
-python app.py
+python app.py '{"jobs":[{"id":"A","minutes":8},{"id":"B","minutes":3}]}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `[{"id":"B","wait":0},{"id":"A","wait":3}]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

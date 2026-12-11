@@ -1117,7 +1117,7 @@
   {
     "slug": "apex-analyzer-330",
     "name": "Apex Analyzer 330",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-architect-623",
@@ -1192,22 +1192,22 @@
   {
     "slug": "apex-optimizer",
     "name": "Apex Optimizer",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-optimizer-299",
     "name": "Apex Optimizer 299",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-oracle-515",
     "name": "Apex Oracle 515",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-oracle-719",
     "name": "Apex Oracle 719",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-pilot-884",

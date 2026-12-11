@@ -1,20 +1,14 @@
-# Apex Oracle
+# Workout calendar conflict checker
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Docker%20AutoGen-blue?style=for-the-badge" />
-</p>
+Deterministic Python CLI utility; no model or API required. Results depend on supplied inputs; review before operational use.
 
-> Algorithmic Routing for Fitness & Nutrition
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-oracle-719
-pip install -r requirements.txt
-python app.py
+python app.py '{"sessions":[{"id":"A","day":1,"start":60,"end":100},{"id":"B","day":1,"start":90,"end":120}]}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `[["A","B"]]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
