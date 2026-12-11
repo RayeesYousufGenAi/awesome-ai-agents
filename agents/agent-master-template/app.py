@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -43,7 +43,7 @@ if st.button("Generate Full Agent Scaffolding 🛠️"):
                 """
             )
             
-            response = llm.predict(prompt.format(name=agent_name, function=core_function))
+            response = llm.invoke(prompt.format(name=agent_name, function=core_function)).content
             
             st.success(f"Scaffolding for {agent_name} generated!")
             st.markdown(f"### [NEW] `agents/{agent_name.lower().replace(' ', '-')}/app.py`")

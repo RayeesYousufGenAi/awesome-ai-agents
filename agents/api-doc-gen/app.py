@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -42,7 +42,7 @@ if st.button("Generate Documentation 📝"):
                 """
             )
             
-            response = llm.predict(prompt.format(code=raw_code))
+            response = llm.invoke(prompt.format(code=raw_code)).content
             
             st.success("Documentation Ready!")
             st.markdown(response)

@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -42,7 +42,7 @@ if st.button("Generate Diagram 🖼️"):
                 """
             )
             
-            response = llm.predict(prompt.format(text=input_text))
+            response = llm.invoke(prompt.format(text=input_text)).content
             
             st.success("Diagram Generated!")
             st.code(response, language="mermaid")

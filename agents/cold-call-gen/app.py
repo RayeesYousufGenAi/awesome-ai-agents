@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -41,7 +41,7 @@ if st.button("Generate Script ☎️"):
                 """
             )
             
-            response = llm.predict(prompt.format(prod=product, who=prospect))
+            response = llm.invoke(prompt.format(prod=product, who=prospect)).content
             
             st.success("Script Finished!")
             st.markdown(response)

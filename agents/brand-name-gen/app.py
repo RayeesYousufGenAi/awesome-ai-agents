@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -44,7 +44,7 @@ if st.button("Generate Names 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(desc=description, industry=industry, vibe=vibe))
+            response = llm.invoke(prompt.format(desc=description, industry=industry, vibe=vibe)).content
             
             st.success("Branding Ideas Ready!")
             st.markdown(response)
