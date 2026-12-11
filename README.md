@@ -11,17 +11,17 @@ Maintained by [Rayees Yousuf](https://github.com/RayeesYousufGenAi), with commun
 [![License](https://img.shields.io/github/license/RayeesYousufGenAi/awesome-ai-agents)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 
-[Explore the catalog](CATALOG.md) · [Learn](TUTORIAL.md) · [Contribute](CONTRIBUTING.md) · [Ideas](IDEAS_BANK.md)
+[Explore the catalog](docs/catalog.json) · [Learn](TUTORIAL.md) · [Contribute](CONTRIBUTING.md) · [Ideas](IDEAS_BANK.md)
 
 ## Find your next AI project
 
 | Inventory | Count |
 |---|---:|
 | Agent directories (expansion milestone) | 10,000 |
-| Python source entries (reported milestone) | 9,321 |
-| Documentation scaffolds (reported milestone) | 679 |
+| Python source entries (catalog snapshot) | 9,393 |
+| Documentation scaffolds (catalog snapshot) | 607 |
 
-These counts describe repository structure, not tested or production-ready applications. The expansion milestone includes shared-runtime variants, not 10,000 independently validated agents. Counts are a milestone snapshot; regenerate the inventory with `python scripts/build_catalog.py` from the repository root. Release readiness requires runtime, security and functional-overlap review.
+Python source coverage: **93.93%**. The collection includes deterministic Python utilities, shared-runtime examples and LLM-powered projects. These counts describe repository structure, not tested or production-ready applications. The expansion milestone includes shared-runtime variants, not 10,000 independently validated agents. Counts are a milestone snapshot; regenerate the inventory with `python scripts/build_catalog.py` from the repository root. Release readiness requires runtime, security and functional-overlap review.
 
 ## Start here
 
