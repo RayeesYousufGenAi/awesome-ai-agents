@@ -445,6 +445,106 @@
     "source": true
   },
   {
+    "slug": "advertising-interval-contained-intervals",
+    "name": "Advertising Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-count",
+    "name": "Advertising Interval Count",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-covered-duration",
+    "name": "Advertising Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-duplicate-intervals",
+    "name": "Advertising Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-first-start",
+    "name": "Advertising Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-gap-duration",
+    "name": "Advertising Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-gap-intervals",
+    "name": "Advertising Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-last-end",
+    "name": "Advertising Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-max-duration",
+    "name": "Advertising Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-mean-duration",
+    "name": "Advertising Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-median-duration",
+    "name": "Advertising Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-merged-intervals",
+    "name": "Advertising Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-min-duration",
+    "name": "Advertising Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-overlap-pairs",
+    "name": "Advertising Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-peak-concurrency",
+    "name": "Advertising Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-span",
+    "name": "Advertising Interval Span",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-total-duration",
+    "name": "Advertising Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-touching-pairs",
+    "name": "Advertising Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-utilization",
+    "name": "Advertising Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "advertising-interval-zero-duration",
+    "name": "Advertising Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "advertising-review-dependency-blocked-tasks",
     "name": "Advertising Review Dependency Blocked Tasks",
     "source": true
@@ -1825,6 +1925,106 @@
     "source": true
   },
   {
+    "slug": "booking-interval-contained-intervals",
+    "name": "Booking Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-count",
+    "name": "Booking Interval Count",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-covered-duration",
+    "name": "Booking Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-duplicate-intervals",
+    "name": "Booking Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-first-start",
+    "name": "Booking Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-gap-duration",
+    "name": "Booking Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-gap-intervals",
+    "name": "Booking Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-last-end",
+    "name": "Booking Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-max-duration",
+    "name": "Booking Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-mean-duration",
+    "name": "Booking Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-median-duration",
+    "name": "Booking Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-merged-intervals",
+    "name": "Booking Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-min-duration",
+    "name": "Booking Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-overlap-pairs",
+    "name": "Booking Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-peak-concurrency",
+    "name": "Booking Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-span",
+    "name": "Booking Interval Span",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-total-duration",
+    "name": "Booking Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-touching-pairs",
+    "name": "Booking Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-utilization",
+    "name": "Booking Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "booking-interval-zero-duration",
+    "name": "Booking Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "booking-value-series-consecutive-deltas",
     "name": "Booking Value Series Consecutive Deltas",
     "source": true
@@ -2132,6 +2332,106 @@
   {
     "slug": "campaign-attribution-review",
     "name": "Campaign Attribution Review",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-contained-intervals",
+    "name": "Campaign Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-count",
+    "name": "Campaign Interval Count",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-covered-duration",
+    "name": "Campaign Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-duplicate-intervals",
+    "name": "Campaign Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-first-start",
+    "name": "Campaign Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-gap-duration",
+    "name": "Campaign Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-gap-intervals",
+    "name": "Campaign Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-last-end",
+    "name": "Campaign Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-max-duration",
+    "name": "Campaign Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-mean-duration",
+    "name": "Campaign Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-median-duration",
+    "name": "Campaign Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-merged-intervals",
+    "name": "Campaign Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-min-duration",
+    "name": "Campaign Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-overlap-pairs",
+    "name": "Campaign Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-peak-concurrency",
+    "name": "Campaign Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-span",
+    "name": "Campaign Interval Span",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-total-duration",
+    "name": "Campaign Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-touching-pairs",
+    "name": "Campaign Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-utilization",
+    "name": "Campaign Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "campaign-interval-zero-duration",
+    "name": "Campaign Interval Zero Duration",
     "source": true
   },
   {
@@ -5660,6 +5960,106 @@
     "source": true
   },
   {
+    "slug": "email-interval-contained-intervals",
+    "name": "Email Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "email-interval-count",
+    "name": "Email Interval Count",
+    "source": true
+  },
+  {
+    "slug": "email-interval-covered-duration",
+    "name": "Email Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "email-interval-duplicate-intervals",
+    "name": "Email Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "email-interval-first-start",
+    "name": "Email Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "email-interval-gap-duration",
+    "name": "Email Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "email-interval-gap-intervals",
+    "name": "Email Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "email-interval-last-end",
+    "name": "Email Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "email-interval-max-duration",
+    "name": "Email Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "email-interval-mean-duration",
+    "name": "Email Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "email-interval-median-duration",
+    "name": "Email Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "email-interval-merged-intervals",
+    "name": "Email Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "email-interval-min-duration",
+    "name": "Email Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "email-interval-overlap-pairs",
+    "name": "Email Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "email-interval-peak-concurrency",
+    "name": "Email Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "email-interval-span",
+    "name": "Email Interval Span",
+    "source": true
+  },
+  {
+    "slug": "email-interval-total-duration",
+    "name": "Email Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "email-interval-touching-pairs",
+    "name": "Email Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "email-interval-utilization",
+    "name": "Email Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "email-interval-zero-duration",
+    "name": "Email Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "email-personalizer",
     "name": "Email Personalizer",
     "source": true
@@ -5837,6 +6237,106 @@
   {
     "slug": "energy-efficiency-evidence",
     "name": "Energy Efficiency Evidence",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-contained-intervals",
+    "name": "Energy Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-count",
+    "name": "Energy Interval Count",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-covered-duration",
+    "name": "Energy Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-duplicate-intervals",
+    "name": "Energy Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-first-start",
+    "name": "Energy Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-gap-duration",
+    "name": "Energy Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-gap-intervals",
+    "name": "Energy Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-last-end",
+    "name": "Energy Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-max-duration",
+    "name": "Energy Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-mean-duration",
+    "name": "Energy Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-median-duration",
+    "name": "Energy Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-merged-intervals",
+    "name": "Energy Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-min-duration",
+    "name": "Energy Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-overlap-pairs",
+    "name": "Energy Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-peak-concurrency",
+    "name": "Energy Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-span",
+    "name": "Energy Interval Span",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-total-duration",
+    "name": "Energy Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-touching-pairs",
+    "name": "Energy Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-utilization",
+    "name": "Energy Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "energy-interval-zero-duration",
+    "name": "Energy Interval Zero Duration",
     "source": true
   },
   {
@@ -6705,6 +7205,106 @@
     "source": true
   },
   {
+    "slug": "fleet-interval-contained-intervals",
+    "name": "Fleet Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-count",
+    "name": "Fleet Interval Count",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-covered-duration",
+    "name": "Fleet Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-duplicate-intervals",
+    "name": "Fleet Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-first-start",
+    "name": "Fleet Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-gap-duration",
+    "name": "Fleet Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-gap-intervals",
+    "name": "Fleet Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-last-end",
+    "name": "Fleet Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-max-duration",
+    "name": "Fleet Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-mean-duration",
+    "name": "Fleet Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-median-duration",
+    "name": "Fleet Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-merged-intervals",
+    "name": "Fleet Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-min-duration",
+    "name": "Fleet Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-overlap-pairs",
+    "name": "Fleet Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-peak-concurrency",
+    "name": "Fleet Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-span",
+    "name": "Fleet Interval Span",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-total-duration",
+    "name": "Fleet Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-touching-pairs",
+    "name": "Fleet Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-utilization",
+    "name": "Fleet Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "fleet-interval-zero-duration",
+    "name": "Fleet Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "fleet-mileage-series-consecutive-deltas",
     "name": "Fleet Mileage Series Consecutive Deltas",
     "source": true
@@ -7042,6 +7642,106 @@
   {
     "slug": "freight-quote-comparison",
     "name": "Freight Quote Comparison",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-contained-intervals",
+    "name": "Fuel Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-count",
+    "name": "Fuel Interval Count",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-covered-duration",
+    "name": "Fuel Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-duplicate-intervals",
+    "name": "Fuel Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-first-start",
+    "name": "Fuel Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-gap-duration",
+    "name": "Fuel Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-gap-intervals",
+    "name": "Fuel Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-last-end",
+    "name": "Fuel Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-max-duration",
+    "name": "Fuel Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-mean-duration",
+    "name": "Fuel Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-median-duration",
+    "name": "Fuel Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-merged-intervals",
+    "name": "Fuel Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-min-duration",
+    "name": "Fuel Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-overlap-pairs",
+    "name": "Fuel Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-peak-concurrency",
+    "name": "Fuel Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-span",
+    "name": "Fuel Interval Span",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-total-duration",
+    "name": "Fuel Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-touching-pairs",
+    "name": "Fuel Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-utilization",
+    "name": "Fuel Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "fuel-interval-zero-duration",
+    "name": "Fuel Interval Zero Duration",
     "source": true
   },
   {
@@ -7662,6 +8362,106 @@
   {
     "slug": "hotel-checkin-dependency-total-effort",
     "name": "Hotel Checkin Dependency Total Effort",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-contained-intervals",
+    "name": "Hotel Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-count",
+    "name": "Hotel Interval Count",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-covered-duration",
+    "name": "Hotel Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-duplicate-intervals",
+    "name": "Hotel Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-first-start",
+    "name": "Hotel Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-gap-duration",
+    "name": "Hotel Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-gap-intervals",
+    "name": "Hotel Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-last-end",
+    "name": "Hotel Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-max-duration",
+    "name": "Hotel Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-mean-duration",
+    "name": "Hotel Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-median-duration",
+    "name": "Hotel Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-merged-intervals",
+    "name": "Hotel Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-min-duration",
+    "name": "Hotel Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-overlap-pairs",
+    "name": "Hotel Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-peak-concurrency",
+    "name": "Hotel Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-span",
+    "name": "Hotel Interval Span",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-total-duration",
+    "name": "Hotel Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-touching-pairs",
+    "name": "Hotel Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-utilization",
+    "name": "Hotel Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "hotel-interval-zero-duration",
+    "name": "Hotel Interval Zero Duration",
     "source": true
   },
   {
@@ -9662,6 +10462,106 @@
   {
     "slug": "lyrics-writer",
     "name": "Lyrics Writer",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-contained-intervals",
+    "name": "Machine Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-count",
+    "name": "Machine Interval Count",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-covered-duration",
+    "name": "Machine Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-duplicate-intervals",
+    "name": "Machine Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-first-start",
+    "name": "Machine Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-gap-duration",
+    "name": "Machine Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-gap-intervals",
+    "name": "Machine Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-last-end",
+    "name": "Machine Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-max-duration",
+    "name": "Machine Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-mean-duration",
+    "name": "Machine Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-median-duration",
+    "name": "Machine Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-merged-intervals",
+    "name": "Machine Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-min-duration",
+    "name": "Machine Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-overlap-pairs",
+    "name": "Machine Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-peak-concurrency",
+    "name": "Machine Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-span",
+    "name": "Machine Interval Span",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-total-duration",
+    "name": "Machine Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-touching-pairs",
+    "name": "Machine Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-utilization",
+    "name": "Machine Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "machine-interval-zero-duration",
+    "name": "Machine Interval Zero Duration",
     "source": true
   },
   {
@@ -12805,6 +13705,11 @@
     "source": true
   },
   {
+    "slug": "production-interval-contained-intervals",
+    "name": "Production Interval Contained Intervals",
+    "source": true
+  },
+  {
     "slug": "production-interval-count",
     "name": "Production Interval Count",
     "source": true
@@ -12815,8 +13720,28 @@
     "source": true
   },
   {
+    "slug": "production-interval-duplicate-intervals",
+    "name": "Production Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "production-interval-first-start",
+    "name": "Production Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "production-interval-gap-duration",
+    "name": "Production Interval Gap Duration",
+    "source": true
+  },
+  {
     "slug": "production-interval-gap-intervals",
     "name": "Production Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "production-interval-last-end",
+    "name": "Production Interval Last End",
     "source": true
   },
   {
@@ -12850,8 +13775,33 @@
     "source": true
   },
   {
+    "slug": "production-interval-peak-concurrency",
+    "name": "Production Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "production-interval-span",
+    "name": "Production Interval Span",
+    "source": true
+  },
+  {
     "slug": "production-interval-total-duration",
     "name": "Production Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "production-interval-touching-pairs",
+    "name": "Production Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "production-interval-utilization",
+    "name": "Production Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "production-interval-zero-duration",
+    "name": "Production Interval Zero Duration",
     "source": true
   },
   {
@@ -15175,6 +16125,106 @@
     "source": true
   },
   {
+    "slug": "retail-interval-contained-intervals",
+    "name": "Retail Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-count",
+    "name": "Retail Interval Count",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-covered-duration",
+    "name": "Retail Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-duplicate-intervals",
+    "name": "Retail Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-first-start",
+    "name": "Retail Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-gap-duration",
+    "name": "Retail Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-gap-intervals",
+    "name": "Retail Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-last-end",
+    "name": "Retail Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-max-duration",
+    "name": "Retail Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-mean-duration",
+    "name": "Retail Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-median-duration",
+    "name": "Retail Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-merged-intervals",
+    "name": "Retail Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-min-duration",
+    "name": "Retail Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-overlap-pairs",
+    "name": "Retail Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-peak-concurrency",
+    "name": "Retail Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-span",
+    "name": "Retail Interval Span",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-total-duration",
+    "name": "Retail Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-touching-pairs",
+    "name": "Retail Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-utilization",
+    "name": "Retail Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "retail-interval-zero-duration",
+    "name": "Retail Interval Zero Duration",
+    "source": true
+  },
+  {
     "slug": "retail-opening-dependency-blocked-tasks",
     "name": "Retail Opening Dependency Blocked Tasks",
     "source": true
@@ -16727,6 +17777,106 @@
   {
     "slug": "store-closing-dependency-total-effort",
     "name": "Store Closing Dependency Total Effort",
+    "source": true
+  },
+  {
+    "slug": "store-interval-contained-intervals",
+    "name": "Store Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "store-interval-count",
+    "name": "Store Interval Count",
+    "source": true
+  },
+  {
+    "slug": "store-interval-covered-duration",
+    "name": "Store Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "store-interval-duplicate-intervals",
+    "name": "Store Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "store-interval-first-start",
+    "name": "Store Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "store-interval-gap-duration",
+    "name": "Store Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "store-interval-gap-intervals",
+    "name": "Store Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "store-interval-last-end",
+    "name": "Store Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "store-interval-max-duration",
+    "name": "Store Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "store-interval-mean-duration",
+    "name": "Store Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "store-interval-median-duration",
+    "name": "Store Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "store-interval-merged-intervals",
+    "name": "Store Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "store-interval-min-duration",
+    "name": "Store Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "store-interval-overlap-pairs",
+    "name": "Store Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "store-interval-peak-concurrency",
+    "name": "Store Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "store-interval-span",
+    "name": "Store Interval Span",
+    "source": true
+  },
+  {
+    "slug": "store-interval-total-duration",
+    "name": "Store Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "store-interval-touching-pairs",
+    "name": "Store Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "store-interval-utilization",
+    "name": "Store Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "store-interval-zero-duration",
+    "name": "Store Interval Zero Duration",
     "source": true
   },
   {
@@ -20642,6 +21792,106 @@
   {
     "slug": "water-audit-dependency-total-effort",
     "name": "Water Audit Dependency Total Effort",
+    "source": true
+  },
+  {
+    "slug": "water-interval-contained-intervals",
+    "name": "Water Interval Contained Intervals",
+    "source": true
+  },
+  {
+    "slug": "water-interval-count",
+    "name": "Water Interval Count",
+    "source": true
+  },
+  {
+    "slug": "water-interval-covered-duration",
+    "name": "Water Interval Covered Duration",
+    "source": true
+  },
+  {
+    "slug": "water-interval-duplicate-intervals",
+    "name": "Water Interval Duplicate Intervals",
+    "source": true
+  },
+  {
+    "slug": "water-interval-first-start",
+    "name": "Water Interval First Start",
+    "source": true
+  },
+  {
+    "slug": "water-interval-gap-duration",
+    "name": "Water Interval Gap Duration",
+    "source": true
+  },
+  {
+    "slug": "water-interval-gap-intervals",
+    "name": "Water Interval Gap Intervals",
+    "source": true
+  },
+  {
+    "slug": "water-interval-last-end",
+    "name": "Water Interval Last End",
+    "source": true
+  },
+  {
+    "slug": "water-interval-max-duration",
+    "name": "Water Interval Max Duration",
+    "source": true
+  },
+  {
+    "slug": "water-interval-mean-duration",
+    "name": "Water Interval Mean Duration",
+    "source": true
+  },
+  {
+    "slug": "water-interval-median-duration",
+    "name": "Water Interval Median Duration",
+    "source": true
+  },
+  {
+    "slug": "water-interval-merged-intervals",
+    "name": "Water Interval Merged Intervals",
+    "source": true
+  },
+  {
+    "slug": "water-interval-min-duration",
+    "name": "Water Interval Min Duration",
+    "source": true
+  },
+  {
+    "slug": "water-interval-overlap-pairs",
+    "name": "Water Interval Overlap Pairs",
+    "source": true
+  },
+  {
+    "slug": "water-interval-peak-concurrency",
+    "name": "Water Interval Peak Concurrency",
+    "source": true
+  },
+  {
+    "slug": "water-interval-span",
+    "name": "Water Interval Span",
+    "source": true
+  },
+  {
+    "slug": "water-interval-total-duration",
+    "name": "Water Interval Total Duration",
+    "source": true
+  },
+  {
+    "slug": "water-interval-touching-pairs",
+    "name": "Water Interval Touching Pairs",
+    "source": true
+  },
+  {
+    "slug": "water-interval-utilization",
+    "name": "Water Interval Utilization",
+    "source": true
+  },
+  {
+    "slug": "water-interval-zero-duration",
+    "name": "Water Interval Zero Duration",
     "source": true
   },
   {
