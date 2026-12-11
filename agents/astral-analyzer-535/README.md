@@ -1,20 +1,11 @@
-# Astral Analyzer
+# Transport emissions route comparison
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-PyTorch%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Real-Time Routing for Climate Tech & ESG
-
-## 🚀 Quick Start
 ```bash
-cd astral-analyzer-535
-pip install -r requirements.txt
-python app.py
+python app.py '{"routes":[{"id":"a","segments":[{"km":10,"factor":2}]},{"id":"b","segments":[{"km":5,"factor":1}]}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `[{"id":"b","emissions":5},{"id":"a","emissions":20}]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

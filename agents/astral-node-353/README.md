@@ -1,20 +1,11 @@
-# Astral Node
+# Furniture area occupancy ratio
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-FastAPI%20LangChain-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Intelligent Workflows for Interior Architecture
-
-## 🚀 Quick Start
 ```bash
-cd astral-node-353
-pip install -r requirements.txt
-python app.py
+python app.py '{"room_area":20,"footprints":[[2,2],[1,1]]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `0.25`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

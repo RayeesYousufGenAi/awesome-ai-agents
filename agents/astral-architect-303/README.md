@@ -1,20 +1,11 @@
-# Astral Architect
+# Data partition skew report
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Golang%20Claude%203-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Automated Processing for Data Engineering AI
-
-## 🚀 Quick Start
 ```bash
-cd astral-architect-303
-pip install -r requirements.txt
-python app.py
+python app.py '{"counts":[10,30]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"mean":20,"max_ratio":1.5}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

@@ -1,20 +1,11 @@
-# Astral Hub
+# Automation retry delay schedule
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Node.js%20Anthropic-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Algorithmic Synthesis for No-Code Automations
-
-## 🚀 Quick Start
 ```bash
-cd astral-hub-267
-pip install -r requirements.txt
-python app.py
+python app.py '{"attempts":4,"base":2,"cap":5}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `[2,4,5,5]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

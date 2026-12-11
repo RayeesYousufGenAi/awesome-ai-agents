@@ -1,20 +1,11 @@
-# Astral Bot DJ
+# Audio crossfade envelope
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-LangChain%20OpenAI-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Adaptive Management for Music & Audio Synthesis
-
-## 🚀 Quick Start
 ```bash
-cd astral-bot-dj-338
-pip install -r requirements.txt
-python app.py
+python app.py '{"frames":3}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `[[1,0],[0.5,0.5],[0,1]]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

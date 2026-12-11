@@ -1,20 +1,11 @@
-# Astral Analyzer
+# Video storage estimator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Rust%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Predictive Workflows for Video Production AI
-
-## 🚀 Quick Start
 ```bash
-cd astral-analyzer-877
-pip install -r requirements.txt
-python app.py
+python app.py '{"clips":[{"seconds":8,"mbps":10}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `10`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

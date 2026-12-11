@@ -1,20 +1,11 @@
-# Astral Engine
+# Interior finish material estimator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-CrewAI%20Claude%203-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Automated Management for Interior Architecture
-
-## 🚀 Quick Start
 ```bash
-cd astral-engine-223
-pip install -r requirements.txt
-python app.py
+python app.py '{"walls":[{"width":5,"height":3,"openings":2}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `13`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

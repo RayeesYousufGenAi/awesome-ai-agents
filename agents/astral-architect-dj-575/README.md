@@ -1,20 +1,11 @@
-# Astral Architect DJ
+# Audio sample peak analysis
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Golang%20Claude%203-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Autonomous Analytics for Music & Audio Synthesis
-
-## 🚀 Quick Start
 ```bash
-cd astral-architect-dj-575
-pip install -r requirements.txt
-python app.py
+python app.py '{"samples":[-1,1]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"peak":1,"rms":1}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

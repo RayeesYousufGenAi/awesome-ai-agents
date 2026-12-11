@@ -1,20 +1,11 @@
-# Astral Pilot
+# Fashion size stock allocation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-React%20Pinecone-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Automated Workflows for Fashion & Design
-
-## 🚀 Quick Start
 ```bash
-cd astral-pilot-889
-pip install -r requirements.txt
-python app.py
+python app.py '{"stock":5,"weights":{"S":1,"M":2}}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"S":2,"M":3}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
