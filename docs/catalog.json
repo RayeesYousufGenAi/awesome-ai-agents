@@ -1535,6 +1535,106 @@
     "source": true
   },
   {
+    "slug": "api-tag-set-dice",
+    "name": "Api Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-disjoint",
+    "name": "Api Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-equality",
+    "name": "Api Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-intersection",
+    "name": "Api Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-jaccard",
+    "name": "Api Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-left-coverage",
+    "name": "Api Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-left-duplicates",
+    "name": "Api Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-left-only",
+    "name": "Api Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-left-size",
+    "name": "Api Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-overlap-coefficient",
+    "name": "Api Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-right-coverage",
+    "name": "Api Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-right-duplicates",
+    "name": "Api Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-right-only",
+    "name": "Api Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-right-size",
+    "name": "Api Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-shared-count",
+    "name": "Api Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-subset",
+    "name": "Api Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-superset",
+    "name": "Api Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-symmetric-difference",
+    "name": "Api Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-union",
+    "name": "Api Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "api-tag-set-union-count",
+    "name": "Api Tag Set Union Count",
+    "source": true
+  },
+  {
     "slug": "appointment-booking-dependency-blocked-tasks",
     "name": "Appointment Booking Dependency Blocked Tasks",
     "source": true
@@ -6797,6 +6897,106 @@
   {
     "slug": "customer-success-status-consistency-check",
     "name": "Customer Success Status Consistency Check",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-dice",
+    "name": "Customer Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-disjoint",
+    "name": "Customer Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-equality",
+    "name": "Customer Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-intersection",
+    "name": "Customer Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-jaccard",
+    "name": "Customer Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-left-coverage",
+    "name": "Customer Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-left-duplicates",
+    "name": "Customer Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-left-only",
+    "name": "Customer Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-left-size",
+    "name": "Customer Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-overlap-coefficient",
+    "name": "Customer Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-right-coverage",
+    "name": "Customer Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-right-duplicates",
+    "name": "Customer Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-right-only",
+    "name": "Customer Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-right-size",
+    "name": "Customer Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-shared-count",
+    "name": "Customer Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-subset",
+    "name": "Customer Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-superset",
+    "name": "Customer Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-symmetric-difference",
+    "name": "Customer Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-union",
+    "name": "Customer Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "customer-tag-set-union-count",
+    "name": "Customer Tag Set Union Count",
     "source": true
   },
   {
@@ -15345,6 +15545,106 @@
     "source": true
   },
   {
+    "slug": "invoice-tag-set-dice",
+    "name": "Invoice Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-disjoint",
+    "name": "Invoice Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-equality",
+    "name": "Invoice Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-intersection",
+    "name": "Invoice Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-jaccard",
+    "name": "Invoice Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-left-coverage",
+    "name": "Invoice Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-left-duplicates",
+    "name": "Invoice Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-left-only",
+    "name": "Invoice Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-left-size",
+    "name": "Invoice Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-overlap-coefficient",
+    "name": "Invoice Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-right-coverage",
+    "name": "Invoice Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-right-duplicates",
+    "name": "Invoice Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-right-only",
+    "name": "Invoice Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-right-size",
+    "name": "Invoice Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-shared-count",
+    "name": "Invoice Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-subset",
+    "name": "Invoice Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-superset",
+    "name": "Invoice Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-symmetric-difference",
+    "name": "Invoice Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-union",
+    "name": "Invoice Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "invoice-tag-set-union-count",
+    "name": "Invoice Tag Set Union Count",
+    "source": true
+  },
+  {
     "slug": "invoice-tax-field-review",
     "name": "Invoice Tax Field Review",
     "source": true
@@ -19630,6 +19930,106 @@
     "source": true
   },
   {
+    "slug": "order-tag-set-dice",
+    "name": "Order Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-disjoint",
+    "name": "Order Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-equality",
+    "name": "Order Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-intersection",
+    "name": "Order Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-jaccard",
+    "name": "Order Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-left-coverage",
+    "name": "Order Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-left-duplicates",
+    "name": "Order Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-left-only",
+    "name": "Order Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-left-size",
+    "name": "Order Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-overlap-coefficient",
+    "name": "Order Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-right-coverage",
+    "name": "Order Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-right-duplicates",
+    "name": "Order Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-right-only",
+    "name": "Order Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-right-size",
+    "name": "Order Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-shared-count",
+    "name": "Order Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-subset",
+    "name": "Order Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-superset",
+    "name": "Order Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-symmetric-difference",
+    "name": "Order Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-union",
+    "name": "Order Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "order-tag-set-union-count",
+    "name": "Order Tag Set Union Count",
+    "source": true
+  },
+  {
     "slug": "order-value-series-consecutive-deltas",
     "name": "Order Value Series Consecutive Deltas",
     "source": true
@@ -20482,6 +20882,106 @@
   {
     "slug": "parcel-interval-zero-duration",
     "name": "Parcel Interval Zero Duration",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-dice",
+    "name": "Parcel Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-disjoint",
+    "name": "Parcel Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-equality",
+    "name": "Parcel Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-intersection",
+    "name": "Parcel Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-jaccard",
+    "name": "Parcel Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-left-coverage",
+    "name": "Parcel Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-left-duplicates",
+    "name": "Parcel Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-left-only",
+    "name": "Parcel Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-left-size",
+    "name": "Parcel Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-overlap-coefficient",
+    "name": "Parcel Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-right-coverage",
+    "name": "Parcel Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-right-duplicates",
+    "name": "Parcel Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-right-only",
+    "name": "Parcel Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-right-size",
+    "name": "Parcel Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-shared-count",
+    "name": "Parcel Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-subset",
+    "name": "Parcel Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-superset",
+    "name": "Parcel Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-symmetric-difference",
+    "name": "Parcel Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-union",
+    "name": "Parcel Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "parcel-tag-set-union-count",
+    "name": "Parcel Tag Set Union Count",
     "source": true
   },
   {
@@ -21752,6 +22252,56 @@
   {
     "slug": "production-run-csv-zero-values",
     "name": "Production Run Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-dice",
+    "name": "Production Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-intersection",
+    "name": "Production Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-jaccard",
+    "name": "Production Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-left-coverage",
+    "name": "Production Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-left-only",
+    "name": "Production Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-overlap-coefficient",
+    "name": "Production Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-right-coverage",
+    "name": "Production Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-right-only",
+    "name": "Production Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-symmetric-difference",
+    "name": "Production Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "production-tag-set-union",
+    "name": "Production Tag Set Union",
     "source": true
   },
   {
@@ -26855,6 +27405,106 @@
     "source": true
   },
   {
+    "slug": "shipment-tag-set-dice",
+    "name": "Shipment Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-disjoint",
+    "name": "Shipment Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-equality",
+    "name": "Shipment Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-intersection",
+    "name": "Shipment Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-jaccard",
+    "name": "Shipment Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-left-coverage",
+    "name": "Shipment Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-left-duplicates",
+    "name": "Shipment Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-left-only",
+    "name": "Shipment Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-left-size",
+    "name": "Shipment Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-overlap-coefficient",
+    "name": "Shipment Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-right-coverage",
+    "name": "Shipment Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-right-duplicates",
+    "name": "Shipment Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-right-only",
+    "name": "Shipment Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-right-size",
+    "name": "Shipment Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-shared-count",
+    "name": "Shipment Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-subset",
+    "name": "Shipment Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-superset",
+    "name": "Shipment Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-symmetric-difference",
+    "name": "Shipment Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-union",
+    "name": "Shipment Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "shipment-tag-set-union-count",
+    "name": "Shipment Tag Set Union Count",
+    "source": true
+  },
+  {
     "slug": "shipment-weight-series-consecutive-deltas",
     "name": "Shipment Weight Series Consecutive Deltas",
     "source": true
@@ -29345,6 +29995,106 @@
     "source": true
   },
   {
+    "slug": "supplier-tag-set-dice",
+    "name": "Supplier Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-disjoint",
+    "name": "Supplier Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-equality",
+    "name": "Supplier Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-intersection",
+    "name": "Supplier Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-jaccard",
+    "name": "Supplier Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-left-coverage",
+    "name": "Supplier Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-left-duplicates",
+    "name": "Supplier Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-left-only",
+    "name": "Supplier Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-left-size",
+    "name": "Supplier Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-overlap-coefficient",
+    "name": "Supplier Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-right-coverage",
+    "name": "Supplier Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-right-duplicates",
+    "name": "Supplier Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-right-only",
+    "name": "Supplier Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-right-size",
+    "name": "Supplier Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-shared-count",
+    "name": "Supplier Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-subset",
+    "name": "Supplier Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-superset",
+    "name": "Supplier Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-symmetric-difference",
+    "name": "Supplier Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-union",
+    "name": "Supplier Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "supplier-tag-set-union-count",
+    "name": "Supplier Tag Set Union Count",
+    "source": true
+  },
+  {
     "slug": "support-article-text-date-inventory",
     "name": "Support Article Text Date Inventory",
     "source": true
@@ -29802,6 +30552,106 @@
   {
     "slug": "support-resolution-series-zero-count",
     "name": "Support Resolution Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-dice",
+    "name": "Support Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-disjoint",
+    "name": "Support Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-equality",
+    "name": "Support Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-intersection",
+    "name": "Support Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-jaccard",
+    "name": "Support Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-left-coverage",
+    "name": "Support Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-left-duplicates",
+    "name": "Support Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-left-only",
+    "name": "Support Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-left-size",
+    "name": "Support Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-overlap-coefficient",
+    "name": "Support Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-right-coverage",
+    "name": "Support Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-right-duplicates",
+    "name": "Support Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-right-only",
+    "name": "Support Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-right-size",
+    "name": "Support Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-shared-count",
+    "name": "Support Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-subset",
+    "name": "Support Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-superset",
+    "name": "Support Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-symmetric-difference",
+    "name": "Support Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-union",
+    "name": "Support Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "support-tag-set-union-count",
+    "name": "Support Tag Set Union Count",
     "source": true
   },
   {
@@ -30317,6 +31167,106 @@
   {
     "slug": "survey-score-series-zero-count",
     "name": "Survey Score Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-dice",
+    "name": "Survey Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-disjoint",
+    "name": "Survey Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-equality",
+    "name": "Survey Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-intersection",
+    "name": "Survey Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-jaccard",
+    "name": "Survey Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-left-coverage",
+    "name": "Survey Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-left-duplicates",
+    "name": "Survey Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-left-only",
+    "name": "Survey Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-left-size",
+    "name": "Survey Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-overlap-coefficient",
+    "name": "Survey Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-right-coverage",
+    "name": "Survey Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-right-duplicates",
+    "name": "Survey Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-right-only",
+    "name": "Survey Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-right-size",
+    "name": "Survey Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-shared-count",
+    "name": "Survey Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-subset",
+    "name": "Survey Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-superset",
+    "name": "Survey Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-symmetric-difference",
+    "name": "Survey Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-union",
+    "name": "Survey Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "survey-tag-set-union-count",
+    "name": "Survey Tag Set Union Count",
     "source": true
   },
   {
@@ -32245,6 +33195,106 @@
     "source": true
   },
   {
+    "slug": "training-tag-set-dice",
+    "name": "Training Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-disjoint",
+    "name": "Training Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-equality",
+    "name": "Training Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-intersection",
+    "name": "Training Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-jaccard",
+    "name": "Training Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-left-coverage",
+    "name": "Training Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-left-duplicates",
+    "name": "Training Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-left-only",
+    "name": "Training Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-left-size",
+    "name": "Training Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-overlap-coefficient",
+    "name": "Training Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-right-coverage",
+    "name": "Training Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-right-duplicates",
+    "name": "Training Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-right-only",
+    "name": "Training Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-right-size",
+    "name": "Training Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-shared-count",
+    "name": "Training Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-subset",
+    "name": "Training Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-superset",
+    "name": "Training Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-symmetric-difference",
+    "name": "Training Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-union",
+    "name": "Training Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "training-tag-set-union-count",
+    "name": "Training Tag Set Union Count",
+    "source": true
+  },
+  {
     "slug": "translation-brief-text-date-inventory",
     "name": "Translation Brief Text Date Inventory",
     "source": true
@@ -33780,6 +34830,106 @@
     "source": true
   },
   {
+    "slug": "warehouse-tag-set-dice",
+    "name": "Warehouse Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-disjoint",
+    "name": "Warehouse Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-equality",
+    "name": "Warehouse Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-intersection",
+    "name": "Warehouse Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-jaccard",
+    "name": "Warehouse Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-left-coverage",
+    "name": "Warehouse Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-left-duplicates",
+    "name": "Warehouse Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-left-only",
+    "name": "Warehouse Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-left-size",
+    "name": "Warehouse Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-overlap-coefficient",
+    "name": "Warehouse Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-right-coverage",
+    "name": "Warehouse Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-right-duplicates",
+    "name": "Warehouse Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-right-only",
+    "name": "Warehouse Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-right-size",
+    "name": "Warehouse Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-shared-count",
+    "name": "Warehouse Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-subset",
+    "name": "Warehouse Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-superset",
+    "name": "Warehouse Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-symmetric-difference",
+    "name": "Warehouse Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-union",
+    "name": "Warehouse Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "warehouse-tag-set-union-count",
+    "name": "Warehouse Tag Set Union Count",
+    "source": true
+  },
+  {
     "slug": "warehouse-transfer-csv-date-range",
     "name": "Warehouse Transfer Csv Date Range",
     "source": true
@@ -34717,6 +35867,106 @@
   {
     "slug": "website-release-dependency-total-effort",
     "name": "Website Release Dependency Total Effort",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-dice",
+    "name": "Website Tag Set Dice",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-disjoint",
+    "name": "Website Tag Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-equality",
+    "name": "Website Tag Set Equality",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-intersection",
+    "name": "Website Tag Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-jaccard",
+    "name": "Website Tag Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-left-coverage",
+    "name": "Website Tag Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-left-duplicates",
+    "name": "Website Tag Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-left-only",
+    "name": "Website Tag Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-left-size",
+    "name": "Website Tag Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-overlap-coefficient",
+    "name": "Website Tag Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-right-coverage",
+    "name": "Website Tag Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-right-duplicates",
+    "name": "Website Tag Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-right-only",
+    "name": "Website Tag Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-right-size",
+    "name": "Website Tag Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-shared-count",
+    "name": "Website Tag Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-subset",
+    "name": "Website Tag Set Subset",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-superset",
+    "name": "Website Tag Set Superset",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-symmetric-difference",
+    "name": "Website Tag Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-union",
+    "name": "Website Tag Set Union",
+    "source": true
+  },
+  {
+    "slug": "website-tag-set-union-count",
+    "name": "Website Tag Set Union Count",
     "source": true
   },
   {
