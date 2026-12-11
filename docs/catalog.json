@@ -1167,27 +1167,27 @@
   {
     "slug": "apex-guardian-551",
     "name": "Apex Guardian 551",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-hub-413",
     "name": "Apex Hub 413",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-link-dj-175",
     "name": "Apex Link Dj 175",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-node",
     "name": "Apex Node",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-node-846",
     "name": "Apex Node 846",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-optimizer",

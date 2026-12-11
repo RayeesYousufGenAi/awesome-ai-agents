@@ -1,20 +1,14 @@
-# Apex Link DJ
+# Beat grid timing analyzer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Node.js%20Anthropic-blue?style=for-the-badge" />
-</p>
+Deterministic Python CLI utility; no model or API required.
 
-> Adaptive Optimization for Music & Audio Synthesis
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-link-dj-175
-pip install -r requirements.txt
-python app.py
+python app.py '{"bpm":120,"onsets":[0.02,0.48,1.01]}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `[0.02,-0.02,0.01]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

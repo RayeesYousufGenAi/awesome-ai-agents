@@ -1,20 +1,14 @@
-# Apex Node
+# Sensor median deviation detector
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-LlamaIndex%20Gemini-blue?style=for-the-badge" />
-</p>
+Deterministic Python CLI utility; no model or API required.
 
-> Real-Time Insights for Robotics & IoT
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-node-846
-pip install -r requirements.txt
-python app.py
+python app.py '{"values":[10,11,99,10],"threshold":5}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `[2]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
