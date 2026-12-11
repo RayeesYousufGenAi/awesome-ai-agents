@@ -3,12 +3,22 @@ on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    outputs:
+      agents: ${{ steps.matrix.outputs.agents }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: matrix
+        run: echo "agents=$(python scripts/dependency_matrix.py)" >> "$GITHUB_OUTPUT"
   smoke:
+    needs: inventory
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
+      max-parallel: 8
       matrix:
-        app: [chatbot, email-writer, rag-assistant, competitor-monitor, api-doc-gen, bio-optimizer]
+        app: ${{ fromJSON(needs.inventory.outputs.agents) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
