@@ -1,0 +1,31 @@
+name: Credential-free runtime smoke
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [chatbot, email-writer, rag-assistant, competitor-monitor, api-doc-gen, bio-optimizer]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r "agents/$APP/requirements.txt"
+        env:
+          APP: ${{ matrix.app }}
+      - run: python tests/runtime_smoke.py "agents/$APP/app.py"
+        env:
+          APP: ${{ matrix.app }}
+  playground:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r demos/requirements.txt
+      - run: python tests/runtime_smoke.py demos/local_ai.py

@@ -27,6 +27,6 @@ jobs:
           done
           docker exec ollama ollama pull smollm2:135m
       - run: python tests/ollama_inference.py
-      - run: PYTHONPATH=demos python -c 'from local_model import generate; assert generate("Chat", "smollm2:135m", "Say hello").strip()'
+      - run: PYTHONPATH=demos python -c 'from local_model import generate; assert all(generate(mode, "smollm2:135m", "A meeting is scheduled tomorrow.").strip() for mode in ("Chat", "Email draft", "Summarize"))'
       - if: always()
         run: docker logs ollama || true
