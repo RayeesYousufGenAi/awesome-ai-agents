@@ -1385,6 +1385,106 @@
     "source": true
   },
   {
+    "slug": "appointment-categorical-blank-count",
+    "name": "Appointment Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-case-collisions",
+    "name": "Appointment Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-concentration",
+    "name": "Appointment Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-duplicate-count",
+    "name": "Appointment Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-duplicate-values",
+    "name": "Appointment Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-entropy",
+    "name": "Appointment Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-first-occurrence",
+    "name": "Appointment Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-frequency-table",
+    "name": "Appointment Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-last-occurrence",
+    "name": "Appointment Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-least-common",
+    "name": "Appointment Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-longest-label",
+    "name": "Appointment Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-most-common",
+    "name": "Appointment Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-row-count",
+    "name": "Appointment Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-run-lengths",
+    "name": "Appointment Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-shortest-label",
+    "name": "Appointment Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-singleton-values",
+    "name": "Appointment Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-top-three-share",
+    "name": "Appointment Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-transitions",
+    "name": "Appointment Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-unique-count",
+    "name": "Appointment Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-categorical-whitespace-issues",
+    "name": "Appointment Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "appointment-duration-series-consecutive-deltas",
     "name": "Appointment Duration Series Consecutive Deltas",
     "source": true
@@ -3405,6 +3505,106 @@
     "source": true
   },
   {
+    "slug": "clinic-categorical-blank-count",
+    "name": "Clinic Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-case-collisions",
+    "name": "Clinic Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-concentration",
+    "name": "Clinic Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-duplicate-count",
+    "name": "Clinic Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-duplicate-values",
+    "name": "Clinic Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-entropy",
+    "name": "Clinic Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-first-occurrence",
+    "name": "Clinic Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-frequency-table",
+    "name": "Clinic Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-last-occurrence",
+    "name": "Clinic Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-least-common",
+    "name": "Clinic Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-longest-label",
+    "name": "Clinic Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-most-common",
+    "name": "Clinic Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-row-count",
+    "name": "Clinic Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-run-lengths",
+    "name": "Clinic Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-shortest-label",
+    "name": "Clinic Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-singleton-values",
+    "name": "Clinic Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-top-three-share",
+    "name": "Clinic Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-transitions",
+    "name": "Clinic Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-unique-count",
+    "name": "Clinic Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-categorical-whitespace-issues",
+    "name": "Clinic Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "clinic-interval-contained-intervals",
     "name": "Clinic Interval Contained Intervals",
     "source": true
@@ -4380,6 +4580,106 @@
     "source": true
   },
   {
+    "slug": "course-categorical-blank-count",
+    "name": "Course Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-case-collisions",
+    "name": "Course Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-concentration",
+    "name": "Course Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-duplicate-count",
+    "name": "Course Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-duplicate-values",
+    "name": "Course Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-entropy",
+    "name": "Course Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-first-occurrence",
+    "name": "Course Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-frequency-table",
+    "name": "Course Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-last-occurrence",
+    "name": "Course Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-least-common",
+    "name": "Course Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-longest-label",
+    "name": "Course Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-most-common",
+    "name": "Course Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-row-count",
+    "name": "Course Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-run-lengths",
+    "name": "Course Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-shortest-label",
+    "name": "Course Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-singleton-values",
+    "name": "Course Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-top-three-share",
+    "name": "Course Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-transitions",
+    "name": "Course Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-unique-count",
+    "name": "Course Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "course-categorical-whitespace-issues",
+    "name": "Course Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "course-completion-series-consecutive-deltas",
     "name": "Course Completion Series Consecutive Deltas",
     "source": true
@@ -4650,6 +4950,16 @@
     "source": true
   },
   {
+    "slug": "cpu-categorical-case-collisions",
+    "name": "Cpu Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "cpu-categorical-concentration",
+    "name": "Cpu Categorical Concentration",
+    "source": true
+  },
+  {
     "slug": "cpu-categorical-duplicate-count",
     "name": "Cpu Categorical Duplicate Count",
     "source": true
@@ -4665,13 +4975,28 @@
     "source": true
   },
   {
+    "slug": "cpu-categorical-first-occurrence",
+    "name": "Cpu Categorical First Occurrence",
+    "source": true
+  },
+  {
     "slug": "cpu-categorical-frequency-table",
     "name": "Cpu Categorical Frequency Table",
     "source": true
   },
   {
+    "slug": "cpu-categorical-last-occurrence",
+    "name": "Cpu Categorical Last Occurrence",
+    "source": true
+  },
+  {
     "slug": "cpu-categorical-least-common",
     "name": "Cpu Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "cpu-categorical-longest-label",
+    "name": "Cpu Categorical Longest Label",
     "source": true
   },
   {
@@ -4685,13 +5010,38 @@
     "source": true
   },
   {
+    "slug": "cpu-categorical-run-lengths",
+    "name": "Cpu Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "cpu-categorical-shortest-label",
+    "name": "Cpu Categorical Shortest Label",
+    "source": true
+  },
+  {
     "slug": "cpu-categorical-singleton-values",
     "name": "Cpu Categorical Singleton Values",
     "source": true
   },
   {
+    "slug": "cpu-categorical-top-three-share",
+    "name": "Cpu Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "cpu-categorical-transitions",
+    "name": "Cpu Categorical Transitions",
+    "source": true
+  },
+  {
     "slug": "cpu-categorical-unique-count",
     "name": "Cpu Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "cpu-categorical-whitespace-issues",
+    "name": "Cpu Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -5795,6 +6145,106 @@
     "source": true
   },
   {
+    "slug": "database-categorical-blank-count",
+    "name": "Database Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-case-collisions",
+    "name": "Database Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-concentration",
+    "name": "Database Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-duplicate-count",
+    "name": "Database Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-duplicate-values",
+    "name": "Database Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-entropy",
+    "name": "Database Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-first-occurrence",
+    "name": "Database Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-frequency-table",
+    "name": "Database Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-last-occurrence",
+    "name": "Database Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-least-common",
+    "name": "Database Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-longest-label",
+    "name": "Database Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-most-common",
+    "name": "Database Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-row-count",
+    "name": "Database Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-run-lengths",
+    "name": "Database Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-shortest-label",
+    "name": "Database Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-singleton-values",
+    "name": "Database Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-top-three-share",
+    "name": "Database Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-transitions",
+    "name": "Database Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-unique-count",
+    "name": "Database Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "database-categorical-whitespace-issues",
+    "name": "Database Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "database-interval-contained-intervals",
     "name": "Database Interval Contained Intervals",
     "source": true
@@ -6017,6 +6467,106 @@
   {
     "slug": "deferred-revenue-review",
     "name": "Deferred Revenue Review",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-blank-count",
+    "name": "Delivery Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-case-collisions",
+    "name": "Delivery Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-concentration",
+    "name": "Delivery Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-duplicate-count",
+    "name": "Delivery Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-duplicate-values",
+    "name": "Delivery Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-entropy",
+    "name": "Delivery Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-first-occurrence",
+    "name": "Delivery Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-frequency-table",
+    "name": "Delivery Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-last-occurrence",
+    "name": "Delivery Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-least-common",
+    "name": "Delivery Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-longest-label",
+    "name": "Delivery Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-most-common",
+    "name": "Delivery Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-row-count",
+    "name": "Delivery Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-run-lengths",
+    "name": "Delivery Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-shortest-label",
+    "name": "Delivery Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-singleton-values",
+    "name": "Delivery Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-top-three-share",
+    "name": "Delivery Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-transitions",
+    "name": "Delivery Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-unique-count",
+    "name": "Delivery Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-categorical-whitespace-issues",
+    "name": "Delivery Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -6582,6 +7132,106 @@
   {
     "slug": "donation-amount-series-zero-count",
     "name": "Donation Amount Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-blank-count",
+    "name": "Donation Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-case-collisions",
+    "name": "Donation Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-concentration",
+    "name": "Donation Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-duplicate-count",
+    "name": "Donation Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-duplicate-values",
+    "name": "Donation Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-entropy",
+    "name": "Donation Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-first-occurrence",
+    "name": "Donation Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-frequency-table",
+    "name": "Donation Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-last-occurrence",
+    "name": "Donation Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-least-common",
+    "name": "Donation Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-longest-label",
+    "name": "Donation Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-most-common",
+    "name": "Donation Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-row-count",
+    "name": "Donation Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-run-lengths",
+    "name": "Donation Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-shortest-label",
+    "name": "Donation Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-singleton-values",
+    "name": "Donation Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-top-three-share",
+    "name": "Donation Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-transitions",
+    "name": "Donation Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-unique-count",
+    "name": "Donation Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "donation-categorical-whitespace-issues",
+    "name": "Donation Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -8327,6 +8977,106 @@
   {
     "slug": "event-attendance-series-zero-count",
     "name": "Event Attendance Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-blank-count",
+    "name": "Event Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-case-collisions",
+    "name": "Event Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-concentration",
+    "name": "Event Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-duplicate-count",
+    "name": "Event Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-duplicate-values",
+    "name": "Event Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-entropy",
+    "name": "Event Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-first-occurrence",
+    "name": "Event Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-frequency-table",
+    "name": "Event Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-last-occurrence",
+    "name": "Event Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-least-common",
+    "name": "Event Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-longest-label",
+    "name": "Event Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-most-common",
+    "name": "Event Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-row-count",
+    "name": "Event Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-run-lengths",
+    "name": "Event Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-shortest-label",
+    "name": "Event Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-singleton-values",
+    "name": "Event Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-top-three-share",
+    "name": "Event Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-transitions",
+    "name": "Event Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-unique-count",
+    "name": "Event Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "event-categorical-whitespace-issues",
+    "name": "Event Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -12685,6 +13435,106 @@
     "source": true
   },
   {
+    "slug": "library-categorical-blank-count",
+    "name": "Library Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-case-collisions",
+    "name": "Library Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-concentration",
+    "name": "Library Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-duplicate-count",
+    "name": "Library Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-duplicate-values",
+    "name": "Library Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-entropy",
+    "name": "Library Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-first-occurrence",
+    "name": "Library Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-frequency-table",
+    "name": "Library Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-last-occurrence",
+    "name": "Library Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-least-common",
+    "name": "Library Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-longest-label",
+    "name": "Library Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-most-common",
+    "name": "Library Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-row-count",
+    "name": "Library Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-run-lengths",
+    "name": "Library Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-shortest-label",
+    "name": "Library Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-singleton-values",
+    "name": "Library Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-top-three-share",
+    "name": "Library Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-transitions",
+    "name": "Library Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-unique-count",
+    "name": "Library Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "library-categorical-whitespace-issues",
+    "name": "Library Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "library-interval-contained-intervals",
     "name": "Library Interval Contained Intervals",
     "source": true
@@ -13577,6 +14427,106 @@
   {
     "slug": "manufacturing-audit-sample-plan",
     "name": "Manufacturing Audit Sample Plan",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-blank-count",
+    "name": "Manufacturing Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-case-collisions",
+    "name": "Manufacturing Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-concentration",
+    "name": "Manufacturing Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-duplicate-count",
+    "name": "Manufacturing Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-duplicate-values",
+    "name": "Manufacturing Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-entropy",
+    "name": "Manufacturing Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-first-occurrence",
+    "name": "Manufacturing Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-frequency-table",
+    "name": "Manufacturing Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-last-occurrence",
+    "name": "Manufacturing Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-least-common",
+    "name": "Manufacturing Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-longest-label",
+    "name": "Manufacturing Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-most-common",
+    "name": "Manufacturing Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-row-count",
+    "name": "Manufacturing Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-run-lengths",
+    "name": "Manufacturing Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-shortest-label",
+    "name": "Manufacturing Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-singleton-values",
+    "name": "Manufacturing Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-top-three-share",
+    "name": "Manufacturing Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-transitions",
+    "name": "Manufacturing Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-unique-count",
+    "name": "Manufacturing Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-categorical-whitespace-issues",
+    "name": "Manufacturing Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -15927,6 +16877,106 @@
   {
     "slug": "order-value-series-zero-count",
     "name": "Order Value Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-blank-count",
+    "name": "Packaging Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-case-collisions",
+    "name": "Packaging Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-concentration",
+    "name": "Packaging Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-duplicate-count",
+    "name": "Packaging Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-duplicate-values",
+    "name": "Packaging Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-entropy",
+    "name": "Packaging Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-first-occurrence",
+    "name": "Packaging Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-frequency-table",
+    "name": "Packaging Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-last-occurrence",
+    "name": "Packaging Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-least-common",
+    "name": "Packaging Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-longest-label",
+    "name": "Packaging Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-most-common",
+    "name": "Packaging Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-row-count",
+    "name": "Packaging Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-run-lengths",
+    "name": "Packaging Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-shortest-label",
+    "name": "Packaging Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-singleton-values",
+    "name": "Packaging Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-top-three-share",
+    "name": "Packaging Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-transitions",
+    "name": "Packaging Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-unique-count",
+    "name": "Packaging Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-categorical-whitespace-issues",
+    "name": "Packaging Categorical Whitespace Issues",
     "source": true
   },
   {
@@ -19215,6 +20265,106 @@
     "source": true
   },
   {
+    "slug": "queue-categorical-blank-count",
+    "name": "Queue Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-case-collisions",
+    "name": "Queue Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-concentration",
+    "name": "Queue Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-duplicate-count",
+    "name": "Queue Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-duplicate-values",
+    "name": "Queue Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-entropy",
+    "name": "Queue Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-first-occurrence",
+    "name": "Queue Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-frequency-table",
+    "name": "Queue Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-last-occurrence",
+    "name": "Queue Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-least-common",
+    "name": "Queue Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-longest-label",
+    "name": "Queue Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-most-common",
+    "name": "Queue Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-row-count",
+    "name": "Queue Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-run-lengths",
+    "name": "Queue Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-shortest-label",
+    "name": "Queue Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-singleton-values",
+    "name": "Queue Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-top-three-share",
+    "name": "Queue Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-transitions",
+    "name": "Queue Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-unique-count",
+    "name": "Queue Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "queue-categorical-whitespace-issues",
+    "name": "Queue Categorical Whitespace Issues",
+    "source": true
+  },
+  {
     "slug": "queue-depth-series-consecutive-deltas",
     "name": "Queue Depth Series Consecutive Deltas",
     "source": true
@@ -21182,6 +22332,106 @@
   {
     "slug": "service-availability-calculator",
     "name": "Service Availability Calculator",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-blank-count",
+    "name": "Service Categorical Blank Count",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-case-collisions",
+    "name": "Service Categorical Case Collisions",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-concentration",
+    "name": "Service Categorical Concentration",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-duplicate-count",
+    "name": "Service Categorical Duplicate Count",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-duplicate-values",
+    "name": "Service Categorical Duplicate Values",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-entropy",
+    "name": "Service Categorical Entropy",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-first-occurrence",
+    "name": "Service Categorical First Occurrence",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-frequency-table",
+    "name": "Service Categorical Frequency Table",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-last-occurrence",
+    "name": "Service Categorical Last Occurrence",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-least-common",
+    "name": "Service Categorical Least Common",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-longest-label",
+    "name": "Service Categorical Longest Label",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-most-common",
+    "name": "Service Categorical Most Common",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-row-count",
+    "name": "Service Categorical Row Count",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-run-lengths",
+    "name": "Service Categorical Run Lengths",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-shortest-label",
+    "name": "Service Categorical Shortest Label",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-singleton-values",
+    "name": "Service Categorical Singleton Values",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-top-three-share",
+    "name": "Service Categorical Top Three Share",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-transitions",
+    "name": "Service Categorical Transitions",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-unique-count",
+    "name": "Service Categorical Unique Count",
+    "source": true
+  },
+  {
+    "slug": "service-categorical-whitespace-issues",
+    "name": "Service Categorical Whitespace Issues",
     "source": true
   },
   {
