@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - 'agents/chatbot/**'
+      - 'demos/**'
+      - 'tests/ollama_inference.py'
       - '.github/workflows/ollama.yml'
 permissions:
   contents: read
@@ -25,5 +27,6 @@ jobs:
           done
           docker exec ollama ollama pull smollm2:135m
       - run: python tests/ollama_inference.py
+      - run: PYTHONPATH=demos python -c 'from local_model import generate; assert generate("Chat", "smollm2:135m", "Say hello").strip()'
       - if: always()
         run: docker logs ollama || true
