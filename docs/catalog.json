@@ -1,0 +1,5002 @@
+[
+  {
+    "slug": "academic-reference-review",
+    "name": "Academic Reference Review",
+    "source": true
+  },
+  {
+    "slug": "acceptance-criteria-review",
+    "name": "Acceptance Criteria Review",
+    "source": true
+  },
+  {
+    "slug": "access-review-planner",
+    "name": "Access Review Planner",
+    "source": true
+  },
+  {
+    "slug": "access-role-matrix-review",
+    "name": "Access Role Matrix Review",
+    "source": true
+  },
+  {
+    "slug": "accounts-payable-match",
+    "name": "Accounts Payable Match",
+    "source": true
+  },
+  {
+    "slug": "accounts-receivable-dispute",
+    "name": "Accounts Receivable Dispute",
+    "source": true
+  },
+  {
+    "slug": "agent-master-template",
+    "name": "Agent Master Template",
+    "source": true
+  },
+  {
+    "slug": "analytics-event-contract",
+    "name": "Analytics Event Contract",
+    "source": true
+  },
+  {
+    "slug": "apex-agent-474",
+    "name": "Apex Agent 474",
+    "source": false
+  },
+  {
+    "slug": "apex-analyzer",
+    "name": "Apex Analyzer",
+    "source": false
+  },
+  {
+    "slug": "apex-analyzer-330",
+    "name": "Apex Analyzer 330",
+    "source": false
+  },
+  {
+    "slug": "apex-architect-623",
+    "name": "Apex Architect 623",
+    "source": false
+  },
+  {
+    "slug": "apex-bot-317",
+    "name": "Apex Bot 317",
+    "source": false
+  },
+  {
+    "slug": "apex-bot-344",
+    "name": "Apex Bot 344",
+    "source": false
+  },
+  {
+    "slug": "apex-copilot",
+    "name": "Apex Copilot",
+    "source": false
+  },
+  {
+    "slug": "apex-engine-168",
+    "name": "Apex Engine 168",
+    "source": false
+  },
+  {
+    "slug": "apex-engine-med",
+    "name": "Apex Engine Med",
+    "source": false
+  },
+  {
+    "slug": "apex-forge-882",
+    "name": "Apex Forge 882",
+    "source": false
+  },
+  {
+    "slug": "apex-forge-903",
+    "name": "Apex Forge 903",
+    "source": false
+  },
+  {
+    "slug": "apex-forge-967",
+    "name": "Apex Forge 967",
+    "source": false
+  },
+  {
+    "slug": "apex-guardian-551",
+    "name": "Apex Guardian 551",
+    "source": false
+  },
+  {
+    "slug": "apex-hub-413",
+    "name": "Apex Hub 413",
+    "source": false
+  },
+  {
+    "slug": "apex-link-dj-175",
+    "name": "Apex Link Dj 175",
+    "source": false
+  },
+  {
+    "slug": "apex-node",
+    "name": "Apex Node",
+    "source": false
+  },
+  {
+    "slug": "apex-node-846",
+    "name": "Apex Node 846",
+    "source": false
+  },
+  {
+    "slug": "apex-optimizer",
+    "name": "Apex Optimizer",
+    "source": false
+  },
+  {
+    "slug": "apex-optimizer-299",
+    "name": "Apex Optimizer 299",
+    "source": false
+  },
+  {
+    "slug": "apex-oracle-515",
+    "name": "Apex Oracle 515",
+    "source": false
+  },
+  {
+    "slug": "apex-oracle-719",
+    "name": "Apex Oracle 719",
+    "source": false
+  },
+  {
+    "slug": "apex-pilot-884",
+    "name": "Apex Pilot 884",
+    "source": false
+  },
+  {
+    "slug": "apex-pilot-med",
+    "name": "Apex Pilot Med",
+    "source": false
+  },
+  {
+    "slug": "apex-scout-721",
+    "name": "Apex Scout 721",
+    "source": false
+  },
+  {
+    "slug": "apex-scout-852",
+    "name": "Apex Scout 852",
+    "source": false
+  },
+  {
+    "slug": "apex-scout-sec-654",
+    "name": "Apex Scout Sec 654",
+    "source": false
+  },
+  {
+    "slug": "apex-sync-452",
+    "name": "Apex Sync 452",
+    "source": false
+  },
+  {
+    "slug": "apex-sync-812",
+    "name": "Apex Sync 812",
+    "source": false
+  },
+  {
+    "slug": "apex-sync-894",
+    "name": "Apex Sync 894",
+    "source": false
+  },
+  {
+    "slug": "apex-tracker",
+    "name": "Apex Tracker",
+    "source": false
+  },
+  {
+    "slug": "apex-weaver-715",
+    "name": "Apex Weaver 715",
+    "source": false
+  },
+  {
+    "slug": "apex-wrangler",
+    "name": "Apex Wrangler",
+    "source": false
+  },
+  {
+    "slug": "api-doc-gen",
+    "name": "Api Doc Gen",
+    "source": true
+  },
+  {
+    "slug": "api-error-contract-review",
+    "name": "Api Error Contract Review",
+    "source": true
+  },
+  {
+    "slug": "api-example-consistency",
+    "name": "Api Example Consistency",
+    "source": true
+  },
+  {
+    "slug": "api-pagination-audit",
+    "name": "Api Pagination Audit",
+    "source": true
+  },
+  {
+    "slug": "appointment-reminder-review",
+    "name": "Appointment Reminder Review",
+    "source": true
+  },
+  {
+    "slug": "archive-metadata-review",
+    "name": "Archive Metadata Review",
+    "source": true
+  },
+  {
+    "slug": "arxiv-analyzer",
+    "name": "Arxiv Analyzer",
+    "source": true
+  },
+  {
+    "slug": "assessment-blueprint-review",
+    "name": "Assessment Blueprint Review",
+    "source": true
+  },
+  {
+    "slug": "asset-warranty-register",
+    "name": "Asset Warranty Register",
+    "source": true
+  },
+  {
+    "slug": "astral-agent-204",
+    "name": "Astral Agent 204",
+    "source": false
+  },
+  {
+    "slug": "astral-agent-375",
+    "name": "Astral Agent 375",
+    "source": false
+  },
+  {
+    "slug": "astral-agent-473",
+    "name": "Astral Agent 473",
+    "source": false
+  },
+  {
+    "slug": "astral-analyzer-535",
+    "name": "Astral Analyzer 535",
+    "source": false
+  },
+  {
+    "slug": "astral-analyzer-877",
+    "name": "Astral Analyzer 877",
+    "source": false
+  },
+  {
+    "slug": "astral-architect-303",
+    "name": "Astral Architect 303",
+    "source": false
+  },
+  {
+    "slug": "astral-architect-dj-575",
+    "name": "Astral Architect Dj 575",
+    "source": false
+  },
+  {
+    "slug": "astral-bot-dj-338",
+    "name": "Astral Bot Dj 338",
+    "source": false
+  },
+  {
+    "slug": "astral-copilot-155",
+    "name": "Astral Copilot 155",
+    "source": false
+  },
+  {
+    "slug": "astral-copilot-610",
+    "name": "Astral Copilot 610",
+    "source": false
+  },
+  {
+    "slug": "astral-engine-223",
+    "name": "Astral Engine 223",
+    "source": false
+  },
+  {
+    "slug": "astral-engine-477",
+    "name": "Astral Engine 477",
+    "source": false
+  },
+  {
+    "slug": "astral-forge-803",
+    "name": "Astral Forge 803",
+    "source": false
+  },
+  {
+    "slug": "astral-hub-267",
+    "name": "Astral Hub 267",
+    "source": false
+  },
+  {
+    "slug": "astral-hub-575",
+    "name": "Astral Hub 575",
+    "source": false
+  },
+  {
+    "slug": "astral-hub-773",
+    "name": "Astral Hub 773",
+    "source": false
+  },
+  {
+    "slug": "astral-node-353",
+    "name": "Astral Node 353",
+    "source": false
+  },
+  {
+    "slug": "astral-optimizer-dj-434",
+    "name": "Astral Optimizer Dj 434",
+    "source": false
+  },
+  {
+    "slug": "astral-optimizer-sec-681",
+    "name": "Astral Optimizer Sec 681",
+    "source": false
+  },
+  {
+    "slug": "astral-pilot-889",
+    "name": "Astral Pilot 889",
+    "source": false
+  },
+  {
+    "slug": "astral-scout-897",
+    "name": "Astral Scout 897",
+    "source": false
+  },
+  {
+    "slug": "astral-sync-536",
+    "name": "Astral Sync 536",
+    "source": false
+  },
+  {
+    "slug": "astral-sync-821",
+    "name": "Astral Sync 821",
+    "source": false
+  },
+  {
+    "slug": "astral-tracker-996",
+    "name": "Astral Tracker 996",
+    "source": false
+  },
+  {
+    "slug": "astral-weaver-922",
+    "name": "Astral Weaver 922",
+    "source": false
+  },
+  {
+    "slug": "astral-wrangler-494",
+    "name": "Astral Wrangler 494",
+    "source": false
+  },
+  {
+    "slug": "aura-analyzer",
+    "name": "Aura Analyzer",
+    "source": false
+  },
+  {
+    "slug": "aura-forge",
+    "name": "Aura Forge",
+    "source": false
+  },
+  {
+    "slug": "aura-link-med",
+    "name": "Aura Link Med",
+    "source": false
+  },
+  {
+    "slug": "aura-node-fx",
+    "name": "Aura Node Fx",
+    "source": false
+  },
+  {
+    "slug": "aura-optimizer",
+    "name": "Aura Optimizer",
+    "source": false
+  },
+  {
+    "slug": "aura-scout-dev",
+    "name": "Aura Scout Dev",
+    "source": false
+  },
+  {
+    "slug": "aura-sync-med",
+    "name": "Aura Sync Med",
+    "source": false
+  },
+  {
+    "slug": "aura-tracker-med",
+    "name": "Aura Tracker Med",
+    "source": false
+  },
+  {
+    "slug": "aura-weaver",
+    "name": "Aura Weaver",
+    "source": false
+  },
+  {
+    "slug": "auto-agent",
+    "name": "Auto Agent",
+    "source": false
+  },
+  {
+    "slug": "auto-analyzer",
+    "name": "Auto Analyzer",
+    "source": false
+  },
+  {
+    "slug": "auto-bot",
+    "name": "Auto Bot",
+    "source": false
+  },
+  {
+    "slug": "auto-bot-dev",
+    "name": "Auto Bot Dev",
+    "source": false
+  },
+  {
+    "slug": "auto-bot-med",
+    "name": "Auto Bot Med",
+    "source": false
+  },
+  {
+    "slug": "auto-engine",
+    "name": "Auto Engine",
+    "source": false
+  },
+  {
+    "slug": "auto-flow",
+    "name": "Auto Flow",
+    "source": false
+  },
+  {
+    "slug": "auto-forge",
+    "name": "Auto Forge",
+    "source": false
+  },
+  {
+    "slug": "auto-guardian",
+    "name": "Auto Guardian",
+    "source": false
+  },
+  {
+    "slug": "auto-link-fx",
+    "name": "Auto Link Fx",
+    "source": false
+  },
+  {
+    "slug": "auto-node-dev",
+    "name": "Auto Node Dev",
+    "source": false
+  },
+  {
+    "slug": "auto-oracle",
+    "name": "Auto Oracle",
+    "source": false
+  },
+  {
+    "slug": "auto-sync",
+    "name": "Auto Sync",
+    "source": false
+  },
+  {
+    "slug": "auto-weaver",
+    "name": "Auto Weaver",
+    "source": false
+  },
+  {
+    "slug": "auto-wrangler-fx",
+    "name": "Auto Wrangler Fx",
+    "source": false
+  },
+  {
+    "slug": "backup-restore-drill",
+    "name": "Backup Restore Drill",
+    "source": true
+  },
+  {
+    "slug": "bank-reconciliation-review",
+    "name": "Bank Reconciliation Review",
+    "source": true
+  },
+  {
+    "slug": "banquet-capacity-review",
+    "name": "Banquet Capacity Review",
+    "source": true
+  },
+  {
+    "slug": "bid-comparison-review",
+    "name": "Bid Comparison Review",
+    "source": true
+  },
+  {
+    "slug": "bill-of-materials-review",
+    "name": "Bill Of Materials Review",
+    "source": true
+  },
+  {
+    "slug": "bio-optimizer",
+    "name": "Bio Optimizer",
+    "source": true
+  },
+  {
+    "slug": "board-action-register",
+    "name": "Board Action Register",
+    "source": true
+  },
+  {
+    "slug": "brand-name-gen",
+    "name": "Brand Name Gen",
+    "source": true
+  },
+  {
+    "slug": "brand-voice-consistency",
+    "name": "Brand Voice Consistency",
+    "source": true
+  },
+  {
+    "slug": "break-even-calculator",
+    "name": "Break Even Calculator",
+    "source": true
+  },
+  {
+    "slug": "browser-compatibility-plan",
+    "name": "Browser Compatibility Plan",
+    "source": true
+  },
+  {
+    "slug": "budget-transfer-review",
+    "name": "Budget Transfer Review",
+    "source": true
+  },
+  {
+    "slug": "bug-report-completeness",
+    "name": "Bug Report Completeness",
+    "source": true
+  },
+  {
+    "slug": "building-access-register",
+    "name": "Building Access Register",
+    "source": true
+  },
+  {
+    "slug": "building-maintenance-triage",
+    "name": "Building Maintenance Triage",
+    "source": true
+  },
+  {
+    "slug": "business-continuity-gap",
+    "name": "Business Continuity Gap",
+    "source": true
+  },
+  {
+    "slug": "cache-invalidation-review",
+    "name": "Cache Invalidation Review",
+    "source": true
+  },
+  {
+    "slug": "campaign-attribution-review",
+    "name": "Campaign Attribution Review",
+    "source": true
+  },
+  {
+    "slug": "candidate-onboarding-audit",
+    "name": "Candidate Onboarding Audit",
+    "source": true
+  },
+  {
+    "slug": "capacity-utilization-calculator",
+    "name": "Capacity Utilization Calculator",
+    "source": true
+  },
+  {
+    "slug": "carrier-scorecard-review",
+    "name": "Carrier Scorecard Review",
+    "source": true
+  },
+  {
+    "slug": "cash-flow-variance",
+    "name": "Cash Flow Variance",
+    "source": true
+  },
+  {
+    "slug": "catalog-attribute-audit",
+    "name": "Catalog Attribute Audit",
+    "source": true
+  },
+  {
+    "slug": "certificate-renewal-review",
+    "name": "Certificate Renewal Review",
+    "source": true
+  },
+  {
+    "slug": "changelog-classification",
+    "name": "Changelog Classification",
+    "source": true
+  },
+  {
+    "slug": "chatbot",
+    "name": "Chatbot",
+    "source": true
+  },
+  {
+    "slug": "checkout-friction-review",
+    "name": "Checkout Friction Review",
+    "source": true
+  },
+  {
+    "slug": "clinic-schedule-coverage",
+    "name": "Clinic Schedule Coverage",
+    "source": true
+  },
+  {
+    "slug": "cloud-cost-allocation-review",
+    "name": "Cloud Cost Allocation Review",
+    "source": true
+  },
+  {
+    "slug": "cloud-quota-readiness",
+    "name": "Cloud Quota Readiness",
+    "source": true
+  },
+  {
+    "slug": "code-refactor",
+    "name": "Code Refactor",
+    "source": true
+  },
+  {
+    "slug": "code-reviewer",
+    "name": "Code Reviewer",
+    "source": true
+  },
+  {
+    "slug": "code-to-diagram",
+    "name": "Code To Diagram",
+    "source": true
+  },
+  {
+    "slug": "cold-call-gen",
+    "name": "Cold Call Gen",
+    "source": true
+  },
+  {
+    "slug": "competitor-monitor",
+    "name": "Competitor Monitor",
+    "source": true
+  },
+  {
+    "slug": "consent-record-review",
+    "name": "Consent Record Review",
+    "source": true
+  },
+  {
+    "slug": "construction-change-order-review",
+    "name": "Construction Change Order Review",
+    "source": true
+  },
+  {
+    "slug": "construction-rfi-review",
+    "name": "Construction Rfi Review",
+    "source": true
+  },
+  {
+    "slug": "construction-submittal-review",
+    "name": "Construction Submittal Review",
+    "source": true
+  },
+  {
+    "slug": "container-image-review",
+    "name": "Container Image Review",
+    "source": true
+  },
+  {
+    "slug": "content-calendar",
+    "name": "Content Calendar",
+    "source": true
+  },
+  {
+    "slug": "content-license-register",
+    "name": "Content License Register",
+    "source": true
+  },
+  {
+    "slug": "content-refresh-prioritizer",
+    "name": "Content Refresh Prioritizer",
+    "source": true
+  },
+  {
+    "slug": "contract-compare",
+    "name": "Contract Compare",
+    "source": true
+  },
+  {
+    "slug": "contract-obligation-register",
+    "name": "Contract Obligation Register",
+    "source": true
+  },
+  {
+    "slug": "conversion-funnel-calculator",
+    "name": "Conversion Funnel Calculator",
+    "source": true
+  },
+  {
+    "slug": "cookie-inventory-review",
+    "name": "Cookie Inventory Review",
+    "source": true
+  },
+  {
+    "slug": "core-agent",
+    "name": "Core Agent",
+    "source": false
+  },
+  {
+    "slug": "core-agent-239",
+    "name": "Core Agent 239",
+    "source": false
+  },
+  {
+    "slug": "core-agent-674",
+    "name": "Core Agent 674",
+    "source": false
+  },
+  {
+    "slug": "core-analyzer-dj-866",
+    "name": "Core Analyzer Dj 866",
+    "source": false
+  },
+  {
+    "slug": "core-architect",
+    "name": "Core Architect",
+    "source": false
+  },
+  {
+    "slug": "core-architect-414",
+    "name": "Core Architect 414",
+    "source": false
+  },
+  {
+    "slug": "core-bot",
+    "name": "Core Bot",
+    "source": false
+  },
+  {
+    "slug": "core-bot-dj-522",
+    "name": "Core Bot Dj 522",
+    "source": false
+  },
+  {
+    "slug": "core-copilot",
+    "name": "Core Copilot",
+    "source": false
+  },
+  {
+    "slug": "core-copilot-131",
+    "name": "Core Copilot 131",
+    "source": false
+  },
+  {
+    "slug": "core-copilot-387",
+    "name": "Core Copilot 387",
+    "source": false
+  },
+  {
+    "slug": "core-copilot-620",
+    "name": "Core Copilot 620",
+    "source": false
+  },
+  {
+    "slug": "core-copilot-689",
+    "name": "Core Copilot 689",
+    "source": false
+  },
+  {
+    "slug": "core-copilot-dj-415",
+    "name": "Core Copilot Dj 415",
+    "source": false
+  },
+  {
+    "slug": "core-engine",
+    "name": "Core Engine",
+    "source": false
+  },
+  {
+    "slug": "core-engine-220",
+    "name": "Core Engine 220",
+    "source": false
+  },
+  {
+    "slug": "core-engine-fx",
+    "name": "Core Engine Fx",
+    "source": false
+  },
+  {
+    "slug": "core-engine-med",
+    "name": "Core Engine Med",
+    "source": false
+  },
+  {
+    "slug": "core-flow",
+    "name": "Core Flow",
+    "source": false
+  },
+  {
+    "slug": "core-guardian-167",
+    "name": "Core Guardian 167",
+    "source": false
+  },
+  {
+    "slug": "core-guardian-639",
+    "name": "Core Guardian 639",
+    "source": false
+  },
+  {
+    "slug": "core-guardian-802",
+    "name": "Core Guardian 802",
+    "source": false
+  },
+  {
+    "slug": "core-guardian-fx",
+    "name": "Core Guardian Fx",
+    "source": false
+  },
+  {
+    "slug": "core-hub",
+    "name": "Core Hub",
+    "source": false
+  },
+  {
+    "slug": "core-hub-805",
+    "name": "Core Hub 805",
+    "source": false
+  },
+  {
+    "slug": "core-link",
+    "name": "Core Link",
+    "source": false
+  },
+  {
+    "slug": "core-link-395",
+    "name": "Core Link 395",
+    "source": false
+  },
+  {
+    "slug": "core-optimizer-713",
+    "name": "Core Optimizer 713",
+    "source": false
+  },
+  {
+    "slug": "core-oracle-671",
+    "name": "Core Oracle 671",
+    "source": false
+  },
+  {
+    "slug": "core-oracle-sec-189",
+    "name": "Core Oracle Sec 189",
+    "source": false
+  },
+  {
+    "slug": "core-sync-418",
+    "name": "Core Sync 418",
+    "source": false
+  },
+  {
+    "slug": "core-sync-749",
+    "name": "Core Sync 749",
+    "source": false
+  },
+  {
+    "slug": "core-sync-990",
+    "name": "Core Sync 990",
+    "source": false
+  },
+  {
+    "slug": "core-synth-873",
+    "name": "Core Synth 873",
+    "source": false
+  },
+  {
+    "slug": "core-tracker-320",
+    "name": "Core Tracker 320",
+    "source": false
+  },
+  {
+    "slug": "core-tracker-661",
+    "name": "Core Tracker 661",
+    "source": false
+  },
+  {
+    "slug": "core-tracker-709",
+    "name": "Core Tracker 709",
+    "source": false
+  },
+  {
+    "slug": "core-tracker-851",
+    "name": "Core Tracker 851",
+    "source": false
+  },
+  {
+    "slug": "core-weaver-976",
+    "name": "Core Weaver 976",
+    "source": false
+  },
+  {
+    "slug": "core-wrangler-810",
+    "name": "Core Wrangler 810",
+    "source": false
+  },
+  {
+    "slug": "core-wrangler-862",
+    "name": "Core Wrangler 862",
+    "source": false
+  },
+  {
+    "slug": "cost-center-mapping",
+    "name": "Cost Center Mapping",
+    "source": true
+  },
+  {
+    "slug": "course-feedback-synthesis",
+    "name": "Course Feedback Synthesis",
+    "source": true
+  },
+  {
+    "slug": "course-prerequisite-map",
+    "name": "Course Prerequisite Map",
+    "source": true
+  },
+  {
+    "slug": "cover-letter",
+    "name": "Cover Letter",
+    "source": true
+  },
+  {
+    "slug": "crop-record-review",
+    "name": "Crop Record Review",
+    "source": true
+  },
+  {
+    "slug": "csv-duplicate-key-audit",
+    "name": "Csv Duplicate Key Audit",
+    "source": true
+  },
+  {
+    "slug": "csv-null-profile",
+    "name": "Csv Null Profile",
+    "source": true
+  },
+  {
+    "slug": "csv-numeric-summary",
+    "name": "Csv Numeric Summary",
+    "source": true
+  },
+  {
+    "slug": "csv-schema-drift",
+    "name": "Csv Schema Drift",
+    "source": true
+  },
+  {
+    "slug": "curriculum-version-diff",
+    "name": "Curriculum Version Diff",
+    "source": true
+  },
+  {
+    "slug": "customer-escalation-brief",
+    "name": "Customer Escalation Brief",
+    "source": true
+  },
+  {
+    "slug": "customer-feedback-theme-map",
+    "name": "Customer Feedback Theme Map",
+    "source": true
+  },
+  {
+    "slug": "customer-refund-policy-review",
+    "name": "Customer Refund Policy Review",
+    "source": true
+  },
+  {
+    "slug": "cyber-agent-840",
+    "name": "Cyber Agent 840",
+    "source": false
+  },
+  {
+    "slug": "cyber-analyzer",
+    "name": "Cyber Analyzer",
+    "source": false
+  },
+  {
+    "slug": "cyber-analyzer-260",
+    "name": "Cyber Analyzer 260",
+    "source": false
+  },
+  {
+    "slug": "cyber-architect-307",
+    "name": "Cyber Architect 307",
+    "source": false
+  },
+  {
+    "slug": "cyber-copilot",
+    "name": "Cyber Copilot",
+    "source": false
+  },
+  {
+    "slug": "cyber-copilot-693",
+    "name": "Cyber Copilot 693",
+    "source": false
+  },
+  {
+    "slug": "cyber-engine",
+    "name": "Cyber Engine",
+    "source": false
+  },
+  {
+    "slug": "cyber-engine-112",
+    "name": "Cyber Engine 112",
+    "source": false
+  },
+  {
+    "slug": "cyber-engine-653",
+    "name": "Cyber Engine 653",
+    "source": false
+  },
+  {
+    "slug": "cyber-forge-203",
+    "name": "Cyber Forge 203",
+    "source": false
+  },
+  {
+    "slug": "cyber-forge-611",
+    "name": "Cyber Forge 611",
+    "source": false
+  },
+  {
+    "slug": "cyber-forge-928",
+    "name": "Cyber Forge 928",
+    "source": false
+  },
+  {
+    "slug": "cyber-forge-929",
+    "name": "Cyber Forge 929",
+    "source": false
+  },
+  {
+    "slug": "cyber-guardian-682",
+    "name": "Cyber Guardian 682",
+    "source": false
+  },
+  {
+    "slug": "cyber-guardian-966",
+    "name": "Cyber Guardian 966",
+    "source": false
+  },
+  {
+    "slug": "cyber-hub-998",
+    "name": "Cyber Hub 998",
+    "source": false
+  },
+  {
+    "slug": "cyber-link-393",
+    "name": "Cyber Link 393",
+    "source": false
+  },
+  {
+    "slug": "cyber-optimizer-180",
+    "name": "Cyber Optimizer 180",
+    "source": false
+  },
+  {
+    "slug": "cyber-optimizer-484",
+    "name": "Cyber Optimizer 484",
+    "source": false
+  },
+  {
+    "slug": "cyber-optimizer-621",
+    "name": "Cyber Optimizer 621",
+    "source": false
+  },
+  {
+    "slug": "cyber-oracle-588",
+    "name": "Cyber Oracle 588",
+    "source": false
+  },
+  {
+    "slug": "cyber-oracle-fx",
+    "name": "Cyber Oracle Fx",
+    "source": false
+  },
+  {
+    "slug": "cyber-scout-227",
+    "name": "Cyber Scout 227",
+    "source": false
+  },
+  {
+    "slug": "cyber-scout-329",
+    "name": "Cyber Scout 329",
+    "source": false
+  },
+  {
+    "slug": "cyber-sync-med",
+    "name": "Cyber Sync Med",
+    "source": false
+  },
+  {
+    "slug": "cyber-synth-694",
+    "name": "Cyber Synth 694",
+    "source": false
+  },
+  {
+    "slug": "cyber-tracker-543",
+    "name": "Cyber Tracker 543",
+    "source": false
+  },
+  {
+    "slug": "cyber-weaver",
+    "name": "Cyber Weaver",
+    "source": false
+  },
+  {
+    "slug": "cyber-weaver-748",
+    "name": "Cyber Weaver 748",
+    "source": false
+  },
+  {
+    "slug": "cyber-wrangler-913",
+    "name": "Cyber Wrangler 913",
+    "source": false
+  },
+  {
+    "slug": "cyber-wrangler-fx",
+    "name": "Cyber Wrangler Fx",
+    "source": false
+  },
+  {
+    "slug": "dashboard-metric-reconcile",
+    "name": "Dashboard Metric Reconcile",
+    "source": true
+  },
+  {
+    "slug": "data-analyst",
+    "name": "Data Analyst",
+    "source": true
+  },
+  {
+    "slug": "data-export-scope-review",
+    "name": "Data Export Scope Review",
+    "source": true
+  },
+  {
+    "slug": "data-lineage-review",
+    "name": "Data Lineage Review",
+    "source": true
+  },
+  {
+    "slug": "data-pipeline-handoff",
+    "name": "Data Pipeline Handoff",
+    "source": true
+  },
+  {
+    "slug": "data-quality-rule-review",
+    "name": "Data Quality Rule Review",
+    "source": true
+  },
+  {
+    "slug": "data-retention-review",
+    "name": "Data Retention Review",
+    "source": true
+  },
+  {
+    "slug": "data-unit-consistency",
+    "name": "Data Unit Consistency",
+    "source": true
+  },
+  {
+    "slug": "database-migration-review",
+    "name": "Database Migration Review",
+    "source": true
+  },
+  {
+    "slug": "dataset-column-dictionary",
+    "name": "Dataset Column Dictionary",
+    "source": true
+  },
+  {
+    "slug": "defect-escape-rate",
+    "name": "Defect Escape Rate",
+    "source": true
+  },
+  {
+    "slug": "delivery-route-exception",
+    "name": "Delivery Route Exception",
+    "source": true
+  },
+  {
+    "slug": "dependency-register-review",
+    "name": "Dependency Register Review",
+    "source": true
+  },
+  {
+    "slug": "dependency-upgrade-plan",
+    "name": "Dependency Upgrade Plan",
+    "source": true
+  },
+  {
+    "slug": "deployment-success-rate",
+    "name": "Deployment Success Rate",
+    "source": true
+  },
+  {
+    "slug": "device-refresh-planning",
+    "name": "Device Refresh Planning",
+    "source": true
+  },
+  {
+    "slug": "disaster-recovery-dependency-map",
+    "name": "Disaster Recovery Dependency Map",
+    "source": true
+  },
+  {
+    "slug": "docker-expert",
+    "name": "Docker Expert",
+    "source": true
+  },
+  {
+    "slug": "document-version-review",
+    "name": "Document Version Review",
+    "source": true
+  },
+  {
+    "slug": "documentation-link-audit",
+    "name": "Documentation Link Audit",
+    "source": true
+  },
+  {
+    "slug": "domain-finder",
+    "name": "Domain Finder",
+    "source": true
+  },
+  {
+    "slug": "donation-restriction-review",
+    "name": "Donation Restriction Review",
+    "source": true
+  },
+  {
+    "slug": "duplicate-record-resolution",
+    "name": "Duplicate Record Resolution",
+    "source": true
+  },
+  {
+    "slug": "echo-agent-852",
+    "name": "Echo Agent 852",
+    "source": false
+  },
+  {
+    "slug": "echo-agent-921",
+    "name": "Echo Agent 921",
+    "source": false
+  },
+  {
+    "slug": "echo-analyzer-985",
+    "name": "Echo Analyzer 985",
+    "source": false
+  },
+  {
+    "slug": "echo-architect-410",
+    "name": "Echo Architect 410",
+    "source": false
+  },
+  {
+    "slug": "echo-architect-612",
+    "name": "Echo Architect 612",
+    "source": false
+  },
+  {
+    "slug": "echo-architect-740",
+    "name": "Echo Architect 740",
+    "source": false
+  },
+  {
+    "slug": "echo-architect-853",
+    "name": "Echo Architect 853",
+    "source": false
+  },
+  {
+    "slug": "echo-architect-953",
+    "name": "Echo Architect 953",
+    "source": false
+  },
+  {
+    "slug": "echo-bot-652",
+    "name": "Echo Bot 652",
+    "source": false
+  },
+  {
+    "slug": "echo-engine-780",
+    "name": "Echo Engine 780",
+    "source": false
+  },
+  {
+    "slug": "echo-engine-999",
+    "name": "Echo Engine 999",
+    "source": false
+  },
+  {
+    "slug": "echo-forge-716",
+    "name": "Echo Forge 716",
+    "source": false
+  },
+  {
+    "slug": "echo-guardian-208",
+    "name": "Echo Guardian 208",
+    "source": false
+  },
+  {
+    "slug": "echo-guardian-sec-685",
+    "name": "Echo Guardian Sec 685",
+    "source": false
+  },
+  {
+    "slug": "echo-link-799",
+    "name": "Echo Link 799",
+    "source": false
+  },
+  {
+    "slug": "echo-node-340",
+    "name": "Echo Node 340",
+    "source": false
+  },
+  {
+    "slug": "echo-node-439",
+    "name": "Echo Node 439",
+    "source": false
+  },
+  {
+    "slug": "echo-optimizer-165",
+    "name": "Echo Optimizer 165",
+    "source": false
+  },
+  {
+    "slug": "echo-optimizer-623",
+    "name": "Echo Optimizer 623",
+    "source": false
+  },
+  {
+    "slug": "echo-pilot-962",
+    "name": "Echo Pilot 962",
+    "source": false
+  },
+  {
+    "slug": "echo-scout-687",
+    "name": "Echo Scout 687",
+    "source": false
+  },
+  {
+    "slug": "echo-scout-790",
+    "name": "Echo Scout 790",
+    "source": false
+  },
+  {
+    "slug": "echo-sync-sec-921",
+    "name": "Echo Sync Sec 921",
+    "source": false
+  },
+  {
+    "slug": "echo-tracker-633",
+    "name": "Echo Tracker 633",
+    "source": false
+  },
+  {
+    "slug": "echo-tracker-641",
+    "name": "Echo Tracker 641",
+    "source": false
+  },
+  {
+    "slug": "echo-wrangler-530",
+    "name": "Echo Wrangler 530",
+    "source": false
+  },
+  {
+    "slug": "editorial-fact-check-plan",
+    "name": "Editorial Fact Check Plan",
+    "source": true
+  },
+  {
+    "slug": "elite-agent",
+    "name": "Elite Agent",
+    "source": false
+  },
+  {
+    "slug": "elite-analyzer",
+    "name": "Elite Analyzer",
+    "source": false
+  },
+  {
+    "slug": "elite-copilot",
+    "name": "Elite Copilot",
+    "source": false
+  },
+  {
+    "slug": "elite-forge",
+    "name": "Elite Forge",
+    "source": false
+  },
+  {
+    "slug": "elite-guardian",
+    "name": "Elite Guardian",
+    "source": false
+  },
+  {
+    "slug": "elite-guardian-med",
+    "name": "Elite Guardian Med",
+    "source": false
+  },
+  {
+    "slug": "elite-link",
+    "name": "Elite Link",
+    "source": false
+  },
+  {
+    "slug": "elite-optimizer",
+    "name": "Elite Optimizer",
+    "source": false
+  },
+  {
+    "slug": "elite-optimizer-fx",
+    "name": "Elite Optimizer Fx",
+    "source": false
+  },
+  {
+    "slug": "elite-oracle-fx",
+    "name": "Elite Oracle Fx",
+    "source": false
+  },
+  {
+    "slug": "elite-pilot",
+    "name": "Elite Pilot",
+    "source": false
+  },
+  {
+    "slug": "elite-scout",
+    "name": "Elite Scout",
+    "source": false
+  },
+  {
+    "slug": "elite-scout-dev",
+    "name": "Elite Scout Dev",
+    "source": false
+  },
+  {
+    "slug": "email-deliverability-review",
+    "name": "Email Deliverability Review",
+    "source": true
+  },
+  {
+    "slug": "email-personalizer",
+    "name": "Email Personalizer",
+    "source": true
+  },
+  {
+    "slug": "email-writer",
+    "name": "Email Writer",
+    "source": true
+  },
+  {
+    "slug": "employee-offboarding-checklist",
+    "name": "Employee Offboarding Checklist",
+    "source": true
+  },
+  {
+    "slug": "energy-bill-reconcile",
+    "name": "Energy Bill Reconcile",
+    "source": true
+  },
+  {
+    "slug": "equipment-calibration-register",
+    "name": "Equipment Calibration Register",
+    "source": true
+  },
+  {
+    "slug": "error-message-usability",
+    "name": "Error Message Usability",
+    "source": true
+  },
+  {
+    "slug": "event-accessibility-plan",
+    "name": "Event Accessibility Plan",
+    "source": true
+  },
+  {
+    "slug": "event-vendor-handoff",
+    "name": "Event Vendor Handoff",
+    "source": true
+  },
+  {
+    "slug": "expense-policy-review",
+    "name": "Expense Policy Review",
+    "source": true
+  },
+  {
+    "slug": "expense-tracker",
+    "name": "Expense Tracker",
+    "source": true
+  },
+  {
+    "slug": "experiment-design-review",
+    "name": "Experiment Design Review",
+    "source": true
+  },
+  {
+    "slug": "facility-cleaning-record-review",
+    "name": "Facility Cleaning Record Review",
+    "source": true
+  },
+  {
+    "slug": "farm-equipment-service-review",
+    "name": "Farm Equipment Service Review",
+    "source": true
+  },
+  {
+    "slug": "feature-adoption-review",
+    "name": "Feature Adoption Review",
+    "source": true
+  },
+  {
+    "slug": "feature-flag-cleanup-review",
+    "name": "Feature Flag Cleanup Review",
+    "source": true
+  },
+  {
+    "slug": "financial-close-checklist",
+    "name": "Financial Close Checklist",
+    "source": true
+  },
+  {
+    "slug": "first-contact-resolution-review",
+    "name": "First Contact Resolution Review",
+    "source": true
+  },
+  {
+    "slug": "fixed-asset-register-review",
+    "name": "Fixed Asset Register Review",
+    "source": true
+  },
+  {
+    "slug": "flaky-test-triage",
+    "name": "Flaky Test Triage",
+    "source": true
+  },
+  {
+    "slug": "flashcard-gen",
+    "name": "Flashcard Gen",
+    "source": true
+  },
+  {
+    "slug": "flux-analyzer-763",
+    "name": "Flux Analyzer 763",
+    "source": false
+  },
+  {
+    "slug": "flux-architect-256",
+    "name": "Flux Architect 256",
+    "source": false
+  },
+  {
+    "slug": "flux-architect-312",
+    "name": "Flux Architect 312",
+    "source": false
+  },
+  {
+    "slug": "flux-engine-129",
+    "name": "Flux Engine 129",
+    "source": false
+  },
+  {
+    "slug": "flux-forge-702",
+    "name": "Flux Forge 702",
+    "source": false
+  },
+  {
+    "slug": "flux-guardian-291",
+    "name": "Flux Guardian 291",
+    "source": false
+  },
+  {
+    "slug": "flux-guardian-643",
+    "name": "Flux Guardian 643",
+    "source": false
+  },
+  {
+    "slug": "flux-hub-280",
+    "name": "Flux Hub 280",
+    "source": false
+  },
+  {
+    "slug": "flux-link-300",
+    "name": "Flux Link 300",
+    "source": false
+  },
+  {
+    "slug": "flux-link-318",
+    "name": "Flux Link 318",
+    "source": false
+  },
+  {
+    "slug": "flux-link-435",
+    "name": "Flux Link 435",
+    "source": false
+  },
+  {
+    "slug": "flux-link-556",
+    "name": "Flux Link 556",
+    "source": false
+  },
+  {
+    "slug": "flux-link-759",
+    "name": "Flux Link 759",
+    "source": false
+  },
+  {
+    "slug": "flux-optimizer-666",
+    "name": "Flux Optimizer 666",
+    "source": false
+  },
+  {
+    "slug": "flux-oracle-498",
+    "name": "Flux Oracle 498",
+    "source": false
+  },
+  {
+    "slug": "flux-oracle-910",
+    "name": "Flux Oracle 910",
+    "source": false
+  },
+  {
+    "slug": "flux-pilot-471",
+    "name": "Flux Pilot 471",
+    "source": false
+  },
+  {
+    "slug": "flux-pilot-558",
+    "name": "Flux Pilot 558",
+    "source": false
+  },
+  {
+    "slug": "flux-pilot-605",
+    "name": "Flux Pilot 605",
+    "source": false
+  },
+  {
+    "slug": "flux-pilot-956",
+    "name": "Flux Pilot 956",
+    "source": false
+  },
+  {
+    "slug": "flux-scout-294",
+    "name": "Flux Scout 294",
+    "source": false
+  },
+  {
+    "slug": "flux-sync-900",
+    "name": "Flux Sync 900",
+    "source": false
+  },
+  {
+    "slug": "flux-tracker-962",
+    "name": "Flux Tracker 962",
+    "source": false
+  },
+  {
+    "slug": "flux-tracker-dj-517",
+    "name": "Flux Tracker Dj 517",
+    "source": false
+  },
+  {
+    "slug": "flux-wrangler-345",
+    "name": "Flux Wrangler 345",
+    "source": false
+  },
+  {
+    "slug": "food-traceability-review",
+    "name": "Food Traceability Review",
+    "source": true
+  },
+  {
+    "slug": "franchise-compliance-review",
+    "name": "Franchise Compliance Review",
+    "source": true
+  },
+  {
+    "slug": "freight-quote-comparison",
+    "name": "Freight Quote Comparison",
+    "source": true
+  },
+  {
+    "slug": "fundraising-report-review",
+    "name": "Fundraising Report Review",
+    "source": true
+  },
+  {
+    "slug": "git-assistant",
+    "name": "Git Assistant",
+    "source": true
+  },
+  {
+    "slug": "grammar-pro",
+    "name": "Grammar Pro",
+    "source": true
+  },
+  {
+    "slug": "grant-eligibility-review",
+    "name": "Grant Eligibility Review",
+    "source": true
+  },
+  {
+    "slug": "gross-margin-calculator",
+    "name": "Gross Margin Calculator",
+    "source": true
+  },
+  {
+    "slug": "guest-feedback-review",
+    "name": "Guest Feedback Review",
+    "source": true
+  },
+  {
+    "slug": "handover-document-review",
+    "name": "Handover Document Review",
+    "source": true
+  },
+  {
+    "slug": "healthcare-document-control",
+    "name": "Healthcare Document Control",
+    "source": true
+  },
+  {
+    "slug": "healthcare-training-register",
+    "name": "Healthcare Training Register",
+    "source": true
+  },
+  {
+    "slug": "helpdesk-escalation-map",
+    "name": "Helpdesk Escalation Map",
+    "source": true
+  },
+  {
+    "slug": "hospitality-stock-waste",
+    "name": "Hospitality Stock Waste",
+    "source": true
+  },
+  {
+    "slug": "hotel-room-readiness",
+    "name": "Hotel Room Readiness",
+    "source": true
+  },
+  {
+    "slug": "housekeeping-inspection-review",
+    "name": "Housekeeping Inspection Review",
+    "source": true
+  },
+  {
+    "slug": "hyper-analyzer-485",
+    "name": "Hyper Analyzer 485",
+    "source": false
+  },
+  {
+    "slug": "hyper-architect-722",
+    "name": "Hyper Architect 722",
+    "source": false
+  },
+  {
+    "slug": "hyper-architect-dj-291",
+    "name": "Hyper Architect Dj 291",
+    "source": false
+  },
+  {
+    "slug": "hyper-architect-sec-603",
+    "name": "Hyper Architect Sec 603",
+    "source": false
+  },
+  {
+    "slug": "hyper-copilot-727",
+    "name": "Hyper Copilot 727",
+    "source": false
+  },
+  {
+    "slug": "hyper-engine-131",
+    "name": "Hyper Engine 131",
+    "source": false
+  },
+  {
+    "slug": "hyper-engine-898",
+    "name": "Hyper Engine 898",
+    "source": false
+  },
+  {
+    "slug": "hyper-forge-343",
+    "name": "Hyper Forge 343",
+    "source": false
+  },
+  {
+    "slug": "hyper-forge-837",
+    "name": "Hyper Forge 837",
+    "source": false
+  },
+  {
+    "slug": "hyper-hub-667",
+    "name": "Hyper Hub 667",
+    "source": false
+  },
+  {
+    "slug": "hyper-hub-dev",
+    "name": "Hyper Hub Dev",
+    "source": false
+  },
+  {
+    "slug": "hyper-link",
+    "name": "Hyper Link",
+    "source": false
+  },
+  {
+    "slug": "hyper-link-737",
+    "name": "Hyper Link 737",
+    "source": false
+  },
+  {
+    "slug": "hyper-node-165",
+    "name": "Hyper Node 165",
+    "source": false
+  },
+  {
+    "slug": "hyper-node-dj-809",
+    "name": "Hyper Node Dj 809",
+    "source": false
+  },
+  {
+    "slug": "hyper-oracle-fx",
+    "name": "Hyper Oracle Fx",
+    "source": false
+  },
+  {
+    "slug": "hyper-pilot",
+    "name": "Hyper Pilot",
+    "source": false
+  },
+  {
+    "slug": "hyper-pilot-308",
+    "name": "Hyper Pilot 308",
+    "source": false
+  },
+  {
+    "slug": "hyper-scout",
+    "name": "Hyper Scout",
+    "source": false
+  },
+  {
+    "slug": "hyper-sync-621",
+    "name": "Hyper Sync 621",
+    "source": false
+  },
+  {
+    "slug": "hyper-sync-968",
+    "name": "Hyper Sync 968",
+    "source": false
+  },
+  {
+    "slug": "hyper-sync-sec-440",
+    "name": "Hyper Sync Sec 440",
+    "source": false
+  },
+  {
+    "slug": "hyper-synth-485",
+    "name": "Hyper Synth 485",
+    "source": false
+  },
+  {
+    "slug": "hyper-tracker-671",
+    "name": "Hyper Tracker 671",
+    "source": false
+  },
+  {
+    "slug": "hyper-weaver-fx",
+    "name": "Hyper Weaver Fx",
+    "source": false
+  },
+  {
+    "slug": "hyper-wrangler-123",
+    "name": "Hyper Wrangler 123",
+    "source": false
+  },
+  {
+    "slug": "image-alt-text-review",
+    "name": "Image Alt Text Review",
+    "source": true
+  },
+  {
+    "slug": "incident-communications-review",
+    "name": "Incident Communications Review",
+    "source": true
+  },
+  {
+    "slug": "incident-postmortem",
+    "name": "Incident Postmortem",
+    "source": true
+  },
+  {
+    "slug": "infrastructure-drift-review",
+    "name": "Infrastructure Drift Review",
+    "source": true
+  },
+  {
+    "slug": "insta-caption-writer",
+    "name": "Insta Caption Writer",
+    "source": true
+  },
+  {
+    "slug": "installation-guide-review",
+    "name": "Installation Guide Review",
+    "source": true
+  },
+  {
+    "slug": "instructional-material-review",
+    "name": "Instructional Material Review",
+    "source": true
+  },
+  {
+    "slug": "insurance-coverage-gap",
+    "name": "Insurance Coverage Gap",
+    "source": true
+  },
+  {
+    "slug": "interview-coach",
+    "name": "Interview Coach",
+    "source": true
+  },
+  {
+    "slug": "interview-rubric-review",
+    "name": "Interview Rubric Review",
+    "source": true
+  },
+  {
+    "slug": "inventory-reorder-review",
+    "name": "Inventory Reorder Review",
+    "source": true
+  },
+  {
+    "slug": "invoice-aging-review",
+    "name": "Invoice Aging Review",
+    "source": true
+  },
+  {
+    "slug": "invoice-gen",
+    "name": "Invoice Gen",
+    "source": true
+  },
+  {
+    "slug": "irrigation-log-review",
+    "name": "Irrigation Log Review",
+    "source": true
+  },
+  {
+    "slug": "it-asset-return-review",
+    "name": "It Asset Return Review",
+    "source": true
+  },
+  {
+    "slug": "job-post-gen",
+    "name": "Job Post Gen",
+    "source": true
+  },
+  {
+    "slug": "json-key-diff",
+    "name": "Json Key Diff",
+    "source": true
+  },
+  {
+    "slug": "json-structure-inspector",
+    "name": "Json Structure Inspector",
+    "source": true
+  },
+  {
+    "slug": "knowledge-article-expiry",
+    "name": "Knowledge Article Expiry",
+    "source": true
+  },
+  {
+    "slug": "lab-session-readiness",
+    "name": "Lab Session Readiness",
+    "source": true
+  },
+  {
+    "slug": "landing-page-message-audit",
+    "name": "Landing Page Message Audit",
+    "source": true
+  },
+  {
+    "slug": "language-tutor",
+    "name": "Language Tutor",
+    "source": true
+  },
+  {
+    "slug": "learning-resource-accessibility",
+    "name": "Learning Resource Accessibility",
+    "source": true
+  },
+  {
+    "slug": "lease-obligation-review",
+    "name": "Lease Obligation Review",
+    "source": true
+  },
+  {
+    "slug": "legal-simplifier",
+    "name": "Legal Simplifier",
+    "source": true
+  },
+  {
+    "slug": "lesson-objective-alignment",
+    "name": "Lesson Objective Alignment",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-review",
+    "name": "Library Acquisition Review",
+    "source": true
+  },
+  {
+    "slug": "linkedin-generator",
+    "name": "Linkedin Generator",
+    "source": true
+  },
+  {
+    "slug": "literature-screening-review",
+    "name": "Literature Screening Review",
+    "source": true
+  },
+  {
+    "slug": "localization-qa-review",
+    "name": "Localization Qa Review",
+    "source": true
+  },
+  {
+    "slug": "log-redaction-review",
+    "name": "Log Redaction Review",
+    "source": true
+  },
+  {
+    "slug": "lyrics-writer",
+    "name": "Lyrics Writer",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-plan",
+    "name": "Machine Maintenance Plan",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-scrap-review",
+    "name": "Manufacturing Scrap Review",
+    "source": true
+  },
+  {
+    "slug": "material-delivery-check",
+    "name": "Material Delivery Check",
+    "source": true
+  },
+  {
+    "slug": "measurement-definition-review",
+    "name": "Measurement Definition Review",
+    "source": true
+  },
+  {
+    "slug": "medical-supply-stock-review",
+    "name": "Medical Supply Stock Review",
+    "source": true
+  },
+  {
+    "slug": "meeting-decision-audit",
+    "name": "Meeting Decision Audit",
+    "source": true
+  },
+  {
+    "slug": "meeting-minutes",
+    "name": "Meeting Minutes",
+    "source": true
+  },
+  {
+    "slug": "meta-agent",
+    "name": "Meta Agent",
+    "source": false
+  },
+  {
+    "slug": "meta-guardian",
+    "name": "Meta Guardian",
+    "source": false
+  },
+  {
+    "slug": "meta-hub",
+    "name": "Meta Hub",
+    "source": false
+  },
+  {
+    "slug": "meta-link",
+    "name": "Meta Link",
+    "source": false
+  },
+  {
+    "slug": "meta-tracker",
+    "name": "Meta Tracker",
+    "source": false
+  },
+  {
+    "slug": "meta-tracker-fx",
+    "name": "Meta Tracker Fx",
+    "source": false
+  },
+  {
+    "slug": "meta-wrangler",
+    "name": "Meta Wrangler",
+    "source": false
+  },
+  {
+    "slug": "meter-reading-quality",
+    "name": "Meter Reading Quality",
+    "source": true
+  },
+  {
+    "slug": "migration-cutover-planner",
+    "name": "Migration Cutover Planner",
+    "source": true
+  },
+  {
+    "slug": "milestone-evidence-review",
+    "name": "Milestone Evidence Review",
+    "source": true
+  },
+  {
+    "slug": "mobile-permission-review",
+    "name": "Mobile Permission Review",
+    "source": true
+  },
+  {
+    "slug": "move-in-readiness-review",
+    "name": "Move In Readiness Review",
+    "source": true
+  },
+  {
+    "slug": "museum-exhibit-label-review",
+    "name": "Museum Exhibit Label Review",
+    "source": true
+  },
+  {
+    "slug": "network-change-review",
+    "name": "Network Change Review",
+    "source": true
+  },
+  {
+    "slug": "neuro-agent-215",
+    "name": "Neuro Agent 215",
+    "source": false
+  },
+  {
+    "slug": "neuro-agent-516",
+    "name": "Neuro Agent 516",
+    "source": false
+  },
+  {
+    "slug": "neuro-agent-868",
+    "name": "Neuro Agent 868",
+    "source": false
+  },
+  {
+    "slug": "neuro-agent-908",
+    "name": "Neuro Agent 908",
+    "source": false
+  },
+  {
+    "slug": "neuro-analyzer-308",
+    "name": "Neuro Analyzer 308",
+    "source": false
+  },
+  {
+    "slug": "neuro-analyzer-862",
+    "name": "Neuro Analyzer 862",
+    "source": false
+  },
+  {
+    "slug": "neuro-architect-124",
+    "name": "Neuro Architect 124",
+    "source": false
+  },
+  {
+    "slug": "neuro-architect-826",
+    "name": "Neuro Architect 826",
+    "source": false
+  },
+  {
+    "slug": "neuro-architect-831",
+    "name": "Neuro Architect 831",
+    "source": false
+  },
+  {
+    "slug": "neuro-copilot",
+    "name": "Neuro Copilot",
+    "source": false
+  },
+  {
+    "slug": "neuro-copilot-595",
+    "name": "Neuro Copilot 595",
+    "source": false
+  },
+  {
+    "slug": "neuro-engine",
+    "name": "Neuro Engine",
+    "source": false
+  },
+  {
+    "slug": "neuro-flow",
+    "name": "Neuro Flow",
+    "source": false
+  },
+  {
+    "slug": "neuro-forge-392",
+    "name": "Neuro Forge 392",
+    "source": false
+  },
+  {
+    "slug": "neuro-forge-617",
+    "name": "Neuro Forge 617",
+    "source": false
+  },
+  {
+    "slug": "neuro-guardian",
+    "name": "Neuro Guardian",
+    "source": false
+  },
+  {
+    "slug": "neuro-guardian-606",
+    "name": "Neuro Guardian 606",
+    "source": false
+  },
+  {
+    "slug": "neuro-hub-757",
+    "name": "Neuro Hub 757",
+    "source": false
+  },
+  {
+    "slug": "neuro-link-166",
+    "name": "Neuro Link 166",
+    "source": false
+  },
+  {
+    "slug": "neuro-link-261",
+    "name": "Neuro Link 261",
+    "source": false
+  },
+  {
+    "slug": "neuro-link-802",
+    "name": "Neuro Link 802",
+    "source": false
+  },
+  {
+    "slug": "neuro-node",
+    "name": "Neuro Node",
+    "source": false
+  },
+  {
+    "slug": "neuro-node-732",
+    "name": "Neuro Node 732",
+    "source": false
+  },
+  {
+    "slug": "neuro-node-800",
+    "name": "Neuro Node 800",
+    "source": false
+  },
+  {
+    "slug": "neuro-optimizer",
+    "name": "Neuro Optimizer",
+    "source": false
+  },
+  {
+    "slug": "neuro-optimizer-med",
+    "name": "Neuro Optimizer Med",
+    "source": false
+  },
+  {
+    "slug": "neuro-oracle",
+    "name": "Neuro Oracle",
+    "source": false
+  },
+  {
+    "slug": "neuro-oracle-487",
+    "name": "Neuro Oracle 487",
+    "source": false
+  },
+  {
+    "slug": "neuro-pilot",
+    "name": "Neuro Pilot",
+    "source": false
+  },
+  {
+    "slug": "neuro-pilot-968",
+    "name": "Neuro Pilot 968",
+    "source": false
+  },
+  {
+    "slug": "neuro-scout",
+    "name": "Neuro Scout",
+    "source": false
+  },
+  {
+    "slug": "neuro-scout-499",
+    "name": "Neuro Scout 499",
+    "source": false
+  },
+  {
+    "slug": "neuro-sync",
+    "name": "Neuro Sync",
+    "source": false
+  },
+  {
+    "slug": "neuro-sync-128",
+    "name": "Neuro Sync 128",
+    "source": false
+  },
+  {
+    "slug": "neuro-sync-668",
+    "name": "Neuro Sync 668",
+    "source": false
+  },
+  {
+    "slug": "neuro-weaver",
+    "name": "Neuro Weaver",
+    "source": false
+  },
+  {
+    "slug": "neuro-weaver-162",
+    "name": "Neuro Weaver 162",
+    "source": false
+  },
+  {
+    "slug": "neuro-weaver-273",
+    "name": "Neuro Weaver 273",
+    "source": false
+  },
+  {
+    "slug": "neuro-wrangler-271",
+    "name": "Neuro Wrangler 271",
+    "source": false
+  },
+  {
+    "slug": "neuro-wrangler-850",
+    "name": "Neuro Wrangler 850",
+    "source": false
+  },
+  {
+    "slug": "neuro-wrangler-876",
+    "name": "Neuro Wrangler 876",
+    "source": false
+  },
+  {
+    "slug": "newsletter-structure-review",
+    "name": "Newsletter Structure Review",
+    "source": true
+  },
+  {
+    "slug": "nexus-agent-425",
+    "name": "Nexus Agent 425",
+    "source": false
+  },
+  {
+    "slug": "nexus-agent-582",
+    "name": "Nexus Agent 582",
+    "source": false
+  },
+  {
+    "slug": "nexus-analyzer",
+    "name": "Nexus Analyzer",
+    "source": false
+  },
+  {
+    "slug": "nexus-bot",
+    "name": "Nexus Bot",
+    "source": false
+  },
+  {
+    "slug": "nexus-bot-955",
+    "name": "Nexus Bot 955",
+    "source": false
+  },
+  {
+    "slug": "nexus-copilot-185",
+    "name": "Nexus Copilot 185",
+    "source": false
+  },
+  {
+    "slug": "nexus-engine-530",
+    "name": "Nexus Engine 530",
+    "source": false
+  },
+  {
+    "slug": "nexus-forge",
+    "name": "Nexus Forge",
+    "source": false
+  },
+  {
+    "slug": "nexus-forge-243",
+    "name": "Nexus Forge 243",
+    "source": false
+  },
+  {
+    "slug": "nexus-forge-928",
+    "name": "Nexus Forge 928",
+    "source": false
+  },
+  {
+    "slug": "nexus-guardian",
+    "name": "Nexus Guardian",
+    "source": false
+  },
+  {
+    "slug": "nexus-guardian-dj-547",
+    "name": "Nexus Guardian Dj 547",
+    "source": false
+  },
+  {
+    "slug": "nexus-hub-630",
+    "name": "Nexus Hub 630",
+    "source": false
+  },
+  {
+    "slug": "nexus-hub-732",
+    "name": "Nexus Hub 732",
+    "source": false
+  },
+  {
+    "slug": "nexus-link-234",
+    "name": "Nexus Link 234",
+    "source": false
+  },
+  {
+    "slug": "nexus-link-560",
+    "name": "Nexus Link 560",
+    "source": false
+  },
+  {
+    "slug": "nexus-node-174",
+    "name": "Nexus Node 174",
+    "source": false
+  },
+  {
+    "slug": "nexus-node-621",
+    "name": "Nexus Node 621",
+    "source": false
+  },
+  {
+    "slug": "nexus-optimizer-259",
+    "name": "Nexus Optimizer 259",
+    "source": false
+  },
+  {
+    "slug": "nexus-optimizer-936",
+    "name": "Nexus Optimizer 936",
+    "source": false
+  },
+  {
+    "slug": "nexus-oracle",
+    "name": "Nexus Oracle",
+    "source": false
+  },
+  {
+    "slug": "nexus-oracle-861",
+    "name": "Nexus Oracle 861",
+    "source": false
+  },
+  {
+    "slug": "nexus-oracle-sec-703",
+    "name": "Nexus Oracle Sec 703",
+    "source": false
+  },
+  {
+    "slug": "nexus-pilot-103",
+    "name": "Nexus Pilot 103",
+    "source": false
+  },
+  {
+    "slug": "nexus-pilot-155",
+    "name": "Nexus Pilot 155",
+    "source": false
+  },
+  {
+    "slug": "nexus-pilot-847",
+    "name": "Nexus Pilot 847",
+    "source": false
+  },
+  {
+    "slug": "nexus-pilot-sec-714",
+    "name": "Nexus Pilot Sec 714",
+    "source": false
+  },
+  {
+    "slug": "nexus-scout-986",
+    "name": "Nexus Scout 986",
+    "source": false
+  },
+  {
+    "slug": "nexus-sync",
+    "name": "Nexus Sync",
+    "source": false
+  },
+  {
+    "slug": "nexus-sync-286",
+    "name": "Nexus Sync 286",
+    "source": false
+  },
+  {
+    "slug": "nexus-weaver-413",
+    "name": "Nexus Weaver 413",
+    "source": false
+  },
+  {
+    "slug": "nexus-weaver-dev",
+    "name": "Nexus Weaver Dev",
+    "source": false
+  },
+  {
+    "slug": "nexus-wrangler-dev",
+    "name": "Nexus Wrangler Dev",
+    "source": false
+  },
+  {
+    "slug": "nova-analyzer-216",
+    "name": "Nova Analyzer 216",
+    "source": false
+  },
+  {
+    "slug": "nova-architect-282",
+    "name": "Nova Architect 282",
+    "source": false
+  },
+  {
+    "slug": "nova-architect-884",
+    "name": "Nova Architect 884",
+    "source": false
+  },
+  {
+    "slug": "nova-copilot-707",
+    "name": "Nova Copilot 707",
+    "source": false
+  },
+  {
+    "slug": "nova-copilot-735",
+    "name": "Nova Copilot 735",
+    "source": false
+  },
+  {
+    "slug": "nova-forge-345",
+    "name": "Nova Forge 345",
+    "source": false
+  },
+  {
+    "slug": "nova-forge-373",
+    "name": "Nova Forge 373",
+    "source": false
+  },
+  {
+    "slug": "nova-forge-384",
+    "name": "Nova Forge 384",
+    "source": false
+  },
+  {
+    "slug": "nova-forge-423",
+    "name": "Nova Forge 423",
+    "source": false
+  },
+  {
+    "slug": "nova-forge-800",
+    "name": "Nova Forge 800",
+    "source": false
+  },
+  {
+    "slug": "nova-forge-865",
+    "name": "Nova Forge 865",
+    "source": false
+  },
+  {
+    "slug": "nova-guardian-947",
+    "name": "Nova Guardian 947",
+    "source": false
+  },
+  {
+    "slug": "nova-link-659",
+    "name": "Nova Link 659",
+    "source": false
+  },
+  {
+    "slug": "nova-optimizer-194",
+    "name": "Nova Optimizer 194",
+    "source": false
+  },
+  {
+    "slug": "nova-optimizer-902",
+    "name": "Nova Optimizer 902",
+    "source": false
+  },
+  {
+    "slug": "nova-pilot-482",
+    "name": "Nova Pilot 482",
+    "source": false
+  },
+  {
+    "slug": "nova-sync-706",
+    "name": "Nova Sync 706",
+    "source": false
+  },
+  {
+    "slug": "nova-sync-921",
+    "name": "Nova Sync 921",
+    "source": false
+  },
+  {
+    "slug": "nova-sync-951",
+    "name": "Nova Sync 951",
+    "source": false
+  },
+  {
+    "slug": "nova-sync-dj-831",
+    "name": "Nova Sync Dj 831",
+    "source": false
+  },
+  {
+    "slug": "nova-synth-199",
+    "name": "Nova Synth 199",
+    "source": false
+  },
+  {
+    "slug": "nova-tracker-129",
+    "name": "Nova Tracker 129",
+    "source": false
+  },
+  {
+    "slug": "nova-wrangler-931",
+    "name": "Nova Wrangler 931",
+    "source": false
+  },
+  {
+    "slug": "office-move-readiness",
+    "name": "Office Move Readiness",
+    "source": true
+  },
+  {
+    "slug": "omni-agent-764",
+    "name": "Omni Agent 764",
+    "source": false
+  },
+  {
+    "slug": "omni-analyzer",
+    "name": "Omni Analyzer",
+    "source": false
+  },
+  {
+    "slug": "omni-analyzer-354",
+    "name": "Omni Analyzer 354",
+    "source": false
+  },
+  {
+    "slug": "omni-analyzer-dev",
+    "name": "Omni Analyzer Dev",
+    "source": false
+  },
+  {
+    "slug": "omni-architect-961",
+    "name": "Omni Architect 961",
+    "source": false
+  },
+  {
+    "slug": "omni-bot-667",
+    "name": "Omni Bot 667",
+    "source": false
+  },
+  {
+    "slug": "omni-bot-719",
+    "name": "Omni Bot 719",
+    "source": false
+  },
+  {
+    "slug": "omni-bot-960",
+    "name": "Omni Bot 960",
+    "source": false
+  },
+  {
+    "slug": "omni-copilot-dev",
+    "name": "Omni Copilot Dev",
+    "source": false
+  },
+  {
+    "slug": "omni-engine-934",
+    "name": "Omni Engine 934",
+    "source": false
+  },
+  {
+    "slug": "omni-forge-691",
+    "name": "Omni Forge 691",
+    "source": false
+  },
+  {
+    "slug": "omni-guardian-497",
+    "name": "Omni Guardian 497",
+    "source": false
+  },
+  {
+    "slug": "omni-hub",
+    "name": "Omni Hub",
+    "source": false
+  },
+  {
+    "slug": "omni-hub-836",
+    "name": "Omni Hub 836",
+    "source": false
+  },
+  {
+    "slug": "omni-hub-847",
+    "name": "Omni Hub 847",
+    "source": false
+  },
+  {
+    "slug": "omni-link-712",
+    "name": "Omni Link 712",
+    "source": false
+  },
+  {
+    "slug": "omni-link-fx",
+    "name": "Omni Link Fx",
+    "source": false
+  },
+  {
+    "slug": "omni-node",
+    "name": "Omni Node",
+    "source": false
+  },
+  {
+    "slug": "omni-node-sec-368",
+    "name": "Omni Node Sec 368",
+    "source": false
+  },
+  {
+    "slug": "omni-optimizer",
+    "name": "Omni Optimizer",
+    "source": false
+  },
+  {
+    "slug": "omni-oracle-141",
+    "name": "Omni Oracle 141",
+    "source": false
+  },
+  {
+    "slug": "omni-pilot",
+    "name": "Omni Pilot",
+    "source": false
+  },
+  {
+    "slug": "omni-pilot-960",
+    "name": "Omni Pilot 960",
+    "source": false
+  },
+  {
+    "slug": "omni-scout-422",
+    "name": "Omni Scout 422",
+    "source": false
+  },
+  {
+    "slug": "omni-sync",
+    "name": "Omni Sync",
+    "source": false
+  },
+  {
+    "slug": "omni-synth-976",
+    "name": "Omni Synth 976",
+    "source": false
+  },
+  {
+    "slug": "omni-tracker-124",
+    "name": "Omni Tracker 124",
+    "source": false
+  },
+  {
+    "slug": "omni-tracker-940",
+    "name": "Omni Tracker 940",
+    "source": false
+  },
+  {
+    "slug": "omni-tracker-991",
+    "name": "Omni Tracker 991",
+    "source": false
+  },
+  {
+    "slug": "omni-weaver-med",
+    "name": "Omni Weaver Med",
+    "source": false
+  },
+  {
+    "slug": "oral-history-transcript-review",
+    "name": "Oral History Transcript Review",
+    "source": true
+  },
+  {
+    "slug": "packing-list-reconcile",
+    "name": "Packing List Reconcile",
+    "source": true
+  },
+  {
+    "slug": "patch-window-review",
+    "name": "Patch Window Review",
+    "source": true
+  },
+  {
+    "slug": "patent-searcher",
+    "name": "Patent Searcher",
+    "source": true
+  },
+  {
+    "slug": "patient-feedback-theme-review",
+    "name": "Patient Feedback Theme Review",
+    "source": true
+  },
+  {
+    "slug": "performance-test-design",
+    "name": "Performance Test Design",
+    "source": true
+  },
+  {
+    "slug": "pitch-deck-gen",
+    "name": "Pitch Deck Gen",
+    "source": true
+  },
+  {
+    "slug": "plant-doctor",
+    "name": "Plant Doctor",
+    "source": true
+  },
+  {
+    "slug": "practice-problem-review",
+    "name": "Practice Problem Review",
+    "source": true
+  },
+  {
+    "slug": "prepaid-expense-review",
+    "name": "Prepaid Expense Review",
+    "source": true
+  },
+  {
+    "slug": "price-tracker",
+    "name": "Price Tracker",
+    "source": true
+  },
+  {
+    "slug": "pricing-page-consistency",
+    "name": "Pricing Page Consistency",
+    "source": true
+  },
+  {
+    "slug": "prime-copilot",
+    "name": "Prime Copilot",
+    "source": false
+  },
+  {
+    "slug": "prime-flow-dev",
+    "name": "Prime Flow Dev",
+    "source": false
+  },
+  {
+    "slug": "prime-forge-dev",
+    "name": "Prime Forge Dev",
+    "source": false
+  },
+  {
+    "slug": "prime-sync",
+    "name": "Prime Sync",
+    "source": false
+  },
+  {
+    "slug": "prime-tracker",
+    "name": "Prime Tracker",
+    "source": false
+  },
+  {
+    "slug": "privacy-analyst",
+    "name": "Privacy Analyst",
+    "source": true
+  },
+  {
+    "slug": "privacy-notice-consistency",
+    "name": "Privacy Notice Consistency",
+    "source": true
+  },
+  {
+    "slug": "pro-agent-183",
+    "name": "Pro Agent 183",
+    "source": false
+  },
+  {
+    "slug": "pro-analyzer-289",
+    "name": "Pro Analyzer 289",
+    "source": false
+  },
+  {
+    "slug": "pro-analyzer-377",
+    "name": "Pro Analyzer 377",
+    "source": false
+  },
+  {
+    "slug": "pro-copilot",
+    "name": "Pro Copilot",
+    "source": false
+  },
+  {
+    "slug": "pro-copilot-280",
+    "name": "Pro Copilot 280",
+    "source": false
+  },
+  {
+    "slug": "pro-copilot-544",
+    "name": "Pro Copilot 544",
+    "source": false
+  },
+  {
+    "slug": "pro-copilot-916",
+    "name": "Pro Copilot 916",
+    "source": false
+  },
+  {
+    "slug": "pro-copilot-dev",
+    "name": "Pro Copilot Dev",
+    "source": false
+  },
+  {
+    "slug": "pro-copilot-med",
+    "name": "Pro Copilot Med",
+    "source": false
+  },
+  {
+    "slug": "pro-flow-med",
+    "name": "Pro Flow Med",
+    "source": false
+  },
+  {
+    "slug": "pro-forge",
+    "name": "Pro Forge",
+    "source": false
+  },
+  {
+    "slug": "pro-forge-761",
+    "name": "Pro Forge 761",
+    "source": false
+  },
+  {
+    "slug": "pro-hub-113",
+    "name": "Pro Hub 113",
+    "source": false
+  },
+  {
+    "slug": "pro-hub-379",
+    "name": "Pro Hub 379",
+    "source": false
+  },
+  {
+    "slug": "pro-hub-924",
+    "name": "Pro Hub 924",
+    "source": false
+  },
+  {
+    "slug": "pro-optimizer-141",
+    "name": "Pro Optimizer 141",
+    "source": false
+  },
+  {
+    "slug": "pro-oracle",
+    "name": "Pro Oracle",
+    "source": false
+  },
+  {
+    "slug": "pro-oracle-dj-833",
+    "name": "Pro Oracle Dj 833",
+    "source": false
+  },
+  {
+    "slug": "pro-pilot-sec-386",
+    "name": "Pro Pilot Sec 386",
+    "source": false
+  },
+  {
+    "slug": "pro-scout-dj-654",
+    "name": "Pro Scout Dj 654",
+    "source": false
+  },
+  {
+    "slug": "pro-sync-104",
+    "name": "Pro Sync 104",
+    "source": false
+  },
+  {
+    "slug": "pro-sync-dj-223",
+    "name": "Pro Sync Dj 223",
+    "source": false
+  },
+  {
+    "slug": "pro-sync-dj-809",
+    "name": "Pro Sync Dj 809",
+    "source": false
+  },
+  {
+    "slug": "pro-sync-med",
+    "name": "Pro Sync Med",
+    "source": false
+  },
+  {
+    "slug": "pro-synth-433",
+    "name": "Pro Synth 433",
+    "source": false
+  },
+  {
+    "slug": "pro-tracker",
+    "name": "Pro Tracker",
+    "source": false
+  },
+  {
+    "slug": "pro-weaver",
+    "name": "Pro Weaver",
+    "source": false
+  },
+  {
+    "slug": "pro-weaver-208",
+    "name": "Pro Weaver 208",
+    "source": false
+  },
+  {
+    "slug": "pro-weaver-407",
+    "name": "Pro Weaver 407",
+    "source": false
+  },
+  {
+    "slug": "pro-wrangler",
+    "name": "Pro Wrangler",
+    "source": false
+  },
+  {
+    "slug": "pro-wrangler-230",
+    "name": "Pro Wrangler 230",
+    "source": false
+  },
+  {
+    "slug": "pro-wrangler-283",
+    "name": "Pro Wrangler 283",
+    "source": false
+  },
+  {
+    "slug": "process-control-review",
+    "name": "Process Control Review",
+    "source": true
+  },
+  {
+    "slug": "procurement-spend-classification",
+    "name": "Procurement Spend Classification",
+    "source": true
+  },
+  {
+    "slug": "produce-grade-review",
+    "name": "Produce Grade Review",
+    "source": true
+  },
+  {
+    "slug": "product-compare",
+    "name": "Product Compare",
+    "source": true
+  },
+  {
+    "slug": "product-discovery-synthesis",
+    "name": "Product Discovery Synthesis",
+    "source": true
+  },
+  {
+    "slug": "product-requirements-gap",
+    "name": "Product Requirements Gap",
+    "source": true
+  },
+  {
+    "slug": "product-return-root-cause",
+    "name": "Product Return Root Cause",
+    "source": true
+  },
+  {
+    "slug": "product-roadmap-dependency",
+    "name": "Product Roadmap Dependency",
+    "source": true
+  },
+  {
+    "slug": "product-sunset-checklist",
+    "name": "Product Sunset Checklist",
+    "source": true
+  },
+  {
+    "slug": "production-changeover-review",
+    "name": "Production Changeover Review",
+    "source": true
+  },
+  {
+    "slug": "program-outcome-review",
+    "name": "Program Outcome Review",
+    "source": true
+  },
+  {
+    "slug": "project-schedule-variance",
+    "name": "Project Schedule Variance",
+    "source": true
+  },
+  {
+    "slug": "promotion-stacking-review",
+    "name": "Promotion Stacking Review",
+    "source": true
+  },
+  {
+    "slug": "prompt-engineer",
+    "name": "Prompt Engineer",
+    "source": true
+  },
+  {
+    "slug": "property-inspection-checklist",
+    "name": "Property Inspection Checklist",
+    "source": true
+  },
+  {
+    "slug": "property-listing-consistency",
+    "name": "Property Listing Consistency",
+    "source": true
+  },
+  {
+    "slug": "property-service-charge-review",
+    "name": "Property Service Charge Review",
+    "source": true
+  },
+  {
+    "slug": "prototype-feedback-review",
+    "name": "Prototype Feedback Review",
+    "source": true
+  },
+  {
+    "slug": "pulse-agent",
+    "name": "Pulse Agent",
+    "source": false
+  },
+  {
+    "slug": "pulse-agent-dev",
+    "name": "Pulse Agent Dev",
+    "source": false
+  },
+  {
+    "slug": "pulse-architect",
+    "name": "Pulse Architect",
+    "source": false
+  },
+  {
+    "slug": "pulse-engine",
+    "name": "Pulse Engine",
+    "source": false
+  },
+  {
+    "slug": "pulse-flow",
+    "name": "Pulse Flow",
+    "source": false
+  },
+  {
+    "slug": "pulse-forge",
+    "name": "Pulse Forge",
+    "source": false
+  },
+  {
+    "slug": "pulse-forge-dev",
+    "name": "Pulse Forge Dev",
+    "source": false
+  },
+  {
+    "slug": "pulse-forge-med",
+    "name": "Pulse Forge Med",
+    "source": false
+  },
+  {
+    "slug": "pulse-hub",
+    "name": "Pulse Hub",
+    "source": false
+  },
+  {
+    "slug": "pulse-pilot",
+    "name": "Pulse Pilot",
+    "source": false
+  },
+  {
+    "slug": "pulse-scout",
+    "name": "Pulse Scout",
+    "source": false
+  },
+  {
+    "slug": "punch-list-prioritizer",
+    "name": "Punch List Prioritizer",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-review",
+    "name": "Purchase Approval Review",
+    "source": true
+  },
+  {
+    "slug": "purchase-contract-renewal",
+    "name": "Purchase Contract Renewal",
+    "source": true
+  },
+  {
+    "slug": "purchase-order-reconcile",
+    "name": "Purchase Order Reconcile",
+    "source": true
+  },
+  {
+    "slug": "python-function-inventory",
+    "name": "Python Function Inventory",
+    "source": true
+  },
+  {
+    "slug": "python-import-inventory",
+    "name": "Python Import Inventory",
+    "source": true
+  },
+  {
+    "slug": "quality-inspection-plan",
+    "name": "Quality Inspection Plan",
+    "source": true
+  },
+  {
+    "slug": "quantum-agent",
+    "name": "Quantum Agent",
+    "source": false
+  },
+  {
+    "slug": "quantum-agent-447",
+    "name": "Quantum Agent 447",
+    "source": false
+  },
+  {
+    "slug": "quantum-analyzer-407",
+    "name": "Quantum Analyzer 407",
+    "source": false
+  },
+  {
+    "slug": "quantum-analyzer-dev",
+    "name": "Quantum Analyzer Dev",
+    "source": false
+  },
+  {
+    "slug": "quantum-architect-fx",
+    "name": "Quantum Architect Fx",
+    "source": false
+  },
+  {
+    "slug": "quantum-bot-404",
+    "name": "Quantum Bot 404",
+    "source": false
+  },
+  {
+    "slug": "quantum-bot-med",
+    "name": "Quantum Bot Med",
+    "source": false
+  },
+  {
+    "slug": "quantum-copilot-150",
+    "name": "Quantum Copilot 150",
+    "source": false
+  },
+  {
+    "slug": "quantum-copilot-488",
+    "name": "Quantum Copilot 488",
+    "source": false
+  },
+  {
+    "slug": "quantum-copilot-798",
+    "name": "Quantum Copilot 798",
+    "source": false
+  },
+  {
+    "slug": "quantum-copilot-med",
+    "name": "Quantum Copilot Med",
+    "source": false
+  },
+  {
+    "slug": "quantum-guardian-432",
+    "name": "Quantum Guardian 432",
+    "source": false
+  },
+  {
+    "slug": "quantum-hub-469",
+    "name": "Quantum Hub 469",
+    "source": false
+  },
+  {
+    "slug": "quantum-node",
+    "name": "Quantum Node",
+    "source": false
+  },
+  {
+    "slug": "quantum-node-122",
+    "name": "Quantum Node 122",
+    "source": false
+  },
+  {
+    "slug": "quantum-node-855",
+    "name": "Quantum Node 855",
+    "source": false
+  },
+  {
+    "slug": "quantum-node-951",
+    "name": "Quantum Node 951",
+    "source": false
+  },
+  {
+    "slug": "quantum-optimizer-495",
+    "name": "Quantum Optimizer 495",
+    "source": false
+  },
+  {
+    "slug": "quantum-optimizer-822",
+    "name": "Quantum Optimizer 822",
+    "source": false
+  },
+  {
+    "slug": "quantum-optimizer-sec-374",
+    "name": "Quantum Optimizer Sec 374",
+    "source": false
+  },
+  {
+    "slug": "quantum-oracle-262",
+    "name": "Quantum Oracle 262",
+    "source": false
+  },
+  {
+    "slug": "quantum-oracle-505",
+    "name": "Quantum Oracle 505",
+    "source": false
+  },
+  {
+    "slug": "quantum-pilot-767",
+    "name": "Quantum Pilot 767",
+    "source": false
+  },
+  {
+    "slug": "quantum-pilot-dev",
+    "name": "Quantum Pilot Dev",
+    "source": false
+  },
+  {
+    "slug": "quantum-sync-389",
+    "name": "Quantum Sync 389",
+    "source": false
+  },
+  {
+    "slug": "quantum-sync-410",
+    "name": "Quantum Sync 410",
+    "source": false
+  },
+  {
+    "slug": "quantum-sync-893",
+    "name": "Quantum Sync 893",
+    "source": false
+  },
+  {
+    "slug": "quantum-sync-989",
+    "name": "Quantum Sync 989",
+    "source": false
+  },
+  {
+    "slug": "quantum-sync-sec-100",
+    "name": "Quantum Sync Sec 100",
+    "source": false
+  },
+  {
+    "slug": "quantum-synth-dj-858",
+    "name": "Quantum Synth Dj 858",
+    "source": false
+  },
+  {
+    "slug": "quantum-tracker-548",
+    "name": "Quantum Tracker 548",
+    "source": false
+  },
+  {
+    "slug": "quantum-weaver-151",
+    "name": "Quantum Weaver 151",
+    "source": false
+  },
+  {
+    "slug": "quantum-weaver-239",
+    "name": "Quantum Weaver 239",
+    "source": false
+  },
+  {
+    "slug": "quantum-weaver-875",
+    "name": "Quantum Weaver 875",
+    "source": false
+  },
+  {
+    "slug": "quantum-wrangler",
+    "name": "Quantum Wrangler",
+    "source": false
+  },
+  {
+    "slug": "quantum-wrangler-fx",
+    "name": "Quantum Wrangler Fx",
+    "source": false
+  },
+  {
+    "slug": "queue-backlog-review",
+    "name": "Queue Backlog Review",
+    "source": true
+  },
+  {
+    "slug": "quote-completeness-review",
+    "name": "Quote Completeness Review",
+    "source": true
+  },
+  {
+    "slug": "rag-assistant",
+    "name": "Rag Assistant",
+    "source": true
+  },
+  {
+    "slug": "recipe-gen",
+    "name": "Recipe Gen",
+    "source": true
+  },
+  {
+    "slug": "recommender-bot",
+    "name": "Recommender Bot",
+    "source": true
+  },
+  {
+    "slug": "recruitment-funnel-metrics",
+    "name": "Recruitment Funnel Metrics",
+    "source": true
+  },
+  {
+    "slug": "recycling-contamination-review",
+    "name": "Recycling Contamination Review",
+    "source": true
+  },
+  {
+    "slug": "regression-scope-review",
+    "name": "Regression Scope Review",
+    "source": true
+  },
+  {
+    "slug": "release-communication-review",
+    "name": "Release Communication Review",
+    "source": true
+  },
+  {
+    "slug": "release-notes-gen",
+    "name": "Release Notes Gen",
+    "source": true
+  },
+  {
+    "slug": "release-rollback-readiness",
+    "name": "Release Rollback Readiness",
+    "source": true
+  },
+  {
+    "slug": "renewal-risk-review",
+    "name": "Renewal Risk Review",
+    "source": true
+  },
+  {
+    "slug": "rent-ledger-reconcile",
+    "name": "Rent Ledger Reconcile",
+    "source": true
+  },
+  {
+    "slug": "reorder-point-calculator",
+    "name": "Reorder Point Calculator",
+    "source": true
+  },
+  {
+    "slug": "report-filter-consistency",
+    "name": "Report Filter Consistency",
+    "source": true
+  },
+  {
+    "slug": "request-for-quote-review",
+    "name": "Request For Quote Review",
+    "source": true
+  },
+  {
+    "slug": "research-source-comparison",
+    "name": "Research Source Comparison",
+    "source": true
+  },
+  {
+    "slug": "reservation-policy-review",
+    "name": "Reservation Policy Review",
+    "source": true
+  },
+  {
+    "slug": "resource-conflict-review",
+    "name": "Resource Conflict Review",
+    "source": true
+  },
+  {
+    "slug": "restaurant-menu-allergen-review",
+    "name": "Restaurant Menu Allergen Review",
+    "source": true
+  },
+  {
+    "slug": "resume-builder",
+    "name": "Resume Builder",
+    "source": true
+  },
+  {
+    "slug": "return-rate-calculator",
+    "name": "Return Rate Calculator",
+    "source": true
+  },
+  {
+    "slug": "risk-register-quality",
+    "name": "Risk Register Quality",
+    "source": true
+  },
+  {
+    "slug": "room-booking-conflict-review",
+    "name": "Room Booking Conflict Review",
+    "source": true
+  },
+  {
+    "slug": "rubric-consistency-review",
+    "name": "Rubric Consistency Review",
+    "source": true
+  },
+  {
+    "slug": "sales-handoff-review",
+    "name": "Sales Handoff Review",
+    "source": true
+  },
+  {
+    "slug": "scope-change-impact",
+    "name": "Scope Change Impact",
+    "source": true
+  },
+  {
+    "slug": "security-control-evidence",
+    "name": "Security Control Evidence",
+    "source": true
+  },
+  {
+    "slug": "seo-optimizer",
+    "name": "Seo Optimizer",
+    "source": true
+  },
+  {
+    "slug": "service-account-inventory",
+    "name": "Service Account Inventory",
+    "source": true
+  },
+  {
+    "slug": "service-credit-review",
+    "name": "Service Credit Review",
+    "source": true
+  },
+  {
+    "slug": "service-outage-faq",
+    "name": "Service Outage Faq",
+    "source": true
+  },
+  {
+    "slug": "shift-handover-review",
+    "name": "Shift Handover Review",
+    "source": true
+  },
+  {
+    "slug": "shipping-exception-review",
+    "name": "Shipping Exception Review",
+    "source": true
+  },
+  {
+    "slug": "site-progress-evidence",
+    "name": "Site Progress Evidence",
+    "source": true
+  },
+  {
+    "slug": "site-safety-document-review",
+    "name": "Site Safety Document Review",
+    "source": true
+  },
+  {
+    "slug": "sla-breach-triage",
+    "name": "Sla Breach Triage",
+    "source": true
+  },
+  {
+    "slug": "smart-agent",
+    "name": "Smart Agent",
+    "source": false
+  },
+  {
+    "slug": "smart-analyzer",
+    "name": "Smart Analyzer",
+    "source": false
+  },
+  {
+    "slug": "smart-architect",
+    "name": "Smart Architect",
+    "source": false
+  },
+  {
+    "slug": "smart-copilot",
+    "name": "Smart Copilot",
+    "source": false
+  },
+  {
+    "slug": "smart-forge-fx",
+    "name": "Smart Forge Fx",
+    "source": false
+  },
+  {
+    "slug": "smart-guardian",
+    "name": "Smart Guardian",
+    "source": false
+  },
+  {
+    "slug": "smart-optimizer",
+    "name": "Smart Optimizer",
+    "source": false
+  },
+  {
+    "slug": "smart-wrangler-fx",
+    "name": "Smart Wrangler Fx",
+    "source": false
+  },
+  {
+    "slug": "social-content-calendar-review",
+    "name": "Social Content Calendar Review",
+    "source": true
+  },
+  {
+    "slug": "software-license-inventory",
+    "name": "Software License Inventory",
+    "source": true
+  },
+  {
+    "slug": "solar-generation-review",
+    "name": "Solar Generation Review",
+    "source": true
+  },
+  {
+    "slug": "sprint-capacity-planner",
+    "name": "Sprint Capacity Planner",
+    "source": true
+  },
+  {
+    "slug": "sql-generator",
+    "name": "Sql Generator",
+    "source": true
+  },
+  {
+    "slug": "sql-optimizer",
+    "name": "Sql Optimizer",
+    "source": true
+  },
+  {
+    "slug": "stack-recommender",
+    "name": "Stack Recommender",
+    "source": true
+  },
+  {
+    "slug": "stakeholder-update-review",
+    "name": "Stakeholder Update Review",
+    "source": true
+  },
+  {
+    "slug": "standup-gen",
+    "name": "Standup Gen",
+    "source": true
+  },
+  {
+    "slug": "stock-sentiment",
+    "name": "Stock Sentiment",
+    "source": true
+  },
+  {
+    "slug": "student-attendance-review",
+    "name": "Student Attendance Review",
+    "source": true
+  },
+  {
+    "slug": "subscription-churn-review",
+    "name": "Subscription Churn Review",
+    "source": true
+  },
+  {
+    "slug": "subtitle-translator",
+    "name": "Subtitle Translator",
+    "source": true
+  },
+  {
+    "slug": "supplier-capacity-review",
+    "name": "Supplier Capacity Review",
+    "source": true
+  },
+  {
+    "slug": "supplier-corrective-action",
+    "name": "Supplier Corrective Action",
+    "source": true
+  },
+  {
+    "slug": "supplier-delivery-variance",
+    "name": "Supplier Delivery Variance",
+    "source": true
+  },
+  {
+    "slug": "supplier-document-expiry",
+    "name": "Supplier Document Expiry",
+    "source": true
+  },
+  {
+    "slug": "supplier-onboarding-review",
+    "name": "Supplier Onboarding Review",
+    "source": true
+  },
+  {
+    "slug": "support-knowledge-gap",
+    "name": "Support Knowledge Gap",
+    "source": true
+  },
+  {
+    "slug": "support-macro-quality",
+    "name": "Support Macro Quality",
+    "source": true
+  },
+  {
+    "slug": "support-translation-review",
+    "name": "Support Translation Review",
+    "source": true
+  },
+  {
+    "slug": "survey-analyzer",
+    "name": "Survey Analyzer",
+    "source": true
+  },
+  {
+    "slug": "survey-question-bias-review",
+    "name": "Survey Question Bias Review",
+    "source": true
+  },
+  {
+    "slug": "swift-agent-903",
+    "name": "Swift Agent 903",
+    "source": false
+  },
+  {
+    "slug": "swift-agent-dev",
+    "name": "Swift Agent Dev",
+    "source": false
+  },
+  {
+    "slug": "swift-agent-dj-717",
+    "name": "Swift Agent Dj 717",
+    "source": false
+  },
+  {
+    "slug": "swift-analyzer",
+    "name": "Swift Analyzer",
+    "source": false
+  },
+  {
+    "slug": "swift-analyzer-723",
+    "name": "Swift Analyzer 723",
+    "source": false
+  },
+  {
+    "slug": "swift-copilot-193",
+    "name": "Swift Copilot 193",
+    "source": false
+  },
+  {
+    "slug": "swift-copilot-dj-949",
+    "name": "Swift Copilot Dj 949",
+    "source": false
+  },
+  {
+    "slug": "swift-engine",
+    "name": "Swift Engine",
+    "source": false
+  },
+  {
+    "slug": "swift-engine-med",
+    "name": "Swift Engine Med",
+    "source": false
+  },
+  {
+    "slug": "swift-engine-sec-420",
+    "name": "Swift Engine Sec 420",
+    "source": false
+  },
+  {
+    "slug": "swift-forge-755",
+    "name": "Swift Forge 755",
+    "source": false
+  },
+  {
+    "slug": "swift-guardian-857",
+    "name": "Swift Guardian 857",
+    "source": false
+  },
+  {
+    "slug": "swift-hub",
+    "name": "Swift Hub",
+    "source": false
+  },
+  {
+    "slug": "swift-hub-721",
+    "name": "Swift Hub 721",
+    "source": false
+  },
+  {
+    "slug": "swift-node",
+    "name": "Swift Node",
+    "source": false
+  },
+  {
+    "slug": "swift-node-222",
+    "name": "Swift Node 222",
+    "source": false
+  },
+  {
+    "slug": "swift-optimizer-266",
+    "name": "Swift Optimizer 266",
+    "source": false
+  },
+  {
+    "slug": "swift-optimizer-336",
+    "name": "Swift Optimizer 336",
+    "source": false
+  },
+  {
+    "slug": "swift-optimizer-381",
+    "name": "Swift Optimizer 381",
+    "source": false
+  },
+  {
+    "slug": "swift-optimizer-511",
+    "name": "Swift Optimizer 511",
+    "source": false
+  },
+  {
+    "slug": "swift-oracle-370",
+    "name": "Swift Oracle 370",
+    "source": false
+  },
+  {
+    "slug": "swift-oracle-924",
+    "name": "Swift Oracle 924",
+    "source": false
+  },
+  {
+    "slug": "swift-scout",
+    "name": "Swift Scout",
+    "source": false
+  },
+  {
+    "slug": "swift-scout-474",
+    "name": "Swift Scout 474",
+    "source": false
+  },
+  {
+    "slug": "swift-scout-647",
+    "name": "Swift Scout 647",
+    "source": false
+  },
+  {
+    "slug": "swift-scout-884",
+    "name": "Swift Scout 884",
+    "source": false
+  },
+  {
+    "slug": "swift-sync",
+    "name": "Swift Sync",
+    "source": false
+  },
+  {
+    "slug": "swift-sync-212",
+    "name": "Swift Sync 212",
+    "source": false
+  },
+  {
+    "slug": "swift-sync-740",
+    "name": "Swift Sync 740",
+    "source": false
+  },
+  {
+    "slug": "swift-sync-med",
+    "name": "Swift Sync Med",
+    "source": false
+  },
+  {
+    "slug": "swift-synth-sec-103",
+    "name": "Swift Synth Sec 103",
+    "source": false
+  },
+  {
+    "slug": "swift-tracker-636",
+    "name": "Swift Tracker 636",
+    "source": false
+  },
+  {
+    "slug": "swift-weaver-277",
+    "name": "Swift Weaver 277",
+    "source": false
+  },
+  {
+    "slug": "swift-weaver-280",
+    "name": "Swift Weaver 280",
+    "source": false
+  },
+  {
+    "slug": "swift-weaver-fx",
+    "name": "Swift Weaver Fx",
+    "source": false
+  },
+  {
+    "slug": "swift-wrangler",
+    "name": "Swift Wrangler",
+    "source": false
+  },
+  {
+    "slug": "swift-wrangler-468",
+    "name": "Swift Wrangler 468",
+    "source": false
+  },
+  {
+    "slug": "swift-wrangler-815",
+    "name": "Swift Wrangler 815",
+    "source": false
+  },
+  {
+    "slug": "tax-assistant",
+    "name": "Tax Assistant",
+    "source": true
+  },
+  {
+    "slug": "technical-glossary-review",
+    "name": "Technical Glossary Review",
+    "source": true
+  },
+  {
+    "slug": "tenant-maintenance-handoff",
+    "name": "Tenant Maintenance Handoff",
+    "source": true
+  },
+  {
+    "slug": "territory-coverage-review",
+    "name": "Territory Coverage Review",
+    "source": true
+  },
+  {
+    "slug": "test-case-traceability",
+    "name": "Test Case Traceability",
+    "source": true
+  },
+  {
+    "slug": "test-data-boundary-review",
+    "name": "Test Data Boundary Review",
+    "source": true
+  },
+  {
+    "slug": "test-fixture-privacy-review",
+    "name": "Test Fixture Privacy Review",
+    "source": true
+  },
+  {
+    "slug": "third-party-data-flow-map",
+    "name": "Third Party Data Flow Map",
+    "source": true
+  },
+  {
+    "slug": "ticket-routing-review",
+    "name": "Ticket Routing Review",
+    "source": true
+  },
+  {
+    "slug": "timezone-handling-review",
+    "name": "Timezone Handling Review",
+    "source": true
+  },
+  {
+    "slug": "titan-analyzer-854",
+    "name": "Titan Analyzer 854",
+    "source": false
+  },
+  {
+    "slug": "titan-architect-150",
+    "name": "Titan Architect 150",
+    "source": false
+  },
+  {
+    "slug": "titan-copilot-180",
+    "name": "Titan Copilot 180",
+    "source": false
+  },
+  {
+    "slug": "titan-copilot-347",
+    "name": "Titan Copilot 347",
+    "source": false
+  },
+  {
+    "slug": "titan-copilot-543",
+    "name": "Titan Copilot 543",
+    "source": false
+  },
+  {
+    "slug": "titan-engine-925",
+    "name": "Titan Engine 925",
+    "source": false
+  },
+  {
+    "slug": "titan-forge-173",
+    "name": "Titan Forge 173",
+    "source": false
+  },
+  {
+    "slug": "titan-hub-271",
+    "name": "Titan Hub 271",
+    "source": false
+  },
+  {
+    "slug": "titan-hub-555",
+    "name": "Titan Hub 555",
+    "source": false
+  },
+  {
+    "slug": "titan-link-829",
+    "name": "Titan Link 829",
+    "source": false
+  },
+  {
+    "slug": "titan-pilot-967",
+    "name": "Titan Pilot 967",
+    "source": false
+  },
+  {
+    "slug": "titan-scout-845",
+    "name": "Titan Scout 845",
+    "source": false
+  },
+  {
+    "slug": "titan-scout-sec-530",
+    "name": "Titan Scout Sec 530",
+    "source": false
+  },
+  {
+    "slug": "titan-synth-227",
+    "name": "Titan Synth 227",
+    "source": false
+  },
+  {
+    "slug": "titan-tracker-969",
+    "name": "Titan Tracker 969",
+    "source": false
+  },
+  {
+    "slug": "titan-weaver-596",
+    "name": "Titan Weaver 596",
+    "source": false
+  },
+  {
+    "slug": "titan-weaver-682",
+    "name": "Titan Weaver 682",
+    "source": false
+  },
+  {
+    "slug": "titan-weaver-728",
+    "name": "Titan Weaver 728",
+    "source": false
+  },
+  {
+    "slug": "training-completion-metrics",
+    "name": "Training Completion Metrics",
+    "source": true
+  },
+  {
+    "slug": "training-curriculum-gap",
+    "name": "Training Curriculum Gap",
+    "source": true
+  },
+  {
+    "slug": "translation-terminology-review",
+    "name": "Translation Terminology Review",
+    "source": true
+  },
+  {
+    "slug": "travel-planner",
+    "name": "Travel Planner",
+    "source": true
+  },
+  {
+    "slug": "troubleshooting-tree-review",
+    "name": "Troubleshooting Tree Review",
+    "source": true
+  },
+  {
+    "slug": "twitter-architect",
+    "name": "Twitter Architect",
+    "source": true
+  },
+  {
+    "slug": "uat-signoff-review",
+    "name": "Uat Signoff Review",
+    "source": true
+  },
+  {
+    "slug": "ultra-agent",
+    "name": "Ultra Agent",
+    "source": false
+  },
+  {
+    "slug": "ultra-analyzer-494",
+    "name": "Ultra Analyzer 494",
+    "source": false
+  },
+  {
+    "slug": "ultra-architect-178",
+    "name": "Ultra Architect 178",
+    "source": false
+  },
+  {
+    "slug": "ultra-bot-991",
+    "name": "Ultra Bot 991",
+    "source": false
+  },
+  {
+    "slug": "ultra-copilot-462",
+    "name": "Ultra Copilot 462",
+    "source": false
+  },
+  {
+    "slug": "ultra-copilot-751",
+    "name": "Ultra Copilot 751",
+    "source": false
+  },
+  {
+    "slug": "ultra-engine-570",
+    "name": "Ultra Engine 570",
+    "source": false
+  },
+  {
+    "slug": "ultra-flow",
+    "name": "Ultra Flow",
+    "source": false
+  },
+  {
+    "slug": "ultra-guardian",
+    "name": "Ultra Guardian",
+    "source": false
+  },
+  {
+    "slug": "ultra-hub",
+    "name": "Ultra Hub",
+    "source": false
+  },
+  {
+    "slug": "ultra-hub-634",
+    "name": "Ultra Hub 634",
+    "source": false
+  },
+  {
+    "slug": "ultra-hub-882",
+    "name": "Ultra Hub 882",
+    "source": false
+  },
+  {
+    "slug": "ultra-link",
+    "name": "Ultra Link",
+    "source": false
+  },
+  {
+    "slug": "ultra-link-493",
+    "name": "Ultra Link 493",
+    "source": false
+  },
+  {
+    "slug": "ultra-node",
+    "name": "Ultra Node",
+    "source": false
+  },
+  {
+    "slug": "ultra-node-795",
+    "name": "Ultra Node 795",
+    "source": false
+  },
+  {
+    "slug": "ultra-optimizer-334",
+    "name": "Ultra Optimizer 334",
+    "source": false
+  },
+  {
+    "slug": "ultra-oracle-391",
+    "name": "Ultra Oracle 391",
+    "source": false
+  },
+  {
+    "slug": "ultra-pilot-959",
+    "name": "Ultra Pilot 959",
+    "source": false
+  },
+  {
+    "slug": "ultra-scout",
+    "name": "Ultra Scout",
+    "source": false
+  },
+  {
+    "slug": "ultra-scout-247",
+    "name": "Ultra Scout 247",
+    "source": false
+  },
+  {
+    "slug": "ultra-scout-593",
+    "name": "Ultra Scout 593",
+    "source": false
+  },
+  {
+    "slug": "ultra-scout-985",
+    "name": "Ultra Scout 985",
+    "source": false
+  },
+  {
+    "slug": "ultra-sync-879",
+    "name": "Ultra Sync 879",
+    "source": false
+  },
+  {
+    "slug": "ultra-synth-202",
+    "name": "Ultra Synth 202",
+    "source": false
+  },
+  {
+    "slug": "ultra-synth-957",
+    "name": "Ultra Synth 957",
+    "source": false
+  },
+  {
+    "slug": "ultra-tracker-799",
+    "name": "Ultra Tracker 799",
+    "source": false
+  },
+  {
+    "slug": "ultra-weaver-263",
+    "name": "Ultra Weaver 263",
+    "source": false
+  },
+  {
+    "slug": "ultra-weaver-802",
+    "name": "Ultra Weaver 802",
+    "source": false
+  },
+  {
+    "slug": "ultra-wrangler-720",
+    "name": "Ultra Wrangler 720",
+    "source": false
+  },
+  {
+    "slug": "unit-test-gen",
+    "name": "Unit Test Gen",
+    "source": true
+  },
+  {
+    "slug": "utility-complaint-triage",
+    "name": "Utility Complaint Triage",
+    "source": true
+  },
+  {
+    "slug": "utility-consumption-review",
+    "name": "Utility Consumption Review",
+    "source": true
+  },
+  {
+    "slug": "utility-maintenance-window",
+    "name": "Utility Maintenance Window",
+    "source": true
+  },
+  {
+    "slug": "vanguard-agent-167",
+    "name": "Vanguard Agent 167",
+    "source": false
+  },
+  {
+    "slug": "vanguard-agent-533",
+    "name": "Vanguard Agent 533",
+    "source": false
+  },
+  {
+    "slug": "vanguard-agent-891",
+    "name": "Vanguard Agent 891",
+    "source": false
+  },
+  {
+    "slug": "vanguard-agent-916",
+    "name": "Vanguard Agent 916",
+    "source": false
+  },
+  {
+    "slug": "vanguard-analyzer",
+    "name": "Vanguard Analyzer",
+    "source": false
+  },
+  {
+    "slug": "vanguard-analyzer-127",
+    "name": "Vanguard Analyzer 127",
+    "source": false
+  },
+  {
+    "slug": "vanguard-analyzer-449",
+    "name": "Vanguard Analyzer 449",
+    "source": false
+  },
+  {
+    "slug": "vanguard-analyzer-sec-825",
+    "name": "Vanguard Analyzer Sec 825",
+    "source": false
+  },
+  {
+    "slug": "vanguard-architect-904",
+    "name": "Vanguard Architect 904",
+    "source": false
+  },
+  {
+    "slug": "vanguard-bot",
+    "name": "Vanguard Bot",
+    "source": false
+  },
+  {
+    "slug": "vanguard-bot-386",
+    "name": "Vanguard Bot 386",
+    "source": false
+  },
+  {
+    "slug": "vanguard-copilot-fx",
+    "name": "Vanguard Copilot Fx",
+    "source": false
+  },
+  {
+    "slug": "vanguard-engine-517",
+    "name": "Vanguard Engine 517",
+    "source": false
+  },
+  {
+    "slug": "vanguard-forge",
+    "name": "Vanguard Forge",
+    "source": false
+  },
+  {
+    "slug": "vanguard-forge-dev",
+    "name": "Vanguard Forge Dev",
+    "source": false
+  },
+  {
+    "slug": "vanguard-guardian",
+    "name": "Vanguard Guardian",
+    "source": false
+  },
+  {
+    "slug": "vanguard-guardian-322",
+    "name": "Vanguard Guardian 322",
+    "source": false
+  },
+  {
+    "slug": "vanguard-guardian-712",
+    "name": "Vanguard Guardian 712",
+    "source": false
+  },
+  {
+    "slug": "vanguard-hub-587",
+    "name": "Vanguard Hub 587",
+    "source": false
+  },
+  {
+    "slug": "vanguard-hub-646",
+    "name": "Vanguard Hub 646",
+    "source": false
+  },
+  {
+    "slug": "vanguard-hub-694",
+    "name": "Vanguard Hub 694",
+    "source": false
+  },
+  {
+    "slug": "vanguard-link-705",
+    "name": "Vanguard Link 705",
+    "source": false
+  },
+  {
+    "slug": "vanguard-link-760",
+    "name": "Vanguard Link 760",
+    "source": false
+  },
+  {
+    "slug": "vanguard-optimizer-291",
+    "name": "Vanguard Optimizer 291",
+    "source": false
+  },
+  {
+    "slug": "vanguard-oracle-969",
+    "name": "Vanguard Oracle 969",
+    "source": false
+  },
+  {
+    "slug": "vanguard-pilot-302",
+    "name": "Vanguard Pilot 302",
+    "source": false
+  },
+  {
+    "slug": "vanguard-pilot-820",
+    "name": "Vanguard Pilot 820",
+    "source": false
+  },
+  {
+    "slug": "vanguard-pilot-836",
+    "name": "Vanguard Pilot 836",
+    "source": false
+  },
+  {
+    "slug": "vanguard-pilot-880",
+    "name": "Vanguard Pilot 880",
+    "source": false
+  },
+  {
+    "slug": "vanguard-scout-111",
+    "name": "Vanguard Scout 111",
+    "source": false
+  },
+  {
+    "slug": "vanguard-scout-993",
+    "name": "Vanguard Scout 993",
+    "source": false
+  },
+  {
+    "slug": "vanguard-sync-906",
+    "name": "Vanguard Sync 906",
+    "source": false
+  },
+  {
+    "slug": "vanguard-synth-701",
+    "name": "Vanguard Synth 701",
+    "source": false
+  },
+  {
+    "slug": "vanguard-tracker",
+    "name": "Vanguard Tracker",
+    "source": false
+  },
+  {
+    "slug": "vanguard-tracker-955",
+    "name": "Vanguard Tracker 955",
+    "source": false
+  },
+  {
+    "slug": "vanguard-weaver-110",
+    "name": "Vanguard Weaver 110",
+    "source": false
+  },
+  {
+    "slug": "vanguard-weaver-876",
+    "name": "Vanguard Weaver 876",
+    "source": false
+  },
+  {
+    "slug": "vanguard-wrangler-530",
+    "name": "Vanguard Wrangler 530",
+    "source": false
+  },
+  {
+    "slug": "vanguard-wrangler-691",
+    "name": "Vanguard Wrangler 691",
+    "source": false
+  },
+  {
+    "slug": "vanguard-wrangler-fx",
+    "name": "Vanguard Wrangler Fx",
+    "source": false
+  },
+  {
+    "slug": "vendor-risk-review",
+    "name": "Vendor Risk Review",
+    "source": true
+  },
+  {
+    "slug": "vertex-agent-155",
+    "name": "Vertex Agent 155",
+    "source": false
+  },
+  {
+    "slug": "vertex-agent-163",
+    "name": "Vertex Agent 163",
+    "source": false
+  },
+  {
+    "slug": "vertex-agent-342",
+    "name": "Vertex Agent 342",
+    "source": false
+  },
+  {
+    "slug": "vertex-analyzer-335",
+    "name": "Vertex Analyzer 335",
+    "source": false
+  },
+  {
+    "slug": "vertex-analyzer-499",
+    "name": "Vertex Analyzer 499",
+    "source": false
+  },
+  {
+    "slug": "vertex-architect-564",
+    "name": "Vertex Architect 564",
+    "source": false
+  },
+  {
+    "slug": "vertex-architect-592",
+    "name": "Vertex Architect 592",
+    "source": false
+  },
+  {
+    "slug": "vertex-bot-509",
+    "name": "Vertex Bot 509",
+    "source": false
+  },
+  {
+    "slug": "vertex-bot-797",
+    "name": "Vertex Bot 797",
+    "source": false
+  },
+  {
+    "slug": "vertex-copilot-383",
+    "name": "Vertex Copilot 383",
+    "source": false
+  },
+  {
+    "slug": "vertex-copilot-471",
+    "name": "Vertex Copilot 471",
+    "source": false
+  },
+  {
+    "slug": "vertex-copilot-755",
+    "name": "Vertex Copilot 755",
+    "source": false
+  },
+  {
+    "slug": "vertex-copilot-848",
+    "name": "Vertex Copilot 848",
+    "source": false
+  },
+  {
+    "slug": "vertex-engine-278",
+    "name": "Vertex Engine 278",
+    "source": false
+  },
+  {
+    "slug": "vertex-engine-613",
+    "name": "Vertex Engine 613",
+    "source": false
+  },
+  {
+    "slug": "vertex-engine-958",
+    "name": "Vertex Engine 958",
+    "source": false
+  },
+  {
+    "slug": "vertex-forge-145",
+    "name": "Vertex Forge 145",
+    "source": false
+  },
+  {
+    "slug": "vertex-guardian-460",
+    "name": "Vertex Guardian 460",
+    "source": false
+  },
+  {
+    "slug": "vertex-guardian-637",
+    "name": "Vertex Guardian 637",
+    "source": false
+  },
+  {
+    "slug": "vertex-guardian-sec-363",
+    "name": "Vertex Guardian Sec 363",
+    "source": false
+  },
+  {
+    "slug": "vertex-hub-936",
+    "name": "Vertex Hub 936",
+    "source": false
+  },
+  {
+    "slug": "vertex-link-855",
+    "name": "Vertex Link 855",
+    "source": false
+  },
+  {
+    "slug": "vertex-optimizer-240",
+    "name": "Vertex Optimizer 240",
+    "source": false
+  },
+  {
+    "slug": "vertex-optimizer-628",
+    "name": "Vertex Optimizer 628",
+    "source": false
+  },
+  {
+    "slug": "vertex-optimizer-759",
+    "name": "Vertex Optimizer 759",
+    "source": false
+  },
+  {
+    "slug": "vertex-oracle-430",
+    "name": "Vertex Oracle 430",
+    "source": false
+  },
+  {
+    "slug": "vertex-pilot-427",
+    "name": "Vertex Pilot 427",
+    "source": false
+  },
+  {
+    "slug": "vertex-scout-328",
+    "name": "Vertex Scout 328",
+    "source": false
+  },
+  {
+    "slug": "vertex-sync-394",
+    "name": "Vertex Sync 394",
+    "source": false
+  },
+  {
+    "slug": "vertex-weaver-602",
+    "name": "Vertex Weaver 602",
+    "source": false
+  },
+  {
+    "slug": "vertex-weaver-699",
+    "name": "Vertex Weaver 699",
+    "source": false
+  },
+  {
+    "slug": "vertex-wrangler-468",
+    "name": "Vertex Wrangler 468",
+    "source": false
+  },
+  {
+    "slug": "video-caption-quality",
+    "name": "Video Caption Quality",
+    "source": true
+  },
+  {
+    "slug": "volunteer-shift-coverage",
+    "name": "Volunteer Shift Coverage",
+    "source": true
+  },
+  {
+    "slug": "warehouse-cycle-count",
+    "name": "Warehouse Cycle Count",
+    "source": true
+  },
+  {
+    "slug": "warehouse-slotting-review",
+    "name": "Warehouse Slotting Review",
+    "source": true
+  },
+  {
+    "slug": "warranty-claim-review",
+    "name": "Warranty Claim Review",
+    "source": true
+  },
+  {
+    "slug": "waste-collection-review",
+    "name": "Waste Collection Review",
+    "source": true
+  },
+  {
+    "slug": "water-loss-review",
+    "name": "Water Loss Review",
+    "source": true
+  },
+  {
+    "slug": "web-researcher",
+    "name": "Web Researcher",
+    "source": true
+  },
+  {
+    "slug": "webhook-contract-review",
+    "name": "Webhook Contract Review",
+    "source": true
+  },
+  {
+    "slug": "website-accessibility-review",
+    "name": "Website Accessibility Review",
+    "source": true
+  },
+  {
+    "slug": "workforce-coverage-review",
+    "name": "Workforce Coverage Review",
+    "source": true
+  },
+  {
+    "slug": "workout-coach",
+    "name": "Workout Coach",
+    "source": true
+  },
+  {
+    "slug": "youtube-desc-gen",
+    "name": "Youtube Desc Gen",
+    "source": true
+  },
+  {
+    "slug": "youtube-summarizer",
+    "name": "Youtube Summarizer",
+    "source": true
+  },
+  {
+    "slug": "zen-architect",
+    "name": "Zen Architect",
+    "source": false
+  },
+  {
+    "slug": "zen-bot-161",
+    "name": "Zen Bot 161",
+    "source": false
+  },
+  {
+    "slug": "zen-bot-336",
+    "name": "Zen Bot 336",
+    "source": false
+  },
+  {
+    "slug": "zen-copilot-dev",
+    "name": "Zen Copilot Dev",
+    "source": false
+  },
+  {
+    "slug": "zen-forge-541",
+    "name": "Zen Forge 541",
+    "source": false
+  },
+  {
+    "slug": "zen-guardian",
+    "name": "Zen Guardian",
+    "source": false
+  },
+  {
+    "slug": "zen-guardian-510",
+    "name": "Zen Guardian 510",
+    "source": false
+  },
+  {
+    "slug": "zen-hub-812",
+    "name": "Zen Hub 812",
+    "source": false
+  },
+  {
+    "slug": "zen-hub-dj-786",
+    "name": "Zen Hub Dj 786",
+    "source": false
+  },
+  {
+    "slug": "zen-link-sec-931",
+    "name": "Zen Link Sec 931",
+    "source": false
+  },
+  {
+    "slug": "zen-node-517",
+    "name": "Zen Node 517",
+    "source": false
+  },
+  {
+    "slug": "zen-node-786",
+    "name": "Zen Node 786",
+    "source": false
+  },
+  {
+    "slug": "zen-optimizer-888",
+    "name": "Zen Optimizer 888",
+    "source": false
+  },
+  {
+    "slug": "zen-oracle-691",
+    "name": "Zen Oracle 691",
+    "source": false
+  },
+  {
+    "slug": "zen-pilot",
+    "name": "Zen Pilot",
+    "source": false
+  },
+  {
+    "slug": "zen-pilot-586",
+    "name": "Zen Pilot 586",
+    "source": false
+  },
+  {
+    "slug": "zen-scout-711",
+    "name": "Zen Scout 711",
+    "source": false
+  },
+  {
+    "slug": "zen-scout-897",
+    "name": "Zen Scout 897",
+    "source": false
+  },
+  {
+    "slug": "zen-tracker-870",
+    "name": "Zen Tracker 870",
+    "source": false
+  },
+  {
+    "slug": "zen-weaver-532",
+    "name": "Zen Weaver 532",
+    "source": false
+  },
+  {
+    "slug": "zen-weaver-dev",
+    "name": "Zen Weaver Dev",
+    "source": false
+  },
+  {
+    "slug": "zen-wrangler-460",
+    "name": "Zen Wrangler 460",
+    "source": false
+  },
+  {
+    "slug": "zen-wrangler-965",
+    "name": "Zen Wrangler 965",
+    "source": false
+  },
+  {
+    "slug": "zen-wrangler-992",
+    "name": "Zen Wrangler 992",
+    "source": false
+  },
+  {
+    "slug": "zephyr-agent-739",
+    "name": "Zephyr Agent 739",
+    "source": false
+  },
+  {
+    "slug": "zephyr-agent-sec-404",
+    "name": "Zephyr Agent Sec 404",
+    "source": false
+  },
+  {
+    "slug": "zephyr-analyzer-388",
+    "name": "Zephyr Analyzer 388",
+    "source": false
+  },
+  {
+    "slug": "zephyr-analyzer-547",
+    "name": "Zephyr Analyzer 547",
+    "source": false
+  },
+  {
+    "slug": "zephyr-architect-288",
+    "name": "Zephyr Architect 288",
+    "source": false
+  },
+  {
+    "slug": "zephyr-bot-365",
+    "name": "Zephyr Bot 365",
+    "source": false
+  },
+  {
+    "slug": "zephyr-bot-621",
+    "name": "Zephyr Bot 621",
+    "source": false
+  },
+  {
+    "slug": "zephyr-copilot-815",
+    "name": "Zephyr Copilot 815",
+    "source": false
+  },
+  {
+    "slug": "zephyr-copilot-859",
+    "name": "Zephyr Copilot 859",
+    "source": false
+  },
+  {
+    "slug": "zephyr-engine-126",
+    "name": "Zephyr Engine 126",
+    "source": false
+  },
+  {
+    "slug": "zephyr-forge-764",
+    "name": "Zephyr Forge 764",
+    "source": false
+  },
+  {
+    "slug": "zephyr-guardian-170",
+    "name": "Zephyr Guardian 170",
+    "source": false
+  },
+  {
+    "slug": "zephyr-hub-798",
+    "name": "Zephyr Hub 798",
+    "source": false
+  },
+  {
+    "slug": "zephyr-link-565",
+    "name": "Zephyr Link 565",
+    "source": false
+  },
+  {
+    "slug": "zephyr-link-915",
+    "name": "Zephyr Link 915",
+    "source": false
+  },
+  {
+    "slug": "zephyr-link-924",
+    "name": "Zephyr Link 924",
+    "source": false
+  },
+  {
+    "slug": "zephyr-node-303",
+    "name": "Zephyr Node 303",
+    "source": false
+  },
+  {
+    "slug": "zephyr-optimizer-263",
+    "name": "Zephyr Optimizer 263",
+    "source": false
+  },
+  {
+    "slug": "zephyr-scout-258",
+    "name": "Zephyr Scout 258",
+    "source": false
+  },
+  {
+    "slug": "zephyr-scout-362",
+    "name": "Zephyr Scout 362",
+    "source": false
+  },
+  {
+    "slug": "zephyr-synth-360",
+    "name": "Zephyr Synth 360",
+    "source": false
+  },
+  {
+    "slug": "zephyr-synth-603",
+    "name": "Zephyr Synth 603",
+    "source": false
+  },
+  {
+    "slug": "zephyr-tracker-183",
+    "name": "Zephyr Tracker 183",
+    "source": false
+  },
+  {
+    "slug": "zephyr-tracker-881",
+    "name": "Zephyr Tracker 881",
+    "source": false
+  },
+  {
+    "slug": "zephyr-weaver-226",
+    "name": "Zephyr Weaver 226",
+    "source": false
+  },
+  {
+    "slug": "zephyr-wrangler-450",
+    "name": "Zephyr Wrangler 450",
+    "source": false
+  },
+  {
+    "slug": "zephyr-wrangler-992",
+    "name": "Zephyr Wrangler 992",
+    "source": false
+  }
+]

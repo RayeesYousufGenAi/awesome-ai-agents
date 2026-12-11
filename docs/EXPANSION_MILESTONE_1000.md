@@ -1,0 +1,68 @@
+# 1,000 directory milestone
+
+Inventory: 1000 directories, 321 app.py entries. 679 legacy scaffolds remain. This is a source inventory, not a verified runtime count. Batch 10 adds 64 shared-runtime review workflows. Catalog regenerated from repository tree; Python generator parity and CI pending. No merge or deployment.
+
+- accounts-payable-match (Finance): Match supplied invoice, purchase order and receipt references and flag discrepancies.
+- accounts-receivable-dispute (Finance): Review disputed invoice items against supplied customer correspondence and billing evidence.
+- bank-reconciliation-review (Finance): Compare ledger and statement entries by amount, date and reference; identify unmatched items.
+- fixed-asset-register-review (Finance): Review asset records for missing acquisition dates, cost and disposal evidence.
+- prepaid-expense-review (Finance): Compare supplied prepaid balances with service periods and amortization schedules.
+- cost-center-mapping (Finance): Map expense descriptions to supplied cost-center rules and flag ambiguous assignments.
+- financial-close-checklist (Finance): Review close activities for incomplete reconciliations, approvals and dependencies.
+- purchase-approval-review (Finance): Compare purchase requests with supplied approval thresholds and authorization records.
+- supplier-onboarding-review (Procurement): Compare supplier documentation with stated onboarding requirements.
+- request-for-quote-review (Procurement): Check RFQ requirements for comparable quantities, specifications and delivery terms.
+- bid-comparison-review (Procurement): Compare bids against stated evaluation criteria and disclose missing evidence.
+- purchase-contract-renewal (Procurement): Extract renewal deadlines and notice requirements from supplied purchase contracts.
+- supplier-delivery-variance (Procurement): Compare promised and actual delivery dates by supplier and order.
+- supplier-corrective-action (Procurement): Review corrective action evidence against reported supplier defects.
+- procurement-spend-classification (Procurement): Classify supplied purchases using a provided category taxonomy.
+- supplier-document-expiry (Procurement): Identify expired or soon-due supplier documents using a supplied reference date.
+- dataset-column-dictionary (Data): Draft column definitions from supplied schema and examples while marking unknown meanings.
+- data-lineage-review (Data): Map supplied transformations to upstream fields and downstream outputs.
+- data-quality-rule-review (Data): Compare data quality rules with documented field constraints and business definitions.
+- duplicate-record-resolution (Data): Review candidate duplicate records and propose manual reconciliation criteria.
+- data-unit-consistency (Data): Identify inconsistent units across supplied datasets and suggest explicit conversion rules.
+- report-filter-consistency (Data): Compare report filter definitions and identify incompatible population scopes.
+- dashboard-metric-reconcile (Data): Compare dashboard metric values and definitions with supplied source summaries.
+- data-pipeline-handoff (Data): Review pipeline ownership, schedules, dependencies and failure escalation instructions.
+- access-role-matrix-review (IT): Compare supplied role permissions against stated least privilege requirements.
+- software-license-inventory (IT): Compare installed software counts with supplied license entitlements.
+- device-refresh-planning (IT): Review device inventory and stated replacement criteria for planning gaps.
+- network-change-review (IT): Review proposed network changes for dependencies, rollback and verification requirements.
+- helpdesk-escalation-map (IT): Map supplied issue categories to escalation teams and service expectations.
+- patch-window-review (IT): Compare patch schedules with service availability and maintenance constraints.
+- service-account-inventory (IT): Review service account ownership, purpose and rotation evidence.
+- it-asset-return-review (IT): Compare assigned asset records against return and condition evidence.
+- social-content-calendar-review (Content): Review supplied publishing schedule for topic repetition and missing campaign milestones.
+- editorial-fact-check-plan (Content): Identify factual claims requiring sources and propose verification steps.
+- brand-voice-consistency (Content): Compare supplied copy with brand voice guidelines and identify inconsistent passages.
+- newsletter-structure-review (Content): Review newsletter sections for clarity, hierarchy and actionable links.
+- video-caption-quality (Content): Compare captions with supplied transcript and identify timing or wording gaps.
+- image-alt-text-review (Content): Review supplied image descriptions and alt text for relevant accessibility information.
+- content-license-register (Content): Map supplied media assets to license terms and attribution requirements.
+- translation-terminology-review (Content): Compare translated terms against supplied glossary and flag inconsistent choices.
+- student-attendance-review (Education): Review aggregate attendance records against stated reporting rules without individual decisions.
+- assessment-blueprint-review (Education): Map assessment items to learning objectives and intended cognitive levels.
+- course-feedback-synthesis (Education): Group anonymized course feedback into evidence-backed improvement themes.
+- instructional-material-review (Education): Review supplied instructional materials for clarity and prerequisite gaps.
+- academic-reference-review (Education): Check supplied reference entries for missing bibliographic fields and inconsistent formatting.
+- lab-session-readiness (Education): Compare laboratory session plans with supplied equipment and safety prerequisites.
+- curriculum-version-diff (Education): Compare curriculum revisions and identify changed objectives and assessment requirements.
+- learning-resource-accessibility (Education): Review supplied resource descriptions against stated accessibility criteria.
+- clinic-schedule-coverage (Healthcare Operations): Compare aggregate appointment capacity with staffing availability without patient triage.
+- medical-supply-stock-review (Healthcare Operations): Review nonclinical supply inventory against supplied reorder thresholds and expiry dates.
+- healthcare-document-control (Healthcare Operations): Compare policy document versions with approval and review schedules.
+- appointment-reminder-review (Healthcare Operations): Review reminder templates for clarity and unnecessary personal information.
+- facility-cleaning-record-review (Healthcare Operations): Compare cleaning records with supplied facility procedures and flag missing evidence.
+- healthcare-training-register (Healthcare Operations): Compare aggregate training records with required course completion schedules.
+- equipment-calibration-register (Healthcare Operations): Review supplied calibration dates and intervals for overdue qualified checks.
+- patient-feedback-theme-review (Healthcare Operations): Group anonymized service feedback without diagnosing or identifying patients.
+- lease-obligation-review (Property): Extract supplied lease obligations, dates and responsible parties for manual verification.
+- property-inspection-checklist (Property): Compare inspection observations against supplied property checklist requirements.
+- rent-ledger-reconcile (Property): Compare supplied rent ledger entries with payment records and identify unmatched amounts.
+- tenant-maintenance-handoff (Property): Review maintenance requests for location, urgency and assigned qualified contractors.
+- property-listing-consistency (Property): Compare listing descriptions against supplied property facts and flag unsupported claims.
+- building-access-register (Property): Review access authorization records against supplied access rules.
+- property-service-charge-review (Property): Compare service charge line items with supplied allocation rules and supporting evidence.
+- move-in-readiness-review (Property): Review move-in checklist evidence for keys, utilities, condition and outstanding actions.
