@@ -1,20 +1,11 @@
-# Astral Scout
+# Energy intensity comparison
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-React%20Pinecone-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent.
 
-> Intelligent Synthesis for Climate Tech & ESG
-
-## 🚀 Quick Start
 ```bash
-cd astral-scout-897
-pip install -r requirements.txt
-python app.py
+python app.py '{"sites":[{"site":"A","kwh":100,"output":20}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"A":5}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

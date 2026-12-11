@@ -3067,32 +3067,32 @@
   {
     "slug": "astral-scout-897",
     "name": "Astral Scout 897",
-    "source": false
+    "source": true
   },
   {
     "slug": "astral-sync-536",
     "name": "Astral Sync 536",
-    "source": false
+    "source": true
   },
   {
     "slug": "astral-sync-821",
     "name": "Astral Sync 821",
-    "source": false
+    "source": true
   },
   {
     "slug": "astral-tracker-996",
     "name": "Astral Tracker 996",
-    "source": false
+    "source": true
   },
   {
     "slug": "astral-weaver-922",
     "name": "Astral Weaver 922",
-    "source": false
+    "source": true
   },
   {
     "slug": "astral-wrangler-494",
     "name": "Astral Wrangler 494",
-    "source": false
+    "source": true
   },
   {
     "slug": "audit-finding-json-duplicate-ids",
