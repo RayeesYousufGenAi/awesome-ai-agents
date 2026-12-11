@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -46,7 +46,7 @@ if st.button("Generate Description 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(topic=video_topic, points=key_points))
+            response = llm.invoke(prompt.format(topic=video_topic, points=key_points)).content
             
             st.success("Metadata Ready!")
             st.markdown(response)

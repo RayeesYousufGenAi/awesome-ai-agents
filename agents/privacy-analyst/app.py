@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -44,7 +44,7 @@ if st.button("Audit Policy 🔍"):
                 """
             )
             
-            response = llm.predict(prompt.format(text=policy_text))
+            response = llm.invoke(prompt.format(text=policy_text)).content
             
             st.success("Audit Complete!")
             st.markdown(response)

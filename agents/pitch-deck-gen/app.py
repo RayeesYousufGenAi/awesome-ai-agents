@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -53,7 +53,7 @@ if st.button("Generate Deck Outline 📊"):
                 """
             )
             
-            response = llm.predict(prompt.format(idea=idea, model=business_model))
+            response = llm.invoke(prompt.format(idea=idea, model=business_model)).content
             
             st.success("Pitch Deck Ready!")
             st.markdown(response)

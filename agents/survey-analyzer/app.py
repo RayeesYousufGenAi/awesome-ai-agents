@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -45,7 +45,7 @@ if st.button("Extract Insights 💡"):
                 """
             )
             
-            response = llm.predict(prompt.format(feedback=raw_feedback))
+            response = llm.invoke(prompt.format(feedback=raw_feedback)).content
             
             st.success("Analysis Ready!")
             st.markdown(response)

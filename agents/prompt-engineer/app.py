@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -47,7 +47,7 @@ if st.button("Engineer Prompt ✨"):
                 """
             )
             
-            response = llm.predict(prompt.format(idea=basic_idea, engine=engine))
+            response = llm.invoke(prompt.format(idea=basic_idea, engine=engine)).content
             
             st.success("Prompt Engineered!")
             st.code(response, language="markdown")

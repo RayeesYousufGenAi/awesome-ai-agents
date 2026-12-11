@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -46,7 +46,7 @@ if st.button("Generate Tests 🛠️"):
                 """
             )
             
-            response = llm.predict(prompt.format(code=code_input, framework=framework, coverage=coverage))
+            response = llm.invoke(prompt.format(code=code_input, framework=framework, coverage=coverage)).content
             
             st.success("Test Suite Generated!")
             st.code(response, language="python")

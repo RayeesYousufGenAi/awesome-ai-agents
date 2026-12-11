@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -45,7 +45,7 @@ if st.button("Find My Match 🔍"):
                 """
             )
             
-            response = llm.predict(prompt.format(vibe=vibe, type=media_type))
+            response = llm.invoke(prompt.format(vibe=vibe, type=media_type)).content
             
             st.success("Curation Complete!")
             st.markdown(response)

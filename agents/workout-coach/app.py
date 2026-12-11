@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -47,7 +47,7 @@ if st.button("Generate Routine 🏋️"):
                 """
             )
             
-            response = llm.predict(prompt.format(goal=goal, level=level, days=days, equip=", ".join(equipment)))
+            response = llm.invoke(prompt.format(goal=goal, level=level, days=days, equip=", ".join(equipment))).content
             
             st.success("Plan Ready!")
             st.markdown(response)

@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -47,7 +47,7 @@ if st.button("Summarize 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(transcript=transcript, level=detail_level))
+            response = llm.invoke(prompt.format(transcript=transcript, level=detail_level)).content
             
             st.success("Summary Generated!")
             st.markdown(response)

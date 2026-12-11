@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -46,7 +46,7 @@ if st.button("Generate Release Notes 📝"):
                 """
             )
             
-            response = llm.predict(prompt.format(logs=raw_logs))
+            response = llm.invoke(prompt.format(logs=raw_logs)).content
             
             st.success("Release Notes Produced!")
             st.markdown(response)

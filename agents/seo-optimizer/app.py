@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -47,7 +47,7 @@ if st.button("Optimize for SEO 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(content=content, keyword=primary_keyword, audience=target_audience))
+            response = llm.invoke(prompt.format(content=content, keyword=primary_keyword, audience=target_audience)).content
             
             st.success("Optimization Complete!")
             st.markdown(response)

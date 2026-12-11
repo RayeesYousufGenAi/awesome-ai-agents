@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -48,7 +48,7 @@ if st.button("Battle of Specs ⚔️"):
                 """
             )
             
-            response = llm.predict(prompt.format(p1=p1, p2=p2, use=use_case))
+            response = llm.invoke(prompt.format(p1=p1, p2=p2, use=use_case)).content
             
             st.success("Comparison Complete!")
             st.markdown(response)

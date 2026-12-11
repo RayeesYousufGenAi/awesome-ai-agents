@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -46,7 +46,7 @@ if st.button("Evaluate Deal 📊"):
                 """
             )
             
-            response = llm.predict(prompt.format(product=product_url, price=current_price))
+            response = llm.invoke(prompt.format(product=product_url, price=current_price)).content
             
             st.success("Analysis Complete!")
             st.markdown(response)

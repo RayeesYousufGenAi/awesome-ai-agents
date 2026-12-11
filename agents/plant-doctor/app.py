@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -46,7 +46,7 @@ if st.button("Diagnose 🩺"):
                 """
             )
             
-            response = llm.predict(prompt.format(name=plant_name, symptoms=symptoms))
+            response = llm.invoke(prompt.format(name=plant_name, symptoms=symptoms)).content
             
             st.success("Diagnosis Ready!")
             st.markdown(response)

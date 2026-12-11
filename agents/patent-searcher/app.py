@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -45,7 +45,7 @@ if st.button("Search & Analyze Novelty 🔍"):
                 """
             )
             
-            response = llm.predict(prompt.format(idea=idea))
+            response = llm.invoke(prompt.format(idea=idea)).content
             
             st.success("Analysis Ready!")
             st.markdown(response)

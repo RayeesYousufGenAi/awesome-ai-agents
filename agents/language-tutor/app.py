@@ -52,7 +52,7 @@ if user_input := st.chat_input(f"Type your {lang} message here..."):
             Tutor:
             """
             
-            response = llm.predict(prompt)
+            response = llm.invoke(prompt).content
             st.session_state.chat_history.append({"role": "assistant", "content": response})
             with st.chat_message("assistant"):
                 st.markdown(response)

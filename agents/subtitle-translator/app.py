@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -45,7 +45,7 @@ if st.button("Translate 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(subs=subtitles, lang=target_lang))
+            response = llm.invoke(prompt.format(subs=subtitles, lang=target_lang)).content
             
             st.success("Translation Complete!")
             st.text_area("Result:", response, height=300)

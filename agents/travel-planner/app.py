@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
@@ -48,7 +48,7 @@ if st.button("Plan My Trip 🌍"):
                 """
             )
             
-            response = llm.predict(prompt.format(dest=dest, budget=budget, days=days, style=", ".join(style)))
+            response = llm.invoke(prompt.format(dest=dest, budget=budget, days=days, style=", ".join(style))).content
             
             st.success("Itinerary Ready!")
             st.markdown(response)
