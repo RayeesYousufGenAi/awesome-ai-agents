@@ -1,22 +1,13 @@
-# Apex Architect
+# NPC state machine validator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-TensorFlow%20LangChain-blue?style=for-the-badge" />
-</p>
+Input is a JSON object with graph (state names mapped to outgoing state names) and start. Reports unreachable states, undeclared destinations and reachable terminal states. Terminal states may be intentional.
 
-> Automated Insights for Game Development & NPCs
+Python 3.10+, no external dependencies.
 
-## 🚀 Quick Start
 ```bash
-cd apex-architect-623
-pip install -r requirements.txt
-python app.py
+echo '{"graph":{"idle":["walk"],"walk":["idle"],"unused":[]},"start":"idle"}' | python agents/apex-architect-623/app.py
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
-
-<!-- awesome-ai-agents-brand -->
-**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi)
 
 Original authors and contributors retain their respective credits.
