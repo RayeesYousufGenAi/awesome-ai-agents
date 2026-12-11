@@ -1,22 +1,14 @@
-# Apex Bot
+# Translation placeholder audit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Docker%20AutoGen-blue?style=for-the-badge" />
-</p>
+Checks named braces and supported printf placeholders, including repeated occurrences. Does not assess translation meaning.
 
-> Automated Operations for Language Translation
+Python 3.10+. Offline deterministic utility, not model inference.
 
-## 🚀 Quick Start
 ```bash
-cd apex-bot-317
-pip install -r requirements.txt
-python app.py
+echo '{"source":"Hello {name}","translation":"Bonjour {name}"}' | python agents/apex-bot-317/app.py
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
-
 <!-- awesome-ai-agents-brand -->
-**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi)
 
 Original authors and contributors retain their respective credits.

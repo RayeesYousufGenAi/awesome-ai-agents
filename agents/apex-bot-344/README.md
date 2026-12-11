@@ -1,22 +1,14 @@
-# Apex Bot
+# Support SLA audit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Docker%20AutoGen-blue?style=for-the-badge" />
-</p>
+Audits ticket deadlines using numeric timestamps in a consistent unit. Due time itself is not overdue.
 
-> Adaptive Analytics for Customer Support AI
+Python 3.10+. Offline deterministic utility, not model inference.
 
-## 🚀 Quick Start
 ```bash
-cd apex-bot-344
-pip install -r requirements.txt
-python app.py
+echo '{"tickets":[{"id":"A","opened":0,"due":10}],"now":12}' | python agents/apex-bot-344/app.py
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
-
 <!-- awesome-ai-agents-brand -->
-**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi)
 
 Original authors and contributors retain their respective credits.
