@@ -1,5 +1,10 @@
 [
   {
+    "slug": "academic-calendar-conflict",
+    "name": "Academic Calendar Conflict",
+    "source": true
+  },
+  {
     "slug": "academic-reference-review",
     "name": "Academic Reference Review",
     "source": true
@@ -7,6 +12,11 @@
   {
     "slug": "acceptance-criteria-review",
     "name": "Acceptance Criteria Review",
+    "source": true
+  },
+  {
+    "slug": "access-log-review",
+    "name": "Access Log Review",
     "source": true
   },
   {
@@ -27,6 +37,11 @@
   {
     "slug": "accounts-receivable-dispute",
     "name": "Accounts Receivable Dispute",
+    "source": true
+  },
+  {
+    "slug": "accrual-evidence-review",
+    "name": "Accrual Evidence Review",
     "source": true
   },
   {
@@ -245,6 +260,11 @@
     "source": true
   },
   {
+    "slug": "assignment-instruction-review",
+    "name": "Assignment Instruction Review",
+    "source": true
+  },
+  {
     "slug": "astral-agent-204",
     "name": "Astral Agent 204",
     "source": false
@@ -420,6 +440,11 @@
     "source": false
   },
   {
+    "slug": "author-bio-review",
+    "name": "Author Bio Review",
+    "source": true
+  },
+  {
     "slug": "auto-agent",
     "name": "Auto Agent",
     "source": false
@@ -505,8 +530,18 @@
     "source": true
   },
   {
+    "slug": "backup-encryption-evidence",
+    "name": "Backup Encryption Evidence",
+    "source": true
+  },
+  {
     "slug": "backup-restore-drill",
     "name": "Backup Restore Drill",
+    "source": true
+  },
+  {
+    "slug": "bank-fee-review",
+    "name": "Bank Fee Review",
     "source": true
   },
   {
@@ -595,6 +630,11 @@
     "source": true
   },
   {
+    "slug": "calibration-record-review",
+    "name": "Calibration Record Review",
+    "source": true
+  },
+  {
     "slug": "campaign-attribution-review",
     "name": "Campaign Attribution Review",
     "source": true
@@ -610,6 +650,11 @@
     "source": true
   },
   {
+    "slug": "capital-expenditure-review",
+    "name": "Capital Expenditure Review",
+    "source": true
+  },
+  {
     "slug": "carrier-scorecard-review",
     "name": "Carrier Scorecard Review",
     "source": true
@@ -620,8 +665,18 @@
     "source": true
   },
   {
+    "slug": "cash-reserve-review",
+    "name": "Cash Reserve Review",
+    "source": true
+  },
+  {
     "slug": "catalog-attribute-audit",
     "name": "Catalog Attribute Audit",
+    "source": true
+  },
+  {
+    "slug": "certificate-issuance-review",
+    "name": "Certificate Issuance Review",
     "source": true
   },
   {
@@ -642,6 +697,16 @@
   {
     "slug": "checkout-friction-review",
     "name": "Checkout Friction Review",
+    "source": true
+  },
+  {
+    "slug": "circuit-inventory-review",
+    "name": "Circuit Inventory Review",
+    "source": true
+  },
+  {
+    "slug": "classroom-resource-review",
+    "name": "Classroom Resource Review",
     "source": true
   },
   {
@@ -682,6 +747,11 @@
   {
     "slug": "competitor-monitor",
     "name": "Competitor Monitor",
+    "source": true
+  },
+  {
+    "slug": "component-obsolescence-review",
+    "name": "Component Obsolescence Review",
     "source": true
   },
   {
@@ -1240,8 +1310,18 @@
     "source": true
   },
   {
+    "slug": "dataset-exclusion-review",
+    "name": "Dataset Exclusion Review",
+    "source": true
+  },
+  {
     "slug": "defect-escape-rate",
     "name": "Defect Escape Rate",
+    "source": true
+  },
+  {
+    "slug": "deferred-revenue-review",
+    "name": "Deferred Revenue Review",
     "source": true
   },
   {
@@ -1262,6 +1342,21 @@
   {
     "slug": "deployment-success-rate",
     "name": "Deployment Success Rate",
+    "source": true
+  },
+  {
+    "slug": "design-interface-review",
+    "name": "Design Interface Review",
+    "source": true
+  },
+  {
+    "slug": "design-verification-matrix",
+    "name": "Design Verification Matrix",
+    "source": true
+  },
+  {
+    "slug": "device-provisioning-review",
+    "name": "Device Provisioning Review",
     "source": true
   },
   {
@@ -1435,6 +1530,11 @@
     "source": false
   },
   {
+    "slug": "editorial-calendar-conflict",
+    "name": "Editorial Calendar Conflict",
+    "source": true
+  },
+  {
     "slug": "editorial-fact-check-plan",
     "name": "Editorial Fact Check Plan",
     "source": true
@@ -1525,6 +1625,11 @@
     "source": true
   },
   {
+    "slug": "emissions-inventory-review",
+    "name": "Emissions Inventory Review",
+    "source": true
+  },
+  {
     "slug": "employee-offboarding-checklist",
     "name": "Employee Offboarding Checklist",
     "source": true
@@ -1532,6 +1637,36 @@
   {
     "slug": "energy-bill-reconcile",
     "name": "Energy Bill Reconcile",
+    "source": true
+  },
+  {
+    "slug": "energy-efficiency-evidence",
+    "name": "Energy Efficiency Evidence",
+    "source": true
+  },
+  {
+    "slug": "engineering-assumption-register",
+    "name": "Engineering Assumption Register",
+    "source": true
+  },
+  {
+    "slug": "engineering-change-notice",
+    "name": "Engineering Change Notice",
+    "source": true
+  },
+  {
+    "slug": "environmental-action-register",
+    "name": "Environmental Action Register",
+    "source": true
+  },
+  {
+    "slug": "environmental-monitoring-gap",
+    "name": "Environmental Monitoring Gap",
+    "source": true
+  },
+  {
+    "slug": "environmental-permit-register",
+    "name": "Environmental Permit Register",
     "source": true
   },
   {
@@ -1552,6 +1687,11 @@
   {
     "slug": "event-vendor-handoff",
     "name": "Event Vendor Handoff",
+    "source": true
+  },
+  {
+    "slug": "expense-duplicate-review",
+    "name": "Expense Duplicate Review",
     "source": true
   },
   {
@@ -1592,6 +1732,11 @@
   {
     "slug": "financial-close-checklist",
     "name": "Financial Close Checklist",
+    "source": true
+  },
+  {
+    "slug": "financial-period-cutoff-review",
+    "name": "Financial Period Cutoff Review",
     "source": true
   },
   {
@@ -1760,6 +1905,11 @@
     "source": true
   },
   {
+    "slug": "gift-card-reconcile",
+    "name": "Gift Card Reconcile",
+    "source": true
+  },
+  {
     "slug": "git-assistant",
     "name": "Git Assistant",
     "source": true
@@ -1785,8 +1935,18 @@
     "source": true
   },
   {
+    "slug": "habitat-survey-record-review",
+    "name": "Habitat Survey Record Review",
+    "source": true
+  },
+  {
     "slug": "handover-document-review",
     "name": "Handover Document Review",
+    "source": true
+  },
+  {
+    "slug": "headline-claim-review",
+    "name": "Headline Claim Review",
     "source": true
   },
   {
@@ -1955,13 +2115,28 @@
     "source": true
   },
   {
+    "slug": "image-rights-register",
+    "name": "Image Rights Register",
+    "source": true
+  },
+  {
     "slug": "incident-communications-review",
     "name": "Incident Communications Review",
     "source": true
   },
   {
+    "slug": "incident-evidence-register",
+    "name": "Incident Evidence Register",
+    "source": true
+  },
+  {
     "slug": "incident-postmortem",
     "name": "Incident Postmortem",
+    "source": true
+  },
+  {
+    "slug": "index-term-review",
+    "name": "Index Term Review",
     "source": true
   },
   {
@@ -2025,6 +2200,11 @@
     "source": true
   },
   {
+    "slug": "invoice-tax-field-review",
+    "name": "Invoice Tax Field Review",
+    "source": true
+  },
+  {
     "slug": "irrigation-log-review",
     "name": "Irrigation Log Review",
     "source": true
@@ -2070,13 +2250,28 @@
     "source": true
   },
   {
+    "slug": "learning-module-sequence",
+    "name": "Learning Module Sequence",
+    "source": true
+  },
+  {
     "slug": "learning-resource-accessibility",
     "name": "Learning Resource Accessibility",
     "source": true
   },
   {
+    "slug": "lease-clause-register",
+    "name": "Lease Clause Register",
+    "source": true
+  },
+  {
     "slug": "lease-obligation-review",
     "name": "Lease Obligation Review",
+    "source": true
+  },
+  {
+    "slug": "lease-renewal-checklist",
+    "name": "Lease Renewal Checklist",
     "source": true
   },
   {
@@ -2115,6 +2310,11 @@
     "source": true
   },
   {
+    "slug": "loyalty-points-review",
+    "name": "Loyalty Points Review",
+    "source": true
+  },
+  {
     "slug": "lyrics-writer",
     "name": "Lyrics Writer",
     "source": true
@@ -2135,6 +2335,11 @@
     "source": true
   },
   {
+    "slug": "manuscript-style-review",
+    "name": "Manuscript Style Review",
+    "source": true
+  },
+  {
     "slug": "material-delivery-check",
     "name": "Material Delivery Check",
     "source": true
@@ -2152,6 +2357,11 @@
   {
     "slug": "measurement-definition-review",
     "name": "Measurement Definition Review",
+    "source": true
+  },
+  {
+    "slug": "measurement-uncertainty-review",
+    "name": "Measurement Uncertainty Review",
     "source": true
   },
   {
@@ -2240,8 +2450,23 @@
     "source": true
   },
   {
+    "slug": "network-alarm-correlation",
+    "name": "Network Alarm Correlation",
+    "source": true
+  },
+  {
+    "slug": "network-capacity-evidence",
+    "name": "Network Capacity Evidence",
+    "source": true
+  },
+  {
     "slug": "network-change-review",
     "name": "Network Change Review",
+    "source": true
+  },
+  {
+    "slug": "network-change-window-review",
+    "name": "Network Change Window Review",
     "source": true
   },
   {
@@ -2448,6 +2673,11 @@
     "slug": "neuro-wrangler-876",
     "name": "Neuro Wrangler 876",
     "source": false
+  },
+  {
+    "slug": "newsletter-link-review",
+    "name": "Newsletter Link Review",
+    "source": true
   },
   {
     "slug": "newsletter-structure-review",
@@ -2910,6 +3140,11 @@
     "source": true
   },
   {
+    "slug": "patch-exception-review",
+    "name": "Patch Exception Review",
+    "source": true
+  },
+  {
     "slug": "patch-window-review",
     "name": "Patch Window Review",
     "source": true
@@ -2922,6 +3157,16 @@
   {
     "slug": "patient-feedback-theme-review",
     "name": "Patient Feedback Theme Review",
+    "source": true
+  },
+  {
+    "slug": "payment-approval-evidence",
+    "name": "Payment Approval Evidence",
+    "source": true
+  },
+  {
+    "slug": "peer-review-guidance",
+    "name": "Peer Review Guidance",
     "source": true
   },
   {
@@ -2992,6 +3237,11 @@
   {
     "slug": "privacy-notice-consistency",
     "name": "Privacy Notice Consistency",
+    "source": true
+  },
+  {
+    "slug": "privileged-account-inventory",
+    "name": "Privileged Account Inventory",
     "source": true
   },
   {
@@ -3170,6 +3420,11 @@
     "source": true
   },
   {
+    "slug": "product-bundle-review",
+    "name": "Product Bundle Review",
+    "source": true
+  },
+  {
     "slug": "product-compare",
     "name": "Product Compare",
     "source": true
@@ -3225,8 +3480,28 @@
     "source": true
   },
   {
+    "slug": "property-expense-allocation",
+    "name": "Property Expense Allocation",
+    "source": true
+  },
+  {
+    "slug": "property-handover-inventory",
+    "name": "Property Handover Inventory",
+    "source": true
+  },
+  {
     "slug": "property-inspection-checklist",
     "name": "Property Inspection Checklist",
+    "source": true
+  },
+  {
+    "slug": "property-inspection-summary",
+    "name": "Property Inspection Summary",
+    "source": true
+  },
+  {
+    "slug": "property-listing-accuracy",
+    "name": "Property Listing Accuracy",
     "source": true
   },
   {
@@ -3240,8 +3515,28 @@
     "source": true
   },
   {
+    "slug": "property-service-contract-review",
+    "name": "Property Service Contract Review",
+    "source": true
+  },
+  {
     "slug": "prototype-feedback-review",
     "name": "Prototype Feedback Review",
+    "source": true
+  },
+  {
+    "slug": "prototype-test-evidence",
+    "name": "Prototype Test Evidence",
+    "source": true
+  },
+  {
+    "slug": "publication-correction-review",
+    "name": "Publication Correction Review",
+    "source": true
+  },
+  {
+    "slug": "publication-proof-review",
+    "name": "Publication Proof Review",
     "source": true
   },
   {
@@ -3327,6 +3622,11 @@
   {
     "slug": "python-import-inventory",
     "name": "Python Import Inventory",
+    "source": true
+  },
+  {
+    "slug": "qualitative-codebook-review",
+    "name": "Qualitative Codebook Review",
     "source": true
   },
   {
@@ -3535,6 +3835,11 @@
     "source": true
   },
   {
+    "slug": "receivables-dispute-register",
+    "name": "Receivables Dispute Register",
+    "source": true
+  },
+  {
     "slug": "recipe-gen",
     "name": "Recipe Gen",
     "source": true
@@ -3550,8 +3855,18 @@
     "source": true
   },
   {
+    "slug": "recycled-content-evidence",
+    "name": "Recycled Content Evidence",
+    "source": true
+  },
+  {
     "slug": "recycling-contamination-review",
     "name": "Recycling Contamination Review",
+    "source": true
+  },
+  {
+    "slug": "reference-list-consistency",
+    "name": "Reference List Consistency",
     "source": true
   },
   {
@@ -3585,8 +3900,18 @@
     "source": true
   },
   {
+    "slug": "rent-roll-reconcile",
+    "name": "Rent Roll Reconcile",
+    "source": true
+  },
+  {
     "slug": "reorder-point-calculator",
     "name": "Reorder Point Calculator",
+    "source": true
+  },
+  {
+    "slug": "replication-material-review",
+    "name": "Replication Material Review",
     "source": true
   },
   {
@@ -3600,8 +3925,38 @@
     "source": true
   },
   {
+    "slug": "research-abstract-consistency",
+    "name": "Research Abstract Consistency",
+    "source": true
+  },
+  {
+    "slug": "research-consent-language-review",
+    "name": "Research Consent Language Review",
+    "source": true
+  },
+  {
+    "slug": "research-data-access-review",
+    "name": "Research Data Access Review",
+    "source": true
+  },
+  {
+    "slug": "research-protocol-deviation",
+    "name": "Research Protocol Deviation",
+    "source": true
+  },
+  {
     "slug": "research-source-comparison",
     "name": "Research Source Comparison",
+    "source": true
+  },
+  {
+    "slug": "research-timeline-review",
+    "name": "Research Timeline Review",
+    "source": true
+  },
+  {
+    "slug": "research-variable-register",
+    "name": "Research Variable Register",
     "source": true
   },
   {
@@ -3622,6 +3977,16 @@
   {
     "slug": "resume-builder",
     "name": "Resume Builder",
+    "source": true
+  },
+  {
+    "slug": "retail-planogram-review",
+    "name": "Retail Planogram Review",
+    "source": true
+  },
+  {
+    "slug": "retail-promotion-signage",
+    "name": "Retail Promotion Signage",
     "source": true
   },
   {
@@ -3647,6 +4012,11 @@
   {
     "slug": "risk-register-quality",
     "name": "Risk Register Quality",
+    "source": true
+  },
+  {
+    "slug": "roaming-charge-review",
+    "name": "Roaming Charge Review",
     "source": true
   },
   {
@@ -3680,6 +4050,31 @@
     "source": true
   },
   {
+    "slug": "security-exception-register",
+    "name": "Security Exception Register",
+    "source": true
+  },
+  {
+    "slug": "security-policy-version-review",
+    "name": "Security Policy Version Review",
+    "source": true
+  },
+  {
+    "slug": "security-remediation-verification",
+    "name": "Security Remediation Verification",
+    "source": true
+  },
+  {
+    "slug": "security-training-evidence",
+    "name": "Security Training Evidence",
+    "source": true
+  },
+  {
+    "slug": "security-vendor-questionnaire",
+    "name": "Security Vendor Questionnaire",
+    "source": true
+  },
+  {
     "slug": "seo-optimizer",
     "name": "Seo Optimizer",
     "source": true
@@ -3702,6 +4097,11 @@
   {
     "slug": "service-outage-faq",
     "name": "Service Outage Faq",
+    "source": true
+  },
+  {
+    "slug": "shelf-label-review",
+    "name": "Shelf Label Review",
     "source": true
   },
   {
@@ -3785,6 +4185,11 @@
     "source": true
   },
   {
+    "slug": "spill-report-completeness",
+    "name": "Spill Report Completeness",
+    "source": true
+  },
+  {
     "slug": "sprint-capacity-planner",
     "name": "Sprint Capacity Planner",
     "source": true
@@ -3820,8 +4225,38 @@
     "source": true
   },
   {
+    "slug": "stockout-cause-review",
+    "name": "Stockout Cause Review",
+    "source": true
+  },
+  {
+    "slug": "store-closing-checklist",
+    "name": "Store Closing Checklist",
+    "source": true
+  },
+  {
+    "slug": "store-opening-checklist",
+    "name": "Store Opening Checklist",
+    "source": true
+  },
+  {
+    "slug": "store-transfer-review",
+    "name": "Store Transfer Review",
+    "source": true
+  },
+  {
     "slug": "student-attendance-review",
     "name": "Student Attendance Review",
+    "source": true
+  },
+  {
+    "slug": "student-orientation-checklist",
+    "name": "Student Orientation Checklist",
+    "source": true
+  },
+  {
+    "slug": "study-recruitment-material-review",
+    "name": "Study Recruitment Material Review",
     "source": true
   },
   {
@@ -4085,13 +4520,48 @@
     "source": true
   },
   {
+    "slug": "technical-deviation-review",
+    "name": "Technical Deviation Review",
+    "source": true
+  },
+  {
+    "slug": "technical-drawing-register",
+    "name": "Technical Drawing Register",
+    "source": true
+  },
+  {
     "slug": "technical-glossary-review",
     "name": "Technical Glossary Review",
     "source": true
   },
   {
+    "slug": "telecom-decommission-review",
+    "name": "Telecom Decommission Review",
+    "source": true
+  },
+  {
+    "slug": "telecom-installation-readiness",
+    "name": "Telecom Installation Readiness",
+    "source": true
+  },
+  {
+    "slug": "telecom-outage-notice",
+    "name": "Telecom Outage Notice",
+    "source": true
+  },
+  {
+    "slug": "telecom-service-order-review",
+    "name": "Telecom Service Order Review",
+    "source": true
+  },
+  {
     "slug": "tenant-maintenance-handoff",
     "name": "Tenant Maintenance Handoff",
+    "source": true
+  },
+  {
+    "slug": "tenant-maintenance-request-review",
+    "name": "Tenant Maintenance Request Review",
     "source": true
   },
   {
@@ -4422,6 +4892,11 @@
   {
     "slug": "utility-maintenance-window",
     "name": "Utility Maintenance Window",
+    "source": true
+  },
+  {
+    "slug": "vacancy-period-review",
+    "name": "Vacancy Period Review",
     "source": true
   },
   {
@@ -4820,8 +5295,18 @@
     "source": true
   },
   {
+    "slug": "waste-manifest-reconcile",
+    "name": "Waste Manifest Reconcile",
+    "source": true
+  },
+  {
     "slug": "water-loss-review",
     "name": "Water Loss Review",
+    "source": true
+  },
+  {
+    "slug": "water-quality-record-review",
+    "name": "Water Quality Record Review",
     "source": true
   },
   {
