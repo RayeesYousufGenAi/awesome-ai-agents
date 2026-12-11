@@ -8,7 +8,9 @@ def specs():
     for path in sorted(Path("agents").glob("*/app.py")):
         for node in ast.parse(path.read_text(encoding="utf-8")).body:
             if isinstance(node,ast.Assign) and any(isinstance(t,ast.Name) and t.id=="SPEC" for t in node.targets):
-                yield path,ast.literal_eval(node.value)
+                spec=ast.literal_eval(node.value)
+                if isinstance(spec,dict) and isinstance(spec.get("task"),str):
+                    yield path,spec
 
 def tokens(text):
     return set(re.findall(r"[a-z0-9]+",text.lower()))

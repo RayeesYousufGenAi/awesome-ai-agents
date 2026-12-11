@@ -13,6 +13,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/build_catalog.py
+      - run: git diff --exit-code -- docs/catalog.json
       - run: python scripts/audit_expansion.py
       - run: python -m unittest discover -s tests -p test_expansion.py -v
       - run: python -m unittest discover -s tests -p test_tabular.py -v
@@ -22,6 +23,7 @@ jobs:
       - run: pip install 'streamlit>=1.40,<2' pip-audit
       - run: pip-audit
       - run: |
+          set -euo pipefail
           for app in agents/*/app.py; do
             if grep -Eq '^from agent_runtime\.(ui|tabular_ui|business_ui|operations_ui|developer_ui) import launch' "$app"; then
               python tests/runtime_smoke.py "$app"
