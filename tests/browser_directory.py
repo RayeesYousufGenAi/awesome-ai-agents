@@ -1,0 +1,31 @@
+"""Exercise actual directory in Chromium at desktop and mobile widths."""
+from functools import partial
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from pathlib import Path
+from threading import Thread
+from playwright.sync_api import sync_playwright, expect
+
+root = Path(__file__).resolve().parents[1]
+server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(root / "docs")))
+Thread(target=server.serve_forever, daemon=True).start()
+(root / "screenshots").mkdir(exist_ok=True)
+try:
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        for name, width, height in [("desktop", 1440, 900), ("mobile", 390, 844)]:
+            page = browser.new_page(viewport={"width": width, "height": height})
+            page.goto(f"http://127.0.0.1:{server.server_port}")
+            expect(page.locator("article").first).to_be_visible()
+            page.locator("#search").fill("chatbot")
+            expect(page.get_by_role("link", name="Chatbot", exact=True)).to_be_visible()
+            page.locator("#filter").select_option("source")
+            expect(page.get_by_role("link", name="Chatbot", exact=True)).to_be_visible()
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            page.screenshot(path=str(root / "screenshots" / f"{name}.png"))
+            page.locator("#search").fill("zzzz-no-match-zzzz")
+            expect(page.locator("article")).to_have_count(0)
+            page.close()
+        browser.close()
+finally:
+    server.shutdown()
+    server.server_close()

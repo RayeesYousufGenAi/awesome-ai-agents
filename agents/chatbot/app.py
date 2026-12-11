@@ -5,6 +5,7 @@ import os
 import streamlit as st
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
+from provider import model_options
 
 load_dotenv()
 st.set_page_config(page_title="Smart Chatbot", page_icon="🤖")
@@ -14,6 +15,9 @@ model = st.sidebar.text_input("Model", value="gpt-4o" if provider == "OpenAI" el
 key = os.getenv("OPENAI_API_KEY", "") if provider == "OpenAI" else "ollama"
 if st.sidebar.button("Clear conversation"):
     st.session_state.messages = []
+if st.session_state.get("active_provider") != provider:
+    st.session_state.messages = []
+    st.session_state.active_provider = provider
 if "messages" not in st.session_state:
     st.session_state.messages = []
 for msg in st.session_state.messages:
@@ -24,9 +28,7 @@ if prompt := st.chat_input("Ask me anything"):
         st.warning("Configure your API key and model first.")
     else:
         try:
-            options = {"model": model, "api_key": key, "timeout": 60, "max_retries": 0}
-            if provider == "Local Ollama":
-                options["base_url"] = "http://127.0.0.1:11434/v1"
+            options = model_options(provider, model, key)
             llm = ChatOpenAI(**options)
             history = st.session_state.messages[-30:] + [{"role": "user", "content": prompt}]
             response = llm.invoke(history).content
