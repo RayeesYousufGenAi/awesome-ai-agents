@@ -2335,6 +2335,106 @@
     "source": true
   },
   {
+    "slug": "appointment-permission-set-dice",
+    "name": "Appointment Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-disjoint",
+    "name": "Appointment Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-equality",
+    "name": "Appointment Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-intersection",
+    "name": "Appointment Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-jaccard",
+    "name": "Appointment Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-left-coverage",
+    "name": "Appointment Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-left-duplicates",
+    "name": "Appointment Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-left-only",
+    "name": "Appointment Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-left-size",
+    "name": "Appointment Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-overlap-coefficient",
+    "name": "Appointment Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-right-coverage",
+    "name": "Appointment Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-right-duplicates",
+    "name": "Appointment Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-right-only",
+    "name": "Appointment Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-right-size",
+    "name": "Appointment Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-shared-count",
+    "name": "Appointment Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-subset",
+    "name": "Appointment Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-superset",
+    "name": "Appointment Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-symmetric-difference",
+    "name": "Appointment Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-union",
+    "name": "Appointment Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "appointment-permission-set-union-count",
+    "name": "Appointment Permission Set Union Count",
+    "source": true
+  },
+  {
     "slug": "appointment-reminder-review",
     "name": "Appointment Reminder Review",
     "source": true
@@ -5505,6 +5605,106 @@
     "source": true
   },
   {
+    "slug": "clinic-permission-set-dice",
+    "name": "Clinic Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-disjoint",
+    "name": "Clinic Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-equality",
+    "name": "Clinic Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-intersection",
+    "name": "Clinic Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-jaccard",
+    "name": "Clinic Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-left-coverage",
+    "name": "Clinic Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-left-duplicates",
+    "name": "Clinic Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-left-only",
+    "name": "Clinic Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-left-size",
+    "name": "Clinic Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-overlap-coefficient",
+    "name": "Clinic Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-right-coverage",
+    "name": "Clinic Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-right-duplicates",
+    "name": "Clinic Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-right-only",
+    "name": "Clinic Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-right-size",
+    "name": "Clinic Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-shared-count",
+    "name": "Clinic Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-subset",
+    "name": "Clinic Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-superset",
+    "name": "Clinic Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-symmetric-difference",
+    "name": "Clinic Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-union",
+    "name": "Clinic Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "clinic-permission-set-union-count",
+    "name": "Clinic Permission Set Union Count",
+    "source": true
+  },
+  {
     "slug": "clinic-registration-dependency-blocked-tasks",
     "name": "Clinic Registration Dependency Blocked Tasks",
     "source": true
@@ -6885,6 +7085,106 @@
     "source": true
   },
   {
+    "slug": "course-permission-set-dice",
+    "name": "Course Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-disjoint",
+    "name": "Course Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-equality",
+    "name": "Course Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-intersection",
+    "name": "Course Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-jaccard",
+    "name": "Course Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-left-coverage",
+    "name": "Course Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-left-duplicates",
+    "name": "Course Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-left-only",
+    "name": "Course Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-left-size",
+    "name": "Course Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-overlap-coefficient",
+    "name": "Course Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-right-coverage",
+    "name": "Course Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-right-duplicates",
+    "name": "Course Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-right-only",
+    "name": "Course Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-right-size",
+    "name": "Course Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-shared-count",
+    "name": "Course Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-subset",
+    "name": "Course Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-superset",
+    "name": "Course Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-symmetric-difference",
+    "name": "Course Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-union",
+    "name": "Course Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "course-permission-set-union-count",
+    "name": "Course Permission Set Union Count",
+    "source": true
+  },
+  {
     "slug": "course-prerequisite-map",
     "name": "Course Prerequisite Map",
     "source": true
@@ -7350,6 +7650,16 @@
     "source": true
   },
   {
+    "slug": "cpu-permission-set-disjoint",
+    "name": "Cpu Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "cpu-permission-set-equality",
+    "name": "Cpu Permission Set Equality",
+    "source": true
+  },
+  {
     "slug": "cpu-permission-set-intersection",
     "name": "Cpu Permission Set Intersection",
     "source": true
@@ -7365,8 +7675,18 @@
     "source": true
   },
   {
+    "slug": "cpu-permission-set-left-duplicates",
+    "name": "Cpu Permission Set Left Duplicates",
+    "source": true
+  },
+  {
     "slug": "cpu-permission-set-left-only",
     "name": "Cpu Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "cpu-permission-set-left-size",
+    "name": "Cpu Permission Set Left Size",
     "source": true
   },
   {
@@ -7380,8 +7700,33 @@
     "source": true
   },
   {
+    "slug": "cpu-permission-set-right-duplicates",
+    "name": "Cpu Permission Set Right Duplicates",
+    "source": true
+  },
+  {
     "slug": "cpu-permission-set-right-only",
     "name": "Cpu Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "cpu-permission-set-right-size",
+    "name": "Cpu Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "cpu-permission-set-shared-count",
+    "name": "Cpu Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "cpu-permission-set-subset",
+    "name": "Cpu Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "cpu-permission-set-superset",
+    "name": "Cpu Permission Set Superset",
     "source": true
   },
   {
@@ -7392,6 +7737,11 @@
   {
     "slug": "cpu-permission-set-union",
     "name": "Cpu Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "cpu-permission-set-union-count",
+    "name": "Cpu Permission Set Union Count",
     "source": true
   },
   {
@@ -9200,6 +9550,106 @@
     "source": true
   },
   {
+    "slug": "database-permission-set-dice",
+    "name": "Database Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-disjoint",
+    "name": "Database Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-equality",
+    "name": "Database Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-intersection",
+    "name": "Database Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-jaccard",
+    "name": "Database Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-left-coverage",
+    "name": "Database Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-left-duplicates",
+    "name": "Database Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-left-only",
+    "name": "Database Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-left-size",
+    "name": "Database Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-overlap-coefficient",
+    "name": "Database Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-right-coverage",
+    "name": "Database Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-right-duplicates",
+    "name": "Database Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-right-only",
+    "name": "Database Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-right-size",
+    "name": "Database Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-shared-count",
+    "name": "Database Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-subset",
+    "name": "Database Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-superset",
+    "name": "Database Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-symmetric-difference",
+    "name": "Database Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-union",
+    "name": "Database Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "database-permission-set-union-count",
+    "name": "Database Permission Set Union Count",
+    "source": true
+  },
+  {
     "slug": "database-tag-set-dice",
     "name": "Database Tag Set Dice",
     "source": true
@@ -9667,6 +10117,106 @@
   {
     "slug": "delivery-interval-zero-duration",
     "name": "Delivery Interval Zero Duration",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-dice",
+    "name": "Delivery Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-disjoint",
+    "name": "Delivery Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-equality",
+    "name": "Delivery Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-intersection",
+    "name": "Delivery Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-jaccard",
+    "name": "Delivery Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-left-coverage",
+    "name": "Delivery Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-left-duplicates",
+    "name": "Delivery Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-left-only",
+    "name": "Delivery Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-left-size",
+    "name": "Delivery Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-overlap-coefficient",
+    "name": "Delivery Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-right-coverage",
+    "name": "Delivery Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-right-duplicates",
+    "name": "Delivery Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-right-only",
+    "name": "Delivery Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-right-size",
+    "name": "Delivery Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-shared-count",
+    "name": "Delivery Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-subset",
+    "name": "Delivery Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-superset",
+    "name": "Delivery Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-symmetric-difference",
+    "name": "Delivery Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-union",
+    "name": "Delivery Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "delivery-permission-set-union-count",
+    "name": "Delivery Permission Set Union Count",
     "source": true
   },
   {
@@ -10532,6 +11082,106 @@
   {
     "slug": "donation-interval-zero-duration",
     "name": "Donation Interval Zero Duration",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-dice",
+    "name": "Donation Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-disjoint",
+    "name": "Donation Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-equality",
+    "name": "Donation Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-intersection",
+    "name": "Donation Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-jaccard",
+    "name": "Donation Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-left-coverage",
+    "name": "Donation Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-left-duplicates",
+    "name": "Donation Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-left-only",
+    "name": "Donation Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-left-size",
+    "name": "Donation Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-overlap-coefficient",
+    "name": "Donation Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-right-coverage",
+    "name": "Donation Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-right-duplicates",
+    "name": "Donation Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-right-only",
+    "name": "Donation Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-right-size",
+    "name": "Donation Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-shared-count",
+    "name": "Donation Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-subset",
+    "name": "Donation Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-superset",
+    "name": "Donation Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-symmetric-difference",
+    "name": "Donation Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-union",
+    "name": "Donation Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "donation-permission-set-union-count",
+    "name": "Donation Permission Set Union Count",
     "source": true
   },
   {
@@ -13127,6 +13777,106 @@
   {
     "slug": "event-interval-zero-duration",
     "name": "Event Interval Zero Duration",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-dice",
+    "name": "Event Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-disjoint",
+    "name": "Event Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-equality",
+    "name": "Event Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-intersection",
+    "name": "Event Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-jaccard",
+    "name": "Event Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-left-coverage",
+    "name": "Event Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-left-duplicates",
+    "name": "Event Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-left-only",
+    "name": "Event Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-left-size",
+    "name": "Event Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-overlap-coefficient",
+    "name": "Event Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-right-coverage",
+    "name": "Event Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-right-duplicates",
+    "name": "Event Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-right-only",
+    "name": "Event Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-right-size",
+    "name": "Event Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-shared-count",
+    "name": "Event Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-subset",
+    "name": "Event Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-superset",
+    "name": "Event Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-symmetric-difference",
+    "name": "Event Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-union",
+    "name": "Event Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "event-permission-set-union-count",
+    "name": "Event Permission Set Union Count",
     "source": true
   },
   {
@@ -19785,6 +20535,106 @@
     "source": true
   },
   {
+    "slug": "library-permission-set-dice",
+    "name": "Library Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-disjoint",
+    "name": "Library Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-equality",
+    "name": "Library Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-intersection",
+    "name": "Library Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-jaccard",
+    "name": "Library Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-left-coverage",
+    "name": "Library Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-left-duplicates",
+    "name": "Library Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-left-only",
+    "name": "Library Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-left-size",
+    "name": "Library Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-overlap-coefficient",
+    "name": "Library Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-right-coverage",
+    "name": "Library Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-right-duplicates",
+    "name": "Library Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-right-only",
+    "name": "Library Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-right-size",
+    "name": "Library Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-shared-count",
+    "name": "Library Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-subset",
+    "name": "Library Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-superset",
+    "name": "Library Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-symmetric-difference",
+    "name": "Library Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-union",
+    "name": "Library Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "library-permission-set-union-count",
+    "name": "Library Permission Set Union Count",
+    "source": true
+  },
+  {
     "slug": "library-policy-text-date-inventory",
     "name": "Library Policy Text Date Inventory",
     "source": true
@@ -21202,6 +22052,106 @@
   {
     "slug": "manufacturing-interval-zero-duration",
     "name": "Manufacturing Interval Zero Duration",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-dice",
+    "name": "Manufacturing Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-disjoint",
+    "name": "Manufacturing Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-equality",
+    "name": "Manufacturing Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-intersection",
+    "name": "Manufacturing Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-jaccard",
+    "name": "Manufacturing Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-left-coverage",
+    "name": "Manufacturing Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-left-duplicates",
+    "name": "Manufacturing Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-left-only",
+    "name": "Manufacturing Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-left-size",
+    "name": "Manufacturing Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-overlap-coefficient",
+    "name": "Manufacturing Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-right-coverage",
+    "name": "Manufacturing Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-right-duplicates",
+    "name": "Manufacturing Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-right-only",
+    "name": "Manufacturing Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-right-size",
+    "name": "Manufacturing Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-shared-count",
+    "name": "Manufacturing Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-subset",
+    "name": "Manufacturing Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-superset",
+    "name": "Manufacturing Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-symmetric-difference",
+    "name": "Manufacturing Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-union",
+    "name": "Manufacturing Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-permission-set-union-count",
+    "name": "Manufacturing Permission Set Union Count",
     "source": true
   },
   {
@@ -24677,6 +25627,106 @@
   {
     "slug": "packaging-interval-zero-duration",
     "name": "Packaging Interval Zero Duration",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-dice",
+    "name": "Packaging Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-disjoint",
+    "name": "Packaging Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-equality",
+    "name": "Packaging Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-intersection",
+    "name": "Packaging Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-jaccard",
+    "name": "Packaging Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-left-coverage",
+    "name": "Packaging Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-left-duplicates",
+    "name": "Packaging Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-left-only",
+    "name": "Packaging Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-left-size",
+    "name": "Packaging Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-overlap-coefficient",
+    "name": "Packaging Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-right-coverage",
+    "name": "Packaging Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-right-duplicates",
+    "name": "Packaging Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-right-only",
+    "name": "Packaging Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-right-size",
+    "name": "Packaging Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-shared-count",
+    "name": "Packaging Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-subset",
+    "name": "Packaging Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-superset",
+    "name": "Packaging Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-symmetric-difference",
+    "name": "Packaging Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-union",
+    "name": "Packaging Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "packaging-permission-set-union-count",
+    "name": "Packaging Permission Set Union Count",
     "source": true
   },
   {
@@ -29515,6 +30565,106 @@
     "source": true
   },
   {
+    "slug": "queue-permission-set-dice",
+    "name": "Queue Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-disjoint",
+    "name": "Queue Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-equality",
+    "name": "Queue Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-intersection",
+    "name": "Queue Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-jaccard",
+    "name": "Queue Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-left-coverage",
+    "name": "Queue Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-left-duplicates",
+    "name": "Queue Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-left-only",
+    "name": "Queue Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-left-size",
+    "name": "Queue Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-overlap-coefficient",
+    "name": "Queue Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-right-coverage",
+    "name": "Queue Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-right-duplicates",
+    "name": "Queue Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-right-only",
+    "name": "Queue Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-right-size",
+    "name": "Queue Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-shared-count",
+    "name": "Queue Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-subset",
+    "name": "Queue Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-superset",
+    "name": "Queue Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-symmetric-difference",
+    "name": "Queue Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-union",
+    "name": "Queue Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "queue-permission-set-union-count",
+    "name": "Queue Permission Set Union Count",
+    "source": true
+  },
+  {
     "slug": "queue-tag-set-dice",
     "name": "Queue Tag Set Dice",
     "source": true
@@ -32292,6 +33442,106 @@
   {
     "slug": "service-outage-faq",
     "name": "Service Outage Faq",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-dice",
+    "name": "Service Permission Set Dice",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-disjoint",
+    "name": "Service Permission Set Disjoint",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-equality",
+    "name": "Service Permission Set Equality",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-intersection",
+    "name": "Service Permission Set Intersection",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-jaccard",
+    "name": "Service Permission Set Jaccard",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-left-coverage",
+    "name": "Service Permission Set Left Coverage",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-left-duplicates",
+    "name": "Service Permission Set Left Duplicates",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-left-only",
+    "name": "Service Permission Set Left Only",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-left-size",
+    "name": "Service Permission Set Left Size",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-overlap-coefficient",
+    "name": "Service Permission Set Overlap Coefficient",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-right-coverage",
+    "name": "Service Permission Set Right Coverage",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-right-duplicates",
+    "name": "Service Permission Set Right Duplicates",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-right-only",
+    "name": "Service Permission Set Right Only",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-right-size",
+    "name": "Service Permission Set Right Size",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-shared-count",
+    "name": "Service Permission Set Shared Count",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-subset",
+    "name": "Service Permission Set Subset",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-superset",
+    "name": "Service Permission Set Superset",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-symmetric-difference",
+    "name": "Service Permission Set Symmetric Difference",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-union",
+    "name": "Service Permission Set Union",
+    "source": true
+  },
+  {
+    "slug": "service-permission-set-union-count",
+    "name": "Service Permission Set Union Count",
     "source": true
   },
   {
