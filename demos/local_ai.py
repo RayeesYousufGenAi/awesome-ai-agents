@@ -4,6 +4,7 @@ from local_model import generate
 
 st.set_page_config(page_title="Local AI Playground")
 st.title("Local AI Playground")
+st.caption("Awesome AI Agents · Curated by [Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.caption("Runs against Ollama on this machine. No cloud API key required.")
 mode = st.selectbox("Workflow", ["Email draft", "Summarize", "Chat"])
 model = st.text_input("Installed Ollama model", "smollm2:135m")
