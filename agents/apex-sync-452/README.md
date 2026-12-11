@@ -1,20 +1,14 @@
-# Apex Sync
+# Ticket status reconciliation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Rust%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Offline deterministic Python CLI utility. No AI model or API required. Illustrative output, not a production safety or financial decision system.
 
-> Scalable Synthesis for Customer Support AI
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-sync-452
-pip install -r requirements.txt
-python app.py
+python app.py '{"source":{"a":"open","b":"closed"},"target":{"a":"closed","c":"open"}}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `{"missing":["b"],"extra":["c"],"changed":["a"]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

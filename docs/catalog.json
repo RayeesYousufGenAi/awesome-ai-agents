@@ -1237,32 +1237,32 @@
   {
     "slug": "apex-sync-452",
     "name": "Apex Sync 452",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-sync-812",
     "name": "Apex Sync 812",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-sync-894",
     "name": "Apex Sync 894",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-tracker",
     "name": "Apex Tracker",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-weaver-715",
     "name": "Apex Weaver 715",
-    "source": false
+    "source": true
   },
   {
     "slug": "apex-wrangler",
     "name": "Apex Wrangler",
-    "source": false
+    "source": true
   },
   {
     "slug": "api-categorical-blank-count",
@@ -2967,12 +2967,12 @@
   {
     "slug": "astral-agent-204",
     "name": "Astral Agent 204",
-    "source": false
+    "source": true
   },
   {
     "slug": "astral-agent-375",
     "name": "Astral Agent 375",
-    "source": false
+    "source": true
   },
   {
     "slug": "astral-agent-473",

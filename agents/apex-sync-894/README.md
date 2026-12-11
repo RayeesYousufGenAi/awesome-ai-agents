@@ -1,20 +1,14 @@
-# Apex Sync
+# Donation receipt reconciliation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Next.js%20Vercel%20AI-blue?style=for-the-badge" />
-</p>
+Offline deterministic Python CLI utility. No AI model or API required. Illustrative output, not a production safety or financial decision system.
 
-> Smart Operations for Non-Profit & ONG AI
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd apex-sync-894
-pip install -r requirements.txt
-python app.py
+python app.py '{"donations":[{"id":"a","cents":100},{"id":"b","cents":200}],"receipts":[{"id":"a","cents":100}]}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `{"unreceipted":[["b",200]],"unmatched":[]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

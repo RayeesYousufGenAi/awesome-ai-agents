@@ -1,20 +1,14 @@
-# Astral Agent
+# CRM normalized email duplicate grouping
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Supabase%20OpenAI-blue?style=for-the-badge" />
-</p>
+Offline deterministic Python CLI utility. No AI model or API required. Illustrative output, not a production safety or financial decision system.
 
-> Autonomous Operations for Salesforce & CRM
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd astral-agent-375
-pip install -r requirements.txt
-python app.py
+python app.py '{"contacts":[{"id":1,"email":" A@x.test "},{"id":2,"email":"a@x.test"}]}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `{"a@x.test":[1,2]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

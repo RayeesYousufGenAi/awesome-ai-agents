@@ -1,20 +1,14 @@
-# Astral Agent
+# NPC event state machine
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Next.js%20Vercel%20AI-blue?style=for-the-badge" />
-</p>
+Offline deterministic Python CLI utility. No AI model or API required. Illustrative output, not a production safety or financial decision system.
 
-> Autonomous Synthesis for Game Development & NPCs
+Run from this directory:
 
-## 🚀 Quick Start
 ```bash
-cd astral-agent-204
-pip install -r requirements.txt
-python app.py
+python app.py '{"initial":"idle","events":["see","lose"],"transitions":{"idle":{"see":"alert"},"alert":{"lose":"idle"}}}'
 ```
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected JSON: `["idle","alert","idle"]`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
