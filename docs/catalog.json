@@ -445,6 +445,56 @@
     "source": true
   },
   {
+    "slug": "advertising-review-dependency-blocked-tasks",
+    "name": "Advertising Review Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-critical-path",
+    "name": "Advertising Review Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-cycle-detection",
+    "name": "Advertising Review Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-dependency-depth",
+    "name": "Advertising Review Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-leaf-tasks",
+    "name": "Advertising Review Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-parallel-levels",
+    "name": "Advertising Review Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-ready-tasks",
+    "name": "Advertising Review Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-root-tasks",
+    "name": "Advertising Review Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-topological-order",
+    "name": "Advertising Review Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "advertising-review-dependency-total-effort",
+    "name": "Advertising Review Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "agent-master-template",
     "name": "Agent Master Template",
     "source": true
@@ -832,6 +882,106 @@
   {
     "slug": "api-pagination-audit",
     "name": "Api Pagination Audit",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-blocked-tasks",
+    "name": "Api Release Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-critical-path",
+    "name": "Api Release Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-cycle-detection",
+    "name": "Api Release Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-dependency-depth",
+    "name": "Api Release Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-leaf-tasks",
+    "name": "Api Release Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-parallel-levels",
+    "name": "Api Release Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-ready-tasks",
+    "name": "Api Release Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-root-tasks",
+    "name": "Api Release Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-topological-order",
+    "name": "Api Release Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "api-release-dependency-total-effort",
+    "name": "Api Release Dependency Total Effort",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-blocked-tasks",
+    "name": "Appointment Booking Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-critical-path",
+    "name": "Appointment Booking Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-cycle-detection",
+    "name": "Appointment Booking Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-dependency-depth",
+    "name": "Appointment Booking Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-leaf-tasks",
+    "name": "Appointment Booking Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-parallel-levels",
+    "name": "Appointment Booking Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-ready-tasks",
+    "name": "Appointment Booking Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-root-tasks",
+    "name": "Appointment Booking Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-topological-order",
+    "name": "Appointment Booking Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "appointment-booking-dependency-total-effort",
+    "name": "Appointment Booking Dependency Total Effort",
     "source": true
   },
   {
@@ -1525,6 +1675,56 @@
     "source": true
   },
   {
+    "slug": "booking-confirmation-dependency-blocked-tasks",
+    "name": "Booking Confirmation Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-critical-path",
+    "name": "Booking Confirmation Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-cycle-detection",
+    "name": "Booking Confirmation Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-dependency-depth",
+    "name": "Booking Confirmation Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-leaf-tasks",
+    "name": "Booking Confirmation Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-parallel-levels",
+    "name": "Booking Confirmation Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-ready-tasks",
+    "name": "Booking Confirmation Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-root-tasks",
+    "name": "Booking Confirmation Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-topological-order",
+    "name": "Booking Confirmation Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "booking-confirmation-dependency-total-effort",
+    "name": "Booking Confirmation Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "booking-value-series-consecutive-deltas",
     "name": "Booking Value Series Consecutive Deltas",
     "source": true
@@ -1710,6 +1910,56 @@
     "source": true
   },
   {
+    "slug": "build-release-dependency-blocked-tasks",
+    "name": "Build Release Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-critical-path",
+    "name": "Build Release Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-cycle-detection",
+    "name": "Build Release Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-dependency-depth",
+    "name": "Build Release Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-leaf-tasks",
+    "name": "Build Release Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-parallel-levels",
+    "name": "Build Release Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-ready-tasks",
+    "name": "Build Release Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-root-tasks",
+    "name": "Build Release Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-topological-order",
+    "name": "Build Release Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "build-release-dependency-total-effort",
+    "name": "Build Release Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "building-access-register",
     "name": "Building Access Register",
     "source": true
@@ -1782,6 +2032,56 @@
   {
     "slug": "campaign-attribution-review",
     "name": "Campaign Attribution Review",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-blocked-tasks",
+    "name": "Campaign Launch Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-critical-path",
+    "name": "Campaign Launch Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-cycle-detection",
+    "name": "Campaign Launch Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-dependency-depth",
+    "name": "Campaign Launch Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-leaf-tasks",
+    "name": "Campaign Launch Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-parallel-levels",
+    "name": "Campaign Launch Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-ready-tasks",
+    "name": "Campaign Launch Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-root-tasks",
+    "name": "Campaign Launch Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-topological-order",
+    "name": "Campaign Launch Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "campaign-launch-dependency-total-effort",
+    "name": "Campaign Launch Dependency Total Effort",
     "source": true
   },
   {
@@ -2002,6 +2302,56 @@
   {
     "slug": "classroom-resource-review",
     "name": "Classroom Resource Review",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-blocked-tasks",
+    "name": "Clinic Registration Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-critical-path",
+    "name": "Clinic Registration Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-cycle-detection",
+    "name": "Clinic Registration Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-dependency-depth",
+    "name": "Clinic Registration Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-leaf-tasks",
+    "name": "Clinic Registration Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-parallel-levels",
+    "name": "Clinic Registration Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-ready-tasks",
+    "name": "Clinic Registration Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-root-tasks",
+    "name": "Clinic Registration Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-topological-order",
+    "name": "Clinic Registration Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "clinic-registration-dependency-total-effort",
+    "name": "Clinic Registration Dependency Total Effort",
     "source": true
   },
   {
@@ -2940,8 +3290,108 @@
     "source": true
   },
   {
+    "slug": "course-publication-dependency-blocked-tasks",
+    "name": "Course Publication Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-critical-path",
+    "name": "Course Publication Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-cycle-detection",
+    "name": "Course Publication Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-dependency-depth",
+    "name": "Course Publication Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-leaf-tasks",
+    "name": "Course Publication Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-parallel-levels",
+    "name": "Course Publication Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-ready-tasks",
+    "name": "Course Publication Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-root-tasks",
+    "name": "Course Publication Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-topological-order",
+    "name": "Course Publication Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "course-publication-dependency-total-effort",
+    "name": "Course Publication Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "cover-letter",
     "name": "Cover Letter",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-blocked-tasks",
+    "name": "Cpu Upgrade Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-critical-path",
+    "name": "Cpu Upgrade Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-cycle-detection",
+    "name": "Cpu Upgrade Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-dependency-depth",
+    "name": "Cpu Upgrade Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-leaf-tasks",
+    "name": "Cpu Upgrade Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-parallel-levels",
+    "name": "Cpu Upgrade Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-ready-tasks",
+    "name": "Cpu Upgrade Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-root-tasks",
+    "name": "Cpu Upgrade Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-topological-order",
+    "name": "Cpu Upgrade Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "cpu-upgrade-dependency-total-effort",
+    "name": "Cpu Upgrade Dependency Total Effort",
     "source": true
   },
   {
@@ -3142,6 +3592,56 @@
   {
     "slug": "customer-feedback-theme-map",
     "name": "Customer Feedback Theme Map",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-blocked-tasks",
+    "name": "Customer Onboarding Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-critical-path",
+    "name": "Customer Onboarding Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-cycle-detection",
+    "name": "Customer Onboarding Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-dependency-depth",
+    "name": "Customer Onboarding Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-leaf-tasks",
+    "name": "Customer Onboarding Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-parallel-levels",
+    "name": "Customer Onboarding Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-ready-tasks",
+    "name": "Customer Onboarding Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-root-tasks",
+    "name": "Customer Onboarding Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-topological-order",
+    "name": "Customer Onboarding Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "customer-onboarding-dependency-total-effort",
+    "name": "Customer Onboarding Dependency Total Effort",
     "source": true
   },
   {
@@ -3695,6 +4195,56 @@
     "source": true
   },
   {
+    "slug": "database-migration-dependency-blocked-tasks",
+    "name": "Database Migration Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-critical-path",
+    "name": "Database Migration Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-cycle-detection",
+    "name": "Database Migration Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-dependency-depth",
+    "name": "Database Migration Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-leaf-tasks",
+    "name": "Database Migration Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-parallel-levels",
+    "name": "Database Migration Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-ready-tasks",
+    "name": "Database Migration Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-root-tasks",
+    "name": "Database Migration Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-topological-order",
+    "name": "Database Migration Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "database-migration-dependency-total-effort",
+    "name": "Database Migration Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "database-migration-review",
     "name": "Database Migration Review",
     "source": true
@@ -3822,6 +4372,56 @@
   {
     "slug": "delivery-route-exception",
     "name": "Delivery Route Exception",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-blocked-tasks",
+    "name": "Delivery Routing Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-critical-path",
+    "name": "Delivery Routing Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-cycle-detection",
+    "name": "Delivery Routing Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-dependency-depth",
+    "name": "Delivery Routing Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-leaf-tasks",
+    "name": "Delivery Routing Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-parallel-levels",
+    "name": "Delivery Routing Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-ready-tasks",
+    "name": "Delivery Routing Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-root-tasks",
+    "name": "Delivery Routing Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-topological-order",
+    "name": "Delivery Routing Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "delivery-routing-dependency-total-effort",
+    "name": "Delivery Routing Dependency Total Effort",
     "source": true
   },
   {
@@ -4182,6 +4782,56 @@
   {
     "slug": "donation-csv-zero-values",
     "name": "Donation Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-blocked-tasks",
+    "name": "Donation Processing Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-critical-path",
+    "name": "Donation Processing Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-cycle-detection",
+    "name": "Donation Processing Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-dependency-depth",
+    "name": "Donation Processing Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-leaf-tasks",
+    "name": "Donation Processing Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-parallel-levels",
+    "name": "Donation Processing Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-ready-tasks",
+    "name": "Donation Processing Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-root-tasks",
+    "name": "Donation Processing Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-topological-order",
+    "name": "Donation Processing Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "donation-processing-dependency-total-effort",
+    "name": "Donation Processing Dependency Total Effort",
     "source": true
   },
   {
@@ -4700,6 +5350,56 @@
     "source": false
   },
   {
+    "slug": "email-campaign-dependency-blocked-tasks",
+    "name": "Email Campaign Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-critical-path",
+    "name": "Email Campaign Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-cycle-detection",
+    "name": "Email Campaign Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-dependency-depth",
+    "name": "Email Campaign Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-leaf-tasks",
+    "name": "Email Campaign Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-parallel-levels",
+    "name": "Email Campaign Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-ready-tasks",
+    "name": "Email Campaign Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-root-tasks",
+    "name": "Email Campaign Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-topological-order",
+    "name": "Email Campaign Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "email-campaign-dependency-total-effort",
+    "name": "Email Campaign Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "email-click-rate",
     "name": "Email Click Rate",
     "source": true
@@ -4877,6 +5577,56 @@
   {
     "slug": "employee-offboarding-checklist",
     "name": "Employee Offboarding Checklist",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-blocked-tasks",
+    "name": "Energy Audit Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-critical-path",
+    "name": "Energy Audit Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-cycle-detection",
+    "name": "Energy Audit Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-dependency-depth",
+    "name": "Energy Audit Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-leaf-tasks",
+    "name": "Energy Audit Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-parallel-levels",
+    "name": "Energy Audit Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-ready-tasks",
+    "name": "Energy Audit Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-root-tasks",
+    "name": "Energy Audit Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-topological-order",
+    "name": "Energy Audit Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "energy-audit-dependency-total-effort",
+    "name": "Energy Audit Dependency Total Effort",
     "source": true
   },
   {
@@ -5280,6 +6030,56 @@
     "source": true
   },
   {
+    "slug": "event-registration-dependency-blocked-tasks",
+    "name": "Event Registration Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-critical-path",
+    "name": "Event Registration Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-cycle-detection",
+    "name": "Event Registration Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-dependency-depth",
+    "name": "Event Registration Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-leaf-tasks",
+    "name": "Event Registration Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-parallel-levels",
+    "name": "Event Registration Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-ready-tasks",
+    "name": "Event Registration Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-root-tasks",
+    "name": "Event Registration Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-topological-order",
+    "name": "Event Registration Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "event-registration-dependency-total-effort",
+    "name": "Event Registration Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "event-registration-reconcile-changed-values",
     "name": "Event Registration Reconcile Changed Values",
     "source": true
@@ -5652,6 +6452,56 @@
   {
     "slug": "flashcard-gen",
     "name": "Flashcard Gen",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-blocked-tasks",
+    "name": "Fleet Inspection Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-critical-path",
+    "name": "Fleet Inspection Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-cycle-detection",
+    "name": "Fleet Inspection Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-dependency-depth",
+    "name": "Fleet Inspection Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-leaf-tasks",
+    "name": "Fleet Inspection Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-parallel-levels",
+    "name": "Fleet Inspection Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-ready-tasks",
+    "name": "Fleet Inspection Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-root-tasks",
+    "name": "Fleet Inspection Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-topological-order",
+    "name": "Fleet Inspection Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "fleet-inspection-dependency-total-effort",
+    "name": "Fleet Inspection Dependency Total Effort",
     "source": true
   },
   {
@@ -6042,6 +6892,56 @@
   {
     "slug": "fuel-reconcile-value-frequency",
     "name": "Fuel Reconcile Value Frequency",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-blocked-tasks",
+    "name": "Fuel Reconciliation Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-critical-path",
+    "name": "Fuel Reconciliation Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-cycle-detection",
+    "name": "Fuel Reconciliation Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-dependency-depth",
+    "name": "Fuel Reconciliation Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-leaf-tasks",
+    "name": "Fuel Reconciliation Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-parallel-levels",
+    "name": "Fuel Reconciliation Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-ready-tasks",
+    "name": "Fuel Reconciliation Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-root-tasks",
+    "name": "Fuel Reconciliation Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-topological-order",
+    "name": "Fuel Reconciliation Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "fuel-reconciliation-dependency-total-effort",
+    "name": "Fuel Reconciliation Dependency Total Effort",
     "source": true
   },
   {
@@ -6512,6 +7412,56 @@
   {
     "slug": "hotel-booking-reconcile-value-frequency",
     "name": "Hotel Booking Reconcile Value Frequency",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-blocked-tasks",
+    "name": "Hotel Checkin Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-critical-path",
+    "name": "Hotel Checkin Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-cycle-detection",
+    "name": "Hotel Checkin Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-dependency-depth",
+    "name": "Hotel Checkin Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-leaf-tasks",
+    "name": "Hotel Checkin Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-parallel-levels",
+    "name": "Hotel Checkin Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-ready-tasks",
+    "name": "Hotel Checkin Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-root-tasks",
+    "name": "Hotel Checkin Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-topological-order",
+    "name": "Hotel Checkin Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "hotel-checkin-dependency-total-effort",
+    "name": "Hotel Checkin Dependency Total Effort",
     "source": true
   },
   {
@@ -7080,6 +8030,56 @@
     "source": true
   },
   {
+    "slug": "incident-response-dependency-blocked-tasks",
+    "name": "Incident Response Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-critical-path",
+    "name": "Incident Response Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-cycle-detection",
+    "name": "Incident Response Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-dependency-depth",
+    "name": "Incident Response Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-leaf-tasks",
+    "name": "Incident Response Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-parallel-levels",
+    "name": "Incident Response Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-ready-tasks",
+    "name": "Incident Response Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-root-tasks",
+    "name": "Incident Response Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-topological-order",
+    "name": "Incident Response Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "incident-response-dependency-total-effort",
+    "name": "Incident Response Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "index-term-review",
     "name": "Index Term Review",
     "source": true
@@ -7320,6 +8320,56 @@
     "source": true
   },
   {
+    "slug": "inventory-count-dependency-blocked-tasks",
+    "name": "Inventory Count Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-critical-path",
+    "name": "Inventory Count Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-cycle-detection",
+    "name": "Inventory Count Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-dependency-depth",
+    "name": "Inventory Count Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-leaf-tasks",
+    "name": "Inventory Count Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-parallel-levels",
+    "name": "Inventory Count Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-ready-tasks",
+    "name": "Inventory Count Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-root-tasks",
+    "name": "Inventory Count Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-topological-order",
+    "name": "Inventory Count Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "inventory-count-dependency-total-effort",
+    "name": "Inventory Count Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "inventory-csv-date-range",
     "name": "Inventory Csv Date Range",
     "source": true
@@ -7537,6 +8587,56 @@
   {
     "slug": "invoice-amount-series-zero-count",
     "name": "Invoice Amount Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-blocked-tasks",
+    "name": "Invoice Approval Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-critical-path",
+    "name": "Invoice Approval Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-cycle-detection",
+    "name": "Invoice Approval Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-dependency-depth",
+    "name": "Invoice Approval Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-leaf-tasks",
+    "name": "Invoice Approval Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-parallel-levels",
+    "name": "Invoice Approval Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-ready-tasks",
+    "name": "Invoice Approval Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-root-tasks",
+    "name": "Invoice Approval Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-topological-order",
+    "name": "Invoice Approval Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "invoice-approval-dependency-total-effort",
+    "name": "Invoice Approval Dependency Total Effort",
     "source": true
   },
   {
@@ -7880,6 +8980,56 @@
     "source": true
   },
   {
+    "slug": "library-acquisition-dependency-blocked-tasks",
+    "name": "Library Acquisition Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-critical-path",
+    "name": "Library Acquisition Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-cycle-detection",
+    "name": "Library Acquisition Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-dependency-depth",
+    "name": "Library Acquisition Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-leaf-tasks",
+    "name": "Library Acquisition Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-parallel-levels",
+    "name": "Library Acquisition Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-ready-tasks",
+    "name": "Library Acquisition Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-root-tasks",
+    "name": "Library Acquisition Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-topological-order",
+    "name": "Library Acquisition Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "library-acquisition-dependency-total-effort",
+    "name": "Library Acquisition Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "library-acquisition-review",
     "name": "Library Acquisition Review",
     "source": true
@@ -8215,6 +9365,56 @@
     "source": true
   },
   {
+    "slug": "machine-maintenance-dependency-blocked-tasks",
+    "name": "Machine Maintenance Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-critical-path",
+    "name": "Machine Maintenance Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-cycle-detection",
+    "name": "Machine Maintenance Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-dependency-depth",
+    "name": "Machine Maintenance Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-leaf-tasks",
+    "name": "Machine Maintenance Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-parallel-levels",
+    "name": "Machine Maintenance Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-ready-tasks",
+    "name": "Machine Maintenance Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-root-tasks",
+    "name": "Machine Maintenance Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-topological-order",
+    "name": "Machine Maintenance Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "machine-maintenance-dependency-total-effort",
+    "name": "Machine Maintenance Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "machine-maintenance-plan",
     "name": "Machine Maintenance Plan",
     "source": true
@@ -8502,6 +9702,56 @@
   {
     "slug": "manufacturing-handover-readiness-check",
     "name": "Manufacturing Handover Readiness Check",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-blocked-tasks",
+    "name": "Manufacturing Inspection Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-critical-path",
+    "name": "Manufacturing Inspection Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-cycle-detection",
+    "name": "Manufacturing Inspection Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-dependency-depth",
+    "name": "Manufacturing Inspection Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-leaf-tasks",
+    "name": "Manufacturing Inspection Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-parallel-levels",
+    "name": "Manufacturing Inspection Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-ready-tasks",
+    "name": "Manufacturing Inspection Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-root-tasks",
+    "name": "Manufacturing Inspection Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-topological-order",
+    "name": "Manufacturing Inspection Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "manufacturing-inspection-dependency-total-effort",
+    "name": "Manufacturing Inspection Dependency Total Effort",
     "source": true
   },
   {
@@ -8825,6 +10075,56 @@
     "source": true
   },
   {
+    "slug": "memory-upgrade-dependency-blocked-tasks",
+    "name": "Memory Upgrade Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-critical-path",
+    "name": "Memory Upgrade Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-cycle-detection",
+    "name": "Memory Upgrade Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-dependency-depth",
+    "name": "Memory Upgrade Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-leaf-tasks",
+    "name": "Memory Upgrade Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-parallel-levels",
+    "name": "Memory Upgrade Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-ready-tasks",
+    "name": "Memory Upgrade Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-root-tasks",
+    "name": "Memory Upgrade Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-topological-order",
+    "name": "Memory Upgrade Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "memory-upgrade-dependency-total-effort",
+    "name": "Memory Upgrade Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "memory-usage-series-consecutive-deltas",
     "name": "Memory Usage Series Consecutive Deltas",
     "source": true
@@ -9002,6 +10302,56 @@
   {
     "slug": "network-capacity-evidence",
     "name": "Network Capacity Evidence",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-blocked-tasks",
+    "name": "Network Change Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-critical-path",
+    "name": "Network Change Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-cycle-detection",
+    "name": "Network Change Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-dependency-depth",
+    "name": "Network Change Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-leaf-tasks",
+    "name": "Network Change Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-parallel-levels",
+    "name": "Network Change Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-ready-tasks",
+    "name": "Network Change Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-root-tasks",
+    "name": "Network Change Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-topological-order",
+    "name": "Network Change Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "network-change-dependency-total-effort",
+    "name": "Network Change Dependency Total Effort",
     "source": true
   },
   {
@@ -9830,6 +11180,56 @@
     "source": true
   },
   {
+    "slug": "order-fulfillment-dependency-blocked-tasks",
+    "name": "Order Fulfillment Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-critical-path",
+    "name": "Order Fulfillment Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-cycle-detection",
+    "name": "Order Fulfillment Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-dependency-depth",
+    "name": "Order Fulfillment Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-leaf-tasks",
+    "name": "Order Fulfillment Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-parallel-levels",
+    "name": "Order Fulfillment Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-ready-tasks",
+    "name": "Order Fulfillment Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-root-tasks",
+    "name": "Order Fulfillment Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-topological-order",
+    "name": "Order Fulfillment Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "order-fulfillment-dependency-total-effort",
+    "name": "Order Fulfillment Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "order-value-series-consecutive-deltas",
     "name": "Order Value Series Consecutive Deltas",
     "source": true
@@ -9930,8 +11330,108 @@
     "source": true
   },
   {
+    "slug": "packaging-review-dependency-blocked-tasks",
+    "name": "Packaging Review Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-critical-path",
+    "name": "Packaging Review Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-cycle-detection",
+    "name": "Packaging Review Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-dependency-depth",
+    "name": "Packaging Review Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-leaf-tasks",
+    "name": "Packaging Review Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-parallel-levels",
+    "name": "Packaging Review Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-ready-tasks",
+    "name": "Packaging Review Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-root-tasks",
+    "name": "Packaging Review Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-topological-order",
+    "name": "Packaging Review Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "packaging-review-dependency-total-effort",
+    "name": "Packaging Review Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "packing-list-reconcile",
     "name": "Packing List Reconcile",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-blocked-tasks",
+    "name": "Parcel Delivery Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-critical-path",
+    "name": "Parcel Delivery Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-cycle-detection",
+    "name": "Parcel Delivery Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-dependency-depth",
+    "name": "Parcel Delivery Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-leaf-tasks",
+    "name": "Parcel Delivery Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-parallel-levels",
+    "name": "Parcel Delivery Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-ready-tasks",
+    "name": "Parcel Delivery Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-root-tasks",
+    "name": "Parcel Delivery Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-topological-order",
+    "name": "Parcel Delivery Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "parcel-delivery-dependency-total-effort",
+    "name": "Parcel Delivery Dependency Total Effort",
     "source": true
   },
   {
@@ -10855,6 +12355,56 @@
     "source": true
   },
   {
+    "slug": "production-planning-dependency-blocked-tasks",
+    "name": "Production Planning Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-critical-path",
+    "name": "Production Planning Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-cycle-detection",
+    "name": "Production Planning Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-dependency-depth",
+    "name": "Production Planning Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-leaf-tasks",
+    "name": "Production Planning Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-parallel-levels",
+    "name": "Production Planning Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-ready-tasks",
+    "name": "Production Planning Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-root-tasks",
+    "name": "Production Planning Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-topological-order",
+    "name": "Production Planning Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "production-planning-dependency-total-effort",
+    "name": "Production Planning Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "production-run-csv-date-range",
     "name": "Production Run Csv Date Range",
     "source": true
@@ -10957,6 +12507,56 @@
   {
     "slug": "project-charter-text-word-count",
     "name": "Project Charter Text Word Count",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-blocked-tasks",
+    "name": "Project Delivery Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-critical-path",
+    "name": "Project Delivery Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-cycle-detection",
+    "name": "Project Delivery Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-dependency-depth",
+    "name": "Project Delivery Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-leaf-tasks",
+    "name": "Project Delivery Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-parallel-levels",
+    "name": "Project Delivery Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-ready-tasks",
+    "name": "Project Delivery Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-root-tasks",
+    "name": "Project Delivery Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-topological-order",
+    "name": "Project Delivery Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "project-delivery-dependency-total-effort",
+    "name": "Project Delivery Dependency Total Effort",
     "source": true
   },
   {
@@ -11545,6 +13145,56 @@
     "source": true
   },
   {
+    "slug": "purchase-approval-dependency-blocked-tasks",
+    "name": "Purchase Approval Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-critical-path",
+    "name": "Purchase Approval Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-cycle-detection",
+    "name": "Purchase Approval Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-dependency-depth",
+    "name": "Purchase Approval Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-leaf-tasks",
+    "name": "Purchase Approval Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-parallel-levels",
+    "name": "Purchase Approval Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-ready-tasks",
+    "name": "Purchase Approval Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-root-tasks",
+    "name": "Purchase Approval Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-topological-order",
+    "name": "Purchase Approval Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "purchase-approval-dependency-total-effort",
+    "name": "Purchase Approval Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "purchase-approval-review",
     "name": "Purchase Approval Review",
     "source": true
@@ -12065,6 +13715,56 @@
     "source": true
   },
   {
+    "slug": "queue-maintenance-dependency-blocked-tasks",
+    "name": "Queue Maintenance Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-critical-path",
+    "name": "Queue Maintenance Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-cycle-detection",
+    "name": "Queue Maintenance Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-dependency-depth",
+    "name": "Queue Maintenance Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-leaf-tasks",
+    "name": "Queue Maintenance Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-parallel-levels",
+    "name": "Queue Maintenance Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-ready-tasks",
+    "name": "Queue Maintenance Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-root-tasks",
+    "name": "Queue Maintenance Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-topological-order",
+    "name": "Queue Maintenance Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "queue-maintenance-dependency-total-effort",
+    "name": "Queue Maintenance Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "quick-ratio-calculator",
     "name": "Quick Ratio Calculator",
     "source": true
@@ -12262,6 +13962,56 @@
   {
     "slug": "refund-record-json-unknown-keys",
     "name": "Refund Record Json Unknown Keys",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-blocked-tasks",
+    "name": "Refund Review Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-critical-path",
+    "name": "Refund Review Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-cycle-detection",
+    "name": "Refund Review Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-dependency-depth",
+    "name": "Refund Review Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-leaf-tasks",
+    "name": "Refund Review Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-parallel-levels",
+    "name": "Refund Review Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-ready-tasks",
+    "name": "Refund Review Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-root-tasks",
+    "name": "Refund Review Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-topological-order",
+    "name": "Refund Review Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "refund-review-dependency-total-effort",
+    "name": "Refund Review Dependency Total Effort",
     "source": true
   },
   {
@@ -12875,6 +14625,56 @@
     "source": true
   },
   {
+    "slug": "retail-opening-dependency-blocked-tasks",
+    "name": "Retail Opening Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-critical-path",
+    "name": "Retail Opening Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-cycle-detection",
+    "name": "Retail Opening Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-dependency-depth",
+    "name": "Retail Opening Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-leaf-tasks",
+    "name": "Retail Opening Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-parallel-levels",
+    "name": "Retail Opening Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-ready-tasks",
+    "name": "Retail Opening Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-root-tasks",
+    "name": "Retail Opening Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-topological-order",
+    "name": "Retail Opening Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "retail-opening-dependency-total-effort",
+    "name": "Retail Opening Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "retail-planogram-review",
     "name": "Retail Planogram Review",
     "source": true
@@ -13345,6 +15145,56 @@
     "source": true
   },
   {
+    "slug": "service-request-dependency-blocked-tasks",
+    "name": "Service Request Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-critical-path",
+    "name": "Service Request Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-cycle-detection",
+    "name": "Service Request Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-dependency-depth",
+    "name": "Service Request Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-leaf-tasks",
+    "name": "Service Request Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-parallel-levels",
+    "name": "Service Request Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-ready-tasks",
+    "name": "Service Request Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-root-tasks",
+    "name": "Service Request Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-topological-order",
+    "name": "Service Request Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "service-request-dependency-total-effort",
+    "name": "Service Request Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "service-request-json-duplicate-ids",
     "name": "Service Request Json Duplicate Ids",
     "source": true
@@ -13502,6 +15352,56 @@
   {
     "slug": "shipment-csv-zero-values",
     "name": "Shipment Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-blocked-tasks",
+    "name": "Shipment Dispatch Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-critical-path",
+    "name": "Shipment Dispatch Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-cycle-detection",
+    "name": "Shipment Dispatch Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-dependency-depth",
+    "name": "Shipment Dispatch Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-leaf-tasks",
+    "name": "Shipment Dispatch Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-parallel-levels",
+    "name": "Shipment Dispatch Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-ready-tasks",
+    "name": "Shipment Dispatch Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-root-tasks",
+    "name": "Shipment Dispatch Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-topological-order",
+    "name": "Shipment Dispatch Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "shipment-dispatch-dependency-total-effort",
+    "name": "Shipment Dispatch Dependency Total Effort",
     "source": true
   },
   {
@@ -14025,6 +15925,56 @@
     "source": true
   },
   {
+    "slug": "storage-migration-dependency-blocked-tasks",
+    "name": "Storage Migration Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-critical-path",
+    "name": "Storage Migration Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-cycle-detection",
+    "name": "Storage Migration Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-dependency-depth",
+    "name": "Storage Migration Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-leaf-tasks",
+    "name": "Storage Migration Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-parallel-levels",
+    "name": "Storage Migration Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-ready-tasks",
+    "name": "Storage Migration Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-root-tasks",
+    "name": "Storage Migration Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-topological-order",
+    "name": "Storage Migration Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "storage-migration-dependency-total-effort",
+    "name": "Storage Migration Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "storage-usage-series-consecutive-deltas",
     "name": "Storage Usage Series Consecutive Deltas",
     "source": true
@@ -14077,6 +16027,56 @@
   {
     "slug": "store-closing-checklist",
     "name": "Store Closing Checklist",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-blocked-tasks",
+    "name": "Store Closing Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-critical-path",
+    "name": "Store Closing Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-cycle-detection",
+    "name": "Store Closing Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-dependency-depth",
+    "name": "Store Closing Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-leaf-tasks",
+    "name": "Store Closing Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-parallel-levels",
+    "name": "Store Closing Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-ready-tasks",
+    "name": "Store Closing Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-root-tasks",
+    "name": "Store Closing Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-topological-order",
+    "name": "Store Closing Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "store-closing-dependency-total-effort",
+    "name": "Store Closing Dependency Total Effort",
     "source": true
   },
   {
@@ -14312,6 +16312,56 @@
   {
     "slug": "subscription-record-json-unknown-keys",
     "name": "Subscription Record Json Unknown Keys",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-blocked-tasks",
+    "name": "Subscription Renewal Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-critical-path",
+    "name": "Subscription Renewal Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-cycle-detection",
+    "name": "Subscription Renewal Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-dependency-depth",
+    "name": "Subscription Renewal Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-leaf-tasks",
+    "name": "Subscription Renewal Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-parallel-levels",
+    "name": "Subscription Renewal Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-ready-tasks",
+    "name": "Subscription Renewal Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-root-tasks",
+    "name": "Subscription Renewal Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-topological-order",
+    "name": "Subscription Renewal Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "subscription-renewal-dependency-total-effort",
+    "name": "Subscription Renewal Dependency Total Effort",
     "source": true
   },
   {
@@ -14595,6 +16645,56 @@
     "source": true
   },
   {
+    "slug": "supplier-qualification-dependency-blocked-tasks",
+    "name": "Supplier Qualification Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-critical-path",
+    "name": "Supplier Qualification Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-cycle-detection",
+    "name": "Supplier Qualification Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-dependency-depth",
+    "name": "Supplier Qualification Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-leaf-tasks",
+    "name": "Supplier Qualification Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-parallel-levels",
+    "name": "Supplier Qualification Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-ready-tasks",
+    "name": "Supplier Qualification Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-root-tasks",
+    "name": "Supplier Qualification Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-topological-order",
+    "name": "Supplier Qualification Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "supplier-qualification-dependency-total-effort",
+    "name": "Supplier Qualification Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "supplier-reconcile-changed-values",
     "name": "Supplier Reconcile Changed Values",
     "source": true
@@ -14692,6 +16792,56 @@
   {
     "slug": "support-article-text-word-count",
     "name": "Support Article Text Word Count",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-blocked-tasks",
+    "name": "Support Escalation Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-critical-path",
+    "name": "Support Escalation Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-cycle-detection",
+    "name": "Support Escalation Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-dependency-depth",
+    "name": "Support Escalation Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-leaf-tasks",
+    "name": "Support Escalation Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-parallel-levels",
+    "name": "Support Escalation Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-ready-tasks",
+    "name": "Support Escalation Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-root-tasks",
+    "name": "Support Escalation Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-topological-order",
+    "name": "Support Escalation Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "support-escalation-dependency-total-effort",
+    "name": "Support Escalation Dependency Total Effort",
     "source": true
   },
   {
@@ -14867,6 +17017,56 @@
   {
     "slug": "survey-question-bias-review",
     "name": "Survey Question Bias Review",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-blocked-tasks",
+    "name": "Survey Review Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-critical-path",
+    "name": "Survey Review Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-cycle-detection",
+    "name": "Survey Review Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-dependency-depth",
+    "name": "Survey Review Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-leaf-tasks",
+    "name": "Survey Review Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-parallel-levels",
+    "name": "Survey Review Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-ready-tasks",
+    "name": "Survey Review Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-root-tasks",
+    "name": "Survey Review Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-topological-order",
+    "name": "Survey Review Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "survey-review-dependency-total-effort",
+    "name": "Survey Review Dependency Total Effort",
     "source": true
   },
   {
@@ -15160,6 +17360,56 @@
     "source": true
   },
   {
+    "slug": "task-handoff-dependency-blocked-tasks",
+    "name": "Task Handoff Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-critical-path",
+    "name": "Task Handoff Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-cycle-detection",
+    "name": "Task Handoff Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-dependency-depth",
+    "name": "Task Handoff Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-leaf-tasks",
+    "name": "Task Handoff Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-parallel-levels",
+    "name": "Task Handoff Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-ready-tasks",
+    "name": "Task Handoff Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-root-tasks",
+    "name": "Task Handoff Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-topological-order",
+    "name": "Task Handoff Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "task-handoff-dependency-total-effort",
+    "name": "Task Handoff Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "tax-assistant",
     "name": "Tax Assistant",
     "source": true
@@ -15372,6 +17622,56 @@
   {
     "slug": "test-execution-csv-zero-values",
     "name": "Test Execution Csv Zero Values",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-blocked-tasks",
+    "name": "Test Execution Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-critical-path",
+    "name": "Test Execution Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-cycle-detection",
+    "name": "Test Execution Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-dependency-depth",
+    "name": "Test Execution Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-leaf-tasks",
+    "name": "Test Execution Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-parallel-levels",
+    "name": "Test Execution Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-ready-tasks",
+    "name": "Test Execution Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-root-tasks",
+    "name": "Test Execution Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-topological-order",
+    "name": "Test Execution Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "test-execution-dependency-total-effort",
+    "name": "Test Execution Dependency Total Effort",
     "source": true
   },
   {
@@ -15592,6 +17892,56 @@
   {
     "slug": "training-curriculum-gap",
     "name": "Training Curriculum Gap",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-blocked-tasks",
+    "name": "Training Enrollment Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-critical-path",
+    "name": "Training Enrollment Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-cycle-detection",
+    "name": "Training Enrollment Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-dependency-depth",
+    "name": "Training Enrollment Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-leaf-tasks",
+    "name": "Training Enrollment Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-parallel-levels",
+    "name": "Training Enrollment Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-ready-tasks",
+    "name": "Training Enrollment Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-root-tasks",
+    "name": "Training Enrollment Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-topological-order",
+    "name": "Training Enrollment Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "training-enrollment-dependency-total-effort",
+    "name": "Training Enrollment Dependency Total Effort",
     "source": true
   },
   {
@@ -16860,6 +19210,56 @@
     "source": true
   },
   {
+    "slug": "warehouse-picking-dependency-blocked-tasks",
+    "name": "Warehouse Picking Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-critical-path",
+    "name": "Warehouse Picking Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-cycle-detection",
+    "name": "Warehouse Picking Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-dependency-depth",
+    "name": "Warehouse Picking Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-leaf-tasks",
+    "name": "Warehouse Picking Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-parallel-levels",
+    "name": "Warehouse Picking Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-ready-tasks",
+    "name": "Warehouse Picking Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-root-tasks",
+    "name": "Warehouse Picking Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-topological-order",
+    "name": "Warehouse Picking Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "warehouse-picking-dependency-total-effort",
+    "name": "Warehouse Picking Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "warehouse-procedure-text-date-inventory",
     "name": "Warehouse Procedure Text Date Inventory",
     "source": true
@@ -17045,6 +19445,56 @@
     "source": true
   },
   {
+    "slug": "water-audit-dependency-blocked-tasks",
+    "name": "Water Audit Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-critical-path",
+    "name": "Water Audit Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-cycle-detection",
+    "name": "Water Audit Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-dependency-depth",
+    "name": "Water Audit Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-leaf-tasks",
+    "name": "Water Audit Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-parallel-levels",
+    "name": "Water Audit Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-ready-tasks",
+    "name": "Water Audit Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-root-tasks",
+    "name": "Water Audit Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-topological-order",
+    "name": "Water Audit Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "water-audit-dependency-total-effort",
+    "name": "Water Audit Dependency Total Effort",
+    "source": true
+  },
+  {
     "slug": "water-loss-review",
     "name": "Water Loss Review",
     "source": true
@@ -17217,6 +19667,56 @@
   {
     "slug": "website-latency-series-zero-count",
     "name": "Website Latency Series Zero Count",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-blocked-tasks",
+    "name": "Website Release Dependency Blocked Tasks",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-critical-path",
+    "name": "Website Release Dependency Critical Path",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-cycle-detection",
+    "name": "Website Release Dependency Cycle Detection",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-dependency-depth",
+    "name": "Website Release Dependency Dependency Depth",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-leaf-tasks",
+    "name": "Website Release Dependency Leaf Tasks",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-parallel-levels",
+    "name": "Website Release Dependency Parallel Levels",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-ready-tasks",
+    "name": "Website Release Dependency Ready Tasks",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-root-tasks",
+    "name": "Website Release Dependency Root Tasks",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-topological-order",
+    "name": "Website Release Dependency Topological Order",
+    "source": true
+  },
+  {
+    "slug": "website-release-dependency-total-effort",
+    "name": "Website Release Dependency Total Effort",
     "source": true
   },
   {
