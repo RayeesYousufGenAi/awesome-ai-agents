@@ -1,6 +1,9 @@
 name: Apply collection branding
 on:
   workflow_dispatch:
+  push:
+    branches: [improve/discovery-and-trust]
+    paths: ['scripts/brand_agents.py', '.github/workflows/branding.yml']
 permissions:
   contents: write
 jobs:
