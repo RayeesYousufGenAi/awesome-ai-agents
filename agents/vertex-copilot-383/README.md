@@ -1,20 +1,11 @@
-# Vertex Copilot
+# Supply Chain & Logistics — schema field completeness validator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Python%20ChromaDB-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Automated Strategy for Supply Chain & Logistics
-
-## 🚀 Quick Start
 ```bash
-cd vertex-copilot-383
-pip install -r requirements.txt
-python app.py
+python app.py '{"required_fields":["id","status"],"rows":[{"id":"1","status":"ok"},{"id":"2","status":""}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Supply Chain & Logistics","valid_count":1,"invalid":[{"row":1,"missing":["status"]}]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

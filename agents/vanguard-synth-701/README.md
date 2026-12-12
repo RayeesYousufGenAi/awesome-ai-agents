@@ -1,20 +1,11 @@
-# Vanguard Synth
+# Quantitative Trading — schedule conflict and overlap detector
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-PyTorch%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Dynamic Optimization for Quantitative Trading
-
-## 🚀 Quick Start
 ```bash
-cd vanguard-synth-701
-pip install -r requirements.txt
-python app.py
+python app.py '{"slots":[{"id":"s1","start":900,"end":1030},{"id":"s2","start":1000,"end":1100}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Quantitative Trading","conflicts":[["s1","s2"]],"count":1}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

@@ -1,4 +1,11 @@
-# Ultra Hub\n\n> Intelligent Management for Content Creation\n\n**Tech Stack:** React, Pinecone\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# Content Creation — readiness checklist completeness scorer
+
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
+
+```bash
+python app.py '{"required":["auth","tls","backup"],"provided":["auth","tls"]}'
+```
+Expected: `{"domain":"Content Creation","score":0.6667,"missing":["backup"],"ready":false}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

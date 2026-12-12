@@ -43607,107 +43607,107 @@
   {
     "slug": "swift-optimizer-336",
     "name": "Swift Optimizer 336",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-optimizer-381",
     "name": "Swift Optimizer 381",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-optimizer-511",
     "name": "Swift Optimizer 511",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-oracle-370",
     "name": "Swift Oracle 370",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-oracle-924",
     "name": "Swift Oracle 924",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-scout",
     "name": "Swift Scout",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-scout-474",
     "name": "Swift Scout 474",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-scout-647",
     "name": "Swift Scout 647",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-scout-884",
     "name": "Swift Scout 884",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-sync",
     "name": "Swift Sync",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-sync-212",
     "name": "Swift Sync 212",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-sync-740",
     "name": "Swift Sync 740",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-sync-med",
     "name": "Swift Sync Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-synth-sec-103",
     "name": "Swift Synth Sec 103",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-tracker-636",
     "name": "Swift Tracker 636",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-weaver-277",
     "name": "Swift Weaver 277",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-weaver-280",
     "name": "Swift Weaver 280",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-weaver-fx",
     "name": "Swift Weaver Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-wrangler",
     "name": "Swift Wrangler",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-wrangler-468",
     "name": "Swift Wrangler 468",
-    "source": false
+    "source": true
   },
   {
     "slug": "swift-wrangler-815",
     "name": "Swift Wrangler 815",
-    "source": false
+    "source": true
   },
   {
     "slug": "task-categorical-blank-count",
@@ -45347,92 +45347,92 @@
   {
     "slug": "titan-analyzer-854",
     "name": "Titan Analyzer 854",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-architect-150",
     "name": "Titan Architect 150",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-copilot-180",
     "name": "Titan Copilot 180",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-copilot-347",
     "name": "Titan Copilot 347",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-copilot-543",
     "name": "Titan Copilot 543",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-engine-925",
     "name": "Titan Engine 925",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-forge-173",
     "name": "Titan Forge 173",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-hub-271",
     "name": "Titan Hub 271",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-hub-555",
     "name": "Titan Hub 555",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-link-829",
     "name": "Titan Link 829",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-pilot-967",
     "name": "Titan Pilot 967",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-scout-845",
     "name": "Titan Scout 845",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-scout-sec-530",
     "name": "Titan Scout Sec 530",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-synth-227",
     "name": "Titan Synth 227",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-tracker-969",
     "name": "Titan Tracker 969",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-weaver-596",
     "name": "Titan Weaver 596",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-weaver-682",
     "name": "Titan Weaver 682",
-    "source": false
+    "source": true
   },
   {
     "slug": "titan-weaver-728",
     "name": "Titan Weaver 728",
-    "source": false
+    "source": true
   },
   {
     "slug": "training-categorical-blank-count",
@@ -46472,152 +46472,152 @@
   {
     "slug": "ultra-agent",
     "name": "Ultra Agent",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-analyzer-494",
     "name": "Ultra Analyzer 494",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-architect-178",
     "name": "Ultra Architect 178",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-bot-991",
     "name": "Ultra Bot 991",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-copilot-462",
     "name": "Ultra Copilot 462",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-copilot-751",
     "name": "Ultra Copilot 751",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-engine-570",
     "name": "Ultra Engine 570",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-flow",
     "name": "Ultra Flow",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-guardian",
     "name": "Ultra Guardian",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-hub",
     "name": "Ultra Hub",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-hub-634",
     "name": "Ultra Hub 634",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-hub-882",
     "name": "Ultra Hub 882",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-link",
     "name": "Ultra Link",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-link-493",
     "name": "Ultra Link 493",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-node",
     "name": "Ultra Node",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-node-795",
     "name": "Ultra Node 795",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-optimizer-334",
     "name": "Ultra Optimizer 334",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-oracle-391",
     "name": "Ultra Oracle 391",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-pilot-959",
     "name": "Ultra Pilot 959",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-scout",
     "name": "Ultra Scout",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-scout-247",
     "name": "Ultra Scout 247",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-scout-593",
     "name": "Ultra Scout 593",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-scout-985",
     "name": "Ultra Scout 985",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-sync-879",
     "name": "Ultra Sync 879",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-synth-202",
     "name": "Ultra Synth 202",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-synth-957",
     "name": "Ultra Synth 957",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-tracker-799",
     "name": "Ultra Tracker 799",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-weaver-263",
     "name": "Ultra Weaver 263",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-weaver-802",
     "name": "Ultra Weaver 802",
-    "source": false
+    "source": true
   },
   {
     "slug": "ultra-wrangler-720",
     "name": "Ultra Wrangler 720",
-    "source": false
+    "source": true
   },
   {
     "slug": "unit-test-gen",
@@ -46847,202 +46847,202 @@
   {
     "slug": "vanguard-agent-167",
     "name": "Vanguard Agent 167",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-agent-533",
     "name": "Vanguard Agent 533",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-agent-891",
     "name": "Vanguard Agent 891",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-agent-916",
     "name": "Vanguard Agent 916",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-analyzer",
     "name": "Vanguard Analyzer",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-analyzer-127",
     "name": "Vanguard Analyzer 127",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-analyzer-449",
     "name": "Vanguard Analyzer 449",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-analyzer-sec-825",
     "name": "Vanguard Analyzer Sec 825",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-architect-904",
     "name": "Vanguard Architect 904",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-bot",
     "name": "Vanguard Bot",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-bot-386",
     "name": "Vanguard Bot 386",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-copilot-fx",
     "name": "Vanguard Copilot Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-engine-517",
     "name": "Vanguard Engine 517",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-forge",
     "name": "Vanguard Forge",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-forge-dev",
     "name": "Vanguard Forge Dev",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-guardian",
     "name": "Vanguard Guardian",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-guardian-322",
     "name": "Vanguard Guardian 322",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-guardian-712",
     "name": "Vanguard Guardian 712",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-hub-587",
     "name": "Vanguard Hub 587",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-hub-646",
     "name": "Vanguard Hub 646",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-hub-694",
     "name": "Vanguard Hub 694",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-link-705",
     "name": "Vanguard Link 705",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-link-760",
     "name": "Vanguard Link 760",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-optimizer-291",
     "name": "Vanguard Optimizer 291",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-oracle-969",
     "name": "Vanguard Oracle 969",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-pilot-302",
     "name": "Vanguard Pilot 302",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-pilot-820",
     "name": "Vanguard Pilot 820",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-pilot-836",
     "name": "Vanguard Pilot 836",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-pilot-880",
     "name": "Vanguard Pilot 880",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-scout-111",
     "name": "Vanguard Scout 111",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-scout-993",
     "name": "Vanguard Scout 993",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-sync-906",
     "name": "Vanguard Sync 906",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-synth-701",
     "name": "Vanguard Synth 701",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-tracker",
     "name": "Vanguard Tracker",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-tracker-955",
     "name": "Vanguard Tracker 955",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-weaver-110",
     "name": "Vanguard Weaver 110",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-weaver-876",
     "name": "Vanguard Weaver 876",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-wrangler-530",
     "name": "Vanguard Wrangler 530",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-wrangler-691",
     "name": "Vanguard Wrangler 691",
-    "source": false
+    "source": true
   },
   {
     "slug": "vanguard-wrangler-fx",
     "name": "Vanguard Wrangler Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "vehicle-trip-csv-date-range",
@@ -47102,162 +47102,162 @@
   {
     "slug": "vertex-agent-155",
     "name": "Vertex Agent 155",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-agent-163",
     "name": "Vertex Agent 163",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-agent-342",
     "name": "Vertex Agent 342",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-analyzer-335",
     "name": "Vertex Analyzer 335",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-analyzer-499",
     "name": "Vertex Analyzer 499",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-architect-564",
     "name": "Vertex Architect 564",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-architect-592",
     "name": "Vertex Architect 592",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-bot-509",
     "name": "Vertex Bot 509",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-bot-797",
     "name": "Vertex Bot 797",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-copilot-383",
     "name": "Vertex Copilot 383",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-copilot-471",
     "name": "Vertex Copilot 471",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-copilot-755",
     "name": "Vertex Copilot 755",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-copilot-848",
     "name": "Vertex Copilot 848",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-engine-278",
     "name": "Vertex Engine 278",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-engine-613",
     "name": "Vertex Engine 613",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-engine-958",
     "name": "Vertex Engine 958",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-forge-145",
     "name": "Vertex Forge 145",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-guardian-460",
     "name": "Vertex Guardian 460",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-guardian-637",
     "name": "Vertex Guardian 637",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-guardian-sec-363",
     "name": "Vertex Guardian Sec 363",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-hub-936",
     "name": "Vertex Hub 936",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-link-855",
     "name": "Vertex Link 855",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-optimizer-240",
     "name": "Vertex Optimizer 240",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-optimizer-628",
     "name": "Vertex Optimizer 628",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-optimizer-759",
     "name": "Vertex Optimizer 759",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-oracle-430",
     "name": "Vertex Oracle 430",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-pilot-427",
     "name": "Vertex Pilot 427",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-scout-328",
     "name": "Vertex Scout 328",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-sync-394",
     "name": "Vertex Sync 394",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-weaver-602",
     "name": "Vertex Weaver 602",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-weaver-699",
     "name": "Vertex Weaver 699",
-    "source": false
+    "source": true
   },
   {
     "slug": "vertex-wrangler-468",
     "name": "Vertex Wrangler 468",
-    "source": false
+    "source": true
   },
   {
     "slug": "video-caption-quality",
@@ -49747,256 +49747,256 @@
   {
     "slug": "zen-architect",
     "name": "Zen Architect",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-bot-161",
     "name": "Zen Bot 161",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-bot-336",
     "name": "Zen Bot 336",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-copilot-dev",
     "name": "Zen Copilot Dev",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-forge-541",
     "name": "Zen Forge 541",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-guardian",
     "name": "Zen Guardian",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-guardian-510",
     "name": "Zen Guardian 510",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-hub-812",
     "name": "Zen Hub 812",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-hub-dj-786",
     "name": "Zen Hub Dj 786",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-link-sec-931",
     "name": "Zen Link Sec 931",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-node-517",
     "name": "Zen Node 517",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-node-786",
     "name": "Zen Node 786",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-optimizer-888",
     "name": "Zen Optimizer 888",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-oracle-691",
     "name": "Zen Oracle 691",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-pilot",
     "name": "Zen Pilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-pilot-586",
     "name": "Zen Pilot 586",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-scout-711",
     "name": "Zen Scout 711",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-scout-897",
     "name": "Zen Scout 897",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-tracker-870",
     "name": "Zen Tracker 870",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-weaver-532",
     "name": "Zen Weaver 532",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-weaver-dev",
     "name": "Zen Weaver Dev",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-wrangler-460",
     "name": "Zen Wrangler 460",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-wrangler-965",
     "name": "Zen Wrangler 965",
-    "source": false
+    "source": true
   },
   {
     "slug": "zen-wrangler-992",
     "name": "Zen Wrangler 992",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-agent-739",
     "name": "Zephyr Agent 739",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-agent-sec-404",
     "name": "Zephyr Agent Sec 404",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-analyzer-388",
     "name": "Zephyr Analyzer 388",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-analyzer-547",
     "name": "Zephyr Analyzer 547",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-architect-288",
     "name": "Zephyr Architect 288",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-bot-365",
     "name": "Zephyr Bot 365",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-bot-621",
     "name": "Zephyr Bot 621",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-copilot-815",
     "name": "Zephyr Copilot 815",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-copilot-859",
     "name": "Zephyr Copilot 859",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-engine-126",
     "name": "Zephyr Engine 126",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-forge-764",
     "name": "Zephyr Forge 764",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-guardian-170",
     "name": "Zephyr Guardian 170",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-hub-798",
     "name": "Zephyr Hub 798",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-link-565",
     "name": "Zephyr Link 565",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-link-915",
     "name": "Zephyr Link 915",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-link-924",
     "name": "Zephyr Link 924",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-node-303",
     "name": "Zephyr Node 303",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-optimizer-263",
     "name": "Zephyr Optimizer 263",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-scout-258",
     "name": "Zephyr Scout 258",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-scout-362",
     "name": "Zephyr Scout 362",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-synth-360",
     "name": "Zephyr Synth 360",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-synth-603",
     "name": "Zephyr Synth 603",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-tracker-183",
     "name": "Zephyr Tracker 183",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-tracker-881",
     "name": "Zephyr Tracker 881",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-weaver-226",
     "name": "Zephyr Weaver 226",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-wrangler-450",
     "name": "Zephyr Wrangler 450",
-    "source": false
+    "source": true
   },
   {
     "slug": "zephyr-wrangler-992",
     "name": "Zephyr Wrangler 992",
-    "source": false
+    "source": true
   }
 ]

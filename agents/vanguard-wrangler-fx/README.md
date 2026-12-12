@@ -1,4 +1,11 @@
-# Vanguard Wrangler FX\n\n> Dynamic Operations for Finance\n\n**Tech Stack:** AutoGen, GPT-4o\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# Finance — readiness checklist completeness scorer
+
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
+
+```bash
+python app.py '{"required":["auth","tls","backup"],"provided":["auth","tls"]}'
+```
+Expected: `{"domain":"Finance","score":0.6667,"missing":["backup"],"ready":false}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

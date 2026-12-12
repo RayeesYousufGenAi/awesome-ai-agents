@@ -1,20 +1,11 @@
-# Zen Optimizer
+# Salesforce & CRM — quota allocation balancer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-React%20Pinecone-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Autonomous Optimization for Salesforce & CRM
-
-## 🚀 Quick Start
 ```bash
-cd zen-optimizer-888
-pip install -r requirements.txt
-python app.py
+python app.py '{"total_pool":100,"shares":{"alpha":1,"beta":3}}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Salesforce & CRM","allocations":{"alpha":25.0,"beta":75.0}}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

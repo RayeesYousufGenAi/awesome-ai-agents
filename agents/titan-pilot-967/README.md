@@ -1,20 +1,11 @@
-# Titan Pilot
+# Politics & OSINT — moving window average calculator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Streamlit%20OpenAI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Real-Time Management for Politics & OSINT
-
-## 🚀 Quick Start
 ```bash
-cd titan-pilot-967
-pip install -r requirements.txt
-python app.py
+python app.py '{"window":2,"values":[10,20,30,40]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Politics & OSINT","window":2,"averages":[15.0,25.0,35.0]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

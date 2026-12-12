@@ -1,20 +1,11 @@
-# Zephyr Weaver
+# Quantitative Trading — tiered pricing and fee estimator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-TensorFlow%20LangChain-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Predictive Routing for Quantitative Trading
-
-## 🚀 Quick Start
 ```bash
-cd zephyr-weaver-226
-pip install -r requirements.txt
-python app.py
+python app.py '{"units":15,"tiers":[{"up_to":10,"unit_price":2.0},{"up_to":null,"unit_price":1.5}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Quantitative Trading","units":15,"total_cost":27.5}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
