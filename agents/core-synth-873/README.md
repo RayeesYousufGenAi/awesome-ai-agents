@@ -1,17 +1,13 @@
-# Core Synth
+# Video Production AI — readiness checklist completeness scorer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Golang%20Claude%203-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Intelligent Workflows for Video Production AI
-
-## 🚀 Quick Start
 ```bash
-cd core-synth-873
-pip install -r requirements.txt
-python app.py
+python app.py '{"required":["auth","tls","backup"],"provided":["auth","tls"]}'
 ```
+Expected: `{"domain":"Video Production AI","score":0.6667,"missing":["backup"],"ready":false}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

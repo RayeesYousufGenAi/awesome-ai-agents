@@ -1,6 +1,1 @@
-requests
-python-dotenv
-langchain
-openai
-numpy
-pandas
+# Standard library only

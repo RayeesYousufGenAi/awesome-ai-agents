@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Tax Assistant", page_icon="💸")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("💸 AI Tax Prep Assistant")
 st.markdown("Simplified guidance for standard deductions and tax filing for freelancers/small biz.")
@@ -42,7 +45,7 @@ if st.button("Get Tax Guidance 🛡️"):
                 """
             )
             
-            response = llm.predict(prompt.format(info=income_source, region=country))
+            response = llm.invoke(prompt.format(info=income_source, region=country)).content
             
             st.success("Guidance Prepared!")
             st.markdown(response)

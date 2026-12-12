@@ -1,0 +1,54 @@
+# Batch 8
+
+50 model-assisted review workflows. Exact slug collisions checked against parent tree. No autonomous integrations or independent deterministic engines in this batch. Semantic overlap and live inference verification pending.
+
+- contract-obligation-register (Business): Extract obligations from supplied clauses into owner, deadline, evidence and uncertainty fields.
+- board-action-register (Business): Convert supplied board resolutions into action owners, dependencies and due dates without inventing decisions.
+- business-continuity-gap (Business): Compare continuity plans against stated critical processes and recovery objectives.
+- insurance-coverage-gap (Business): Compare supplied policy limits and exclusions with stated business exposures; flag questions for a licensed professional.
+- franchise-compliance-review (Business): Map franchise operating requirements to supplied inspection evidence.
+- freight-quote-comparison (Logistics): Compare freight quotes on equivalent routes, weights, surcharges and exclusions.
+- delivery-route-exception (Logistics): Review supplied delivery stop records for missed windows and exception causes without claiming optimal routing.
+- packing-list-reconcile (Logistics): Match packing list identifiers and quantities against shipment records.
+- warehouse-slotting-review (Logistics): Review item dimensions, pick frequency and storage constraints for slotting improvements.
+- carrier-scorecard-review (Logistics): Compare carrier performance metrics with agreed definitions and service targets.
+- manufacturing-scrap-review (Manufacturing): Analyze supplied scrap quantities by process stage and identify evidence gaps in cause attribution.
+- machine-maintenance-plan (Manufacturing): Map equipment service intervals and usage records to maintenance due dates.
+- bill-of-materials-review (Manufacturing): Compare component identifiers and quantities across supplied bill of materials revisions.
+- production-changeover-review (Manufacturing): Review changeover steps and recorded durations for bottlenecks and safe improvement opportunities.
+- quality-inspection-plan (Manufacturing): Map supplied product specifications to inspection methods and acceptance criteria.
+- cloud-cost-allocation-review (Cloud): Compare tagged resource costs against team allocation rules and identify unallocated spend.
+- cloud-quota-readiness (Cloud): Compare projected resource demand against supplied service quotas and identify capacity gaps.
+- container-image-review (Cloud): Review supplied image manifests for base image provenance, size and configuration risks.
+- infrastructure-drift-review (Cloud): Compare desired and observed infrastructure settings; flag drift without executing changes.
+- disaster-recovery-dependency-map (Cloud): Map supplied service dependencies to recovery order and identify missing recovery prerequisites.
+- mobile-permission-review (Development): Compare mobile app permission declarations with documented features and flag unnecessary access.
+- webhook-contract-review (Development): Review webhook payloads and delivery contracts for signature, retry and idempotency requirements.
+- cache-invalidation-review (Development): Review supplied cache keys, TTLs and update paths for stale-data risks.
+- timezone-handling-review (Development): Review supplied date-time examples for offset, daylight saving and serialization ambiguities.
+- error-message-usability (Development): Review error messages for actionable recovery instructions and accidental disclosure.
+- consent-record-review (Privacy): Compare anonymized consent records against stated collection purposes and withdrawal requirements.
+- data-export-scope-review (Privacy): Review requested data export fields against stated scope and minimization requirements.
+- privacy-notice-consistency (Privacy): Compare supplied privacy notice statements with documented data processing activities.
+- third-party-data-flow-map (Privacy): Map supplied data transfers to recipients, purposes and stated retention periods.
+- cookie-inventory-review (Privacy): Compare supplied cookie inventory with declared purposes and consent categories.
+- museum-exhibit-label-review (Culture): Review exhibit labels for clarity, attribution and unsupported historical claims.
+- archive-metadata-review (Culture): Compare archive metadata fields against stated cataloging standards and flag missing provenance.
+- oral-history-transcript-review (Culture): Review supplied transcript excerpts for unclear speakers and consent-related publication restrictions.
+- event-accessibility-plan (Culture): Review event venue details and accessibility requirements for practical accommodation gaps.
+- library-acquisition-review (Culture): Compare proposed acquisitions against supplied collection criteria and budget constraints.
+- building-maintenance-triage (Facilities): Classify reported building defects by urgency and required qualified inspection.
+- room-booking-conflict-review (Facilities): Identify overlapping room reservations and capacity mismatches from supplied schedules.
+- utility-consumption-review (Facilities): Compare utility readings across equivalent periods and flag unusual changes requiring investigation.
+- asset-warranty-register (Facilities): Extract warranty periods, exclusions and claim documentation from supplied records.
+- office-move-readiness (Facilities): Review office relocation dependencies, asset inventory and readiness checklist.
+- grant-eligibility-review (Nonprofit): Compare supplied grant criteria with documented organizational facts and flag missing evidence.
+- donation-restriction-review (Nonprofit): Map supplied donor restrictions to proposed spending categories and flag conflicts.
+- volunteer-shift-coverage (Nonprofit): Compare aggregate volunteer availability with required shift coverage and identify gaps.
+- program-outcome-review (Nonprofit): Compare stated program objectives with supplied outcome indicators and evidence limitations.
+- fundraising-report-review (Nonprofit): Reconcile supplied campaign totals and expense categories for transparent reporting.
+- crop-record-review (Agriculture): Review supplied planting and harvest records for missing dates, quantities and field identifiers.
+- irrigation-log-review (Agriculture): Compare recorded irrigation amounts with supplied schedules and flag deviations for expert review.
+- farm-equipment-service-review (Agriculture): Compare equipment usage logs with manufacturer-supplied maintenance intervals.
+- produce-grade-review (Agriculture): Compare supplied produce inspection observations with stated grading criteria.
+- food-traceability-review (Agriculture): Map supplied lot identifiers across receiving, processing and dispatch records; flag missing links.

@@ -1,0 +1,101 @@
+# Batch 13
+
+97 new task-specific shared-runtime workflows. Exact directory collisions skipped: assessment-blueprint-review, course-feedback-synthesis, lab-session-readiness. Semantic overlap and runtime verification pending.
+
+- accrual-evidence-review (Finance): Match accrual estimates to service delivery evidence
+- deferred-revenue-review (Finance): Compare recognition schedules with supplied delivery milestones
+- cash-reserve-review (Finance): Compare cash reserves with stated operating commitments
+- invoice-tax-field-review (Finance): Check invoice tax fields against user-provided requirements
+- expense-duplicate-review (Finance): Identify potential duplicate expense claims using dates amounts and references
+- bank-fee-review (Finance): Compare bank charges with supplied fee schedules
+- capital-expenditure-review (Finance): Compare proposed capital purchases with approval criteria
+- receivables-dispute-register (Finance): Organize disputed receivables by evidence and resolution owner
+- financial-period-cutoff-review (Finance): Check transaction dates against stated reporting cutoff rules
+- payment-approval-evidence (Finance): Map payment records to required authorization evidence
+- shelf-label-review (Retail): Compare shelf labels with supplied product price records
+- store-opening-checklist (Retail): Review opening task completion against store procedures
+- store-closing-checklist (Retail): Review closing records for outstanding security and cash reconciliation tasks
+- stockout-cause-review (Retail): Compare stockout events with replenishment and demand records
+- retail-planogram-review (Retail): Compare documented shelf placement with planogram requirements
+- product-bundle-review (Retail): Review bundle components and compatibility against supplied catalog
+- gift-card-reconcile (Retail): Compare gift card issuance redemption and balance records
+- loyalty-points-review (Retail): Compare awarded points with supplied loyalty rules
+- store-transfer-review (Retail): Match dispatched and received stock transfer quantities
+- retail-promotion-signage (Retail): Compare promotional signage claims with approved offer terms
+- assignment-instruction-review (Education): Check assignment instructions for deliverables and grading expectations
+- classroom-resource-review (Education): Compare planned activities with available classroom materials
+- academic-calendar-conflict (Education): Identify overlaps in supplied academic schedules
+- student-orientation-checklist (Education): Review orientation materials for missing logistical information
+- peer-review-guidance (Education): Review peer feedback instructions for actionable criteria
+- learning-module-sequence (Education): Identify dependencies between supplied learning modules
+- certificate-issuance-review (Education): Compare completion evidence with stated certificate requirements
+- design-interface-review (Engineering): Compare component interface specifications for mismatched units and tolerances
+- engineering-change-notice (Engineering): Review change notice scope and affected document references
+- calibration-record-review (Engineering): Compare instrument calibration records with required intervals
+- technical-drawing-register (Engineering): Review drawing revision and approval metadata
+- prototype-test-evidence (Engineering): Map prototype test results to supplied design requirements
+- component-obsolescence-review (Engineering): Review supplied component lifecycle notices and replacement constraints
+- engineering-assumption-register (Engineering): Extract design assumptions and required verification actions
+- technical-deviation-review (Engineering): Compare proposed deviations with approved engineering specifications
+- measurement-uncertainty-review (Engineering): Review supplied uncertainty contributors and calculation assumptions
+- design-verification-matrix (Engineering): Map engineering requirements to verification methods and evidence
+- manuscript-style-review (Publishing): Compare manuscript excerpts against supplied editorial style rules
+- reference-list-consistency (Publishing): Match in-text citation identifiers with supplied reference entries
+- image-rights-register (Publishing): Review image permission records against intended publication uses
+- publication-proof-review (Publishing): Compare proof excerpts with approved manuscript text
+- editorial-calendar-conflict (Publishing): Review scheduled publication dates and editorial dependencies
+- headline-claim-review (Publishing): Compare headline claims with supplied article evidence
+- newsletter-link-review (Publishing): Compare newsletter link labels with supplied destination descriptions
+- author-bio-review (Publishing): Check author biography claims against supplied verified facts
+- publication-correction-review (Publishing): Draft correction notices from verified error descriptions
+- index-term-review (Publishing): Review supplied index terms for inconsistent terminology and missing cross references
+- network-change-window-review (Telecom): Compare network change schedules with documented service dependencies
+- telecom-service-order-review (Telecom): Check service orders for circuit identifiers and activation prerequisites
+- circuit-inventory-review (Telecom): Compare circuit inventory records with supplied billing references
+- network-capacity-evidence (Telecom): Review utilization measurements against stated capacity thresholds
+- telecom-outage-notice (Telecom): Draft customer notices from verified outage facts
+- device-provisioning-review (Telecom): Compare provisioning records with approved configuration requirements
+- roaming-charge-review (Telecom): Compare supplied roaming charges with stated plan terms
+- telecom-installation-readiness (Telecom): Review site access and equipment prerequisites for installation
+- network-alarm-correlation (Telecom): Group supplied alarm events by timestamps and documented dependencies
+- telecom-decommission-review (Telecom): Review service retirement checklist for customer notice and asset recovery
+- emissions-inventory-review (Environment): Compare supplied emissions activity records with stated reporting boundaries
+- water-quality-record-review (Environment): Review supplied laboratory results against user-provided criteria and flag expert verification
+- environmental-permit-register (Environment): Extract permit obligations and renewal dates from supplied documents
+- waste-manifest-reconcile (Environment): Match waste shipment identifiers and quantities with receiving records
+- environmental-monitoring-gap (Environment): Compare monitoring records with stated sampling schedules
+- spill-report-completeness (Environment): Review supplied spill reports for missing facts and response documentation
+- energy-efficiency-evidence (Environment): Compare before and after energy measurements with stated operating conditions
+- habitat-survey-record-review (Environment): Review survey records for missing location date and methodology fields
+- recycled-content-evidence (Environment): Compare material declarations with supplied recycled content claims
+- environmental-action-register (Environment): Map documented environmental findings to corrective action owners
+- lease-clause-register (Real Estate): Extract supplied lease obligations and notice dates for professional review
+- property-inspection-summary (Real Estate): Group documented inspection findings by location and required follow-up
+- rent-roll-reconcile (Real Estate): Compare rent roll entries with supplied lease payment records
+- property-expense-allocation (Real Estate): Compare shared property expenses with stated allocation rules
+- tenant-maintenance-request-review (Real Estate): Classify documented maintenance requests by urgency and required inspection
+- property-listing-accuracy (Real Estate): Compare listing claims with supplied verified property details
+- lease-renewal-checklist (Real Estate): Review renewal prerequisites and notice evidence
+- property-handover-inventory (Real Estate): Compare move-in and move-out asset inventories
+- property-service-contract-review (Real Estate): Map service contract deliverables to documented completion evidence
+- vacancy-period-review (Real Estate): Compare occupancy records with supplied availability dates
+- security-exception-register (Cybersecurity): Review documented security exceptions for expiry and approval evidence
+- access-log-review (Cybersecurity): Review sanitized access records for deviations from stated access rules
+- privileged-account-inventory (Cybersecurity): Compare privileged account records with approved ownership lists
+- security-training-evidence (Cybersecurity): Compare aggregate training records with stated completion requirements
+- backup-encryption-evidence (Cybersecurity): Review supplied backup configuration evidence for encryption requirements
+- patch-exception-review (Cybersecurity): Compare patch deferrals with documented risk approvals and expiry dates
+- security-vendor-questionnaire (Cybersecurity): Review supplied vendor answers for missing control evidence
+- incident-evidence-register (Cybersecurity): Organize supplied incident evidence by source and collection timestamp
+- security-policy-version-review (Cybersecurity): Compare security policy revisions for changed requirements
+- security-remediation-verification (Cybersecurity): Map reported remediation actions to supplied retest evidence
+- research-protocol-deviation (Research): Compare documented research activities with approved protocol steps
+- dataset-exclusion-review (Research): Review supplied exclusion reasons against stated analysis criteria
+- research-variable-register (Research): Extract variable definitions units and measurement methods
+- replication-material-review (Research): Check supplied replication package inventory against stated requirements
+- research-abstract-consistency (Research): Compare abstract claims with supplied results and limitations
+- study-recruitment-material-review (Research): Review participant recruitment text for clarity and stated eligibility
+- research-consent-language-review (Research): Review supplied consent language for clarity and missing stated disclosures
+- qualitative-codebook-review (Research): Compare qualitative code definitions for overlap and ambiguity
+- research-timeline-review (Research): Review study milestones and dependencies against supplied schedule
+- research-data-access-review (Research): Compare requested research data access with stated authorization conditions

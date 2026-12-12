@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Prompt Engineer", page_icon="🎨")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🎨 AI Art Prompt Engineer")
 st.markdown("Transform your basic ideas into high-detail prompts for Midjourney, DALL-E, or Stable Diffusion.")
@@ -44,7 +47,7 @@ if st.button("Engineer Prompt ✨"):
                 """
             )
             
-            response = llm.predict(prompt.format(idea=basic_idea, engine=engine))
+            response = llm.invoke(prompt.format(idea=basic_idea, engine=engine)).content
             
             st.success("Prompt Engineered!")
             st.code(response, language="markdown")

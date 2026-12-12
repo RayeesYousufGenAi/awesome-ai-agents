@@ -1,17 +1,13 @@
-# Core Guardian
+# AgriTech & Farming — dependency cycle and root checker
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-AutoGen%20GPT-4o-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Predictive Insights for AgriTech & Farming
-
-## 🚀 Quick Start
 ```bash
-cd core-guardian-167
-pip install -r requirements.txt
-python app.py
+python app.py '{"nodes":[{"id":"a","deps":[]},{"id":"b","deps":["a","x"]}]}'
 ```
+Expected: `{"domain":"AgriTech & Farming","roots":["a"],"missing_deps":["x"]}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

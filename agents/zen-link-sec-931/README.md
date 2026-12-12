@@ -1,17 +1,13 @@
-# Zen Link Sec
+# Cybersecurity & DefSec — keyword coverage and tag matcher
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-AutoGen%20GPT-4o-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Scalable Processing for Cybersecurity & DefSec
-
-## 🚀 Quick Start
 ```bash
-cd zen-link-sec-931
-pip install -r requirements.txt
-python app.py
+python app.py '{"text":"Automated workflow orchestration with approval gates","keywords":["workflow","approval","billing"]}'
 ```
+Expected: `{"domain":"Cybersecurity & DefSec","matched":["approval","workflow"],"coverage":0.6667}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

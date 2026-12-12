@@ -1,17 +1,13 @@
-# Core Oracle Sec
+# Cybersecurity & DefSec — threshold anomaly and outlier scanner
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-LlamaIndex%20Gemini-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Autonomous Insights for Cybersecurity & DefSec
-
-## 🚀 Quick Start
 ```bash
-cd core-oracle-sec-189
-pip install -r requirements.txt
-python app.py
+python app.py '{"tolerance":0.2,"series":[{"id":"p1","value":100},{"id":"p2","value":102},{"id":"p3","value":198}]}'
 ```
+Expected: `{"domain":"Cybersecurity & DefSec","mean":133.3333,"flagged":["p1","p2","p3"]}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

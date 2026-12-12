@@ -1,0 +1,7 @@
+# Data Governance Handover Readiness Check
+
+Review data access request records using these fields: request ID, dataset, purpose, approval, expiry. Reference criteria: access policy and authorized scope. Identify missing prerequisites and outstanding responsibilities before handover. Cite supplied record identifiers, separate observations from assumptions, and do not invent missing evidence.
+
+Run from repository root: `pip install -r agents/data-governance-handover-readiness-check/requirements.txt` and `streamlit run agents/data-governance-handover-readiness-check/app.py`. Select Ollama or OpenAI. This is a domain-configured variant of a shared review workflow, not a distinct algorithm or autonomous integration. Verify outputs manually. CI pending.
+
+Awesome AI Agents • Curated by Rayees Yousuf.

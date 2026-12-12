@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from agent_runtime.set_compare_ui import launch
+SPEC = {"name":"Course Permission Set Left Coverage","task":"Compute left-coverage comparing two course permission collections; explain exact findings without inventing evidence.","mode":"left-coverage","example":"{\"left\":[\"alpha\",\"beta\",\"beta\"],\"right\":[\"beta\",\"gamma\"]}"}
+if __name__ == "__main__":
+    launch(SPEC)

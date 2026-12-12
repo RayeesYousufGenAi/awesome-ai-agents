@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Code Refactorer", page_icon="🛠️")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🛠️ AI Code Refactorer")
 st.markdown("Clean up messy code, improve variable naming, and implement best practices.")
@@ -42,7 +45,7 @@ if st.button("Refactor Code 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(code=code_input, priority=priority))
+            response = llm.invoke(prompt.format(code=code_input, priority=priority)).content
             
             st.success("Code Refactored!")
             st.markdown(response)

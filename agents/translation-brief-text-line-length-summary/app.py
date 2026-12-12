@@ -1,0 +1,7 @@
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+from agent_runtime.text_checks_ui import launch
+SPEC = {"name":"Translation Brief Text Line Length Summary","category":"Document text analytics","mode":"line-length-summary","keywords":["locale","glossary","source"],"task":"Analyze supplied translation-brief text. Summarize nonempty line lengths. Domain context: locale, glossary, source. Interpret computed evidence only; do not infer legal compliance or factual accuracy.","example":"# Sample translation-brief\nlocale: example\nDate: 2026-01-01\nTODO: review"}
+if __name__ == "__main__":
+    launch(SPEC)

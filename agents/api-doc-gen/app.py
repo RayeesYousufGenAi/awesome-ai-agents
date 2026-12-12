@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="API Documentation Bot", page_icon="📖")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("📖 AI API Documentation Bot")
 st.markdown("Turn your raw code into beautiful, clean Markdown documentation (Swagger/OpenAPI style).")
@@ -42,7 +45,7 @@ if st.button("Generate Documentation 📝"):
                 """
             )
             
-            response = llm.predict(prompt.format(code=raw_code))
+            response = llm.invoke(prompt.format(code=raw_code)).content
             
             st.success("Documentation Ready!")
             st.markdown(response)

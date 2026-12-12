@@ -1,17 +1,13 @@
-# Zephyr Link
+# Quantitative Trading — capacity utilization and overflow evaluator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Next.js%20Vercel%20AI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Smart Workflows for Quantitative Trading
-
-## 🚀 Quick Start
 ```bash
-cd zephyr-link-924
-pip install -r requirements.txt
-python app.py
+python app.py '{"records":[{"id":"item-1","capacity":100,"used":85},{"id":"item-2","capacity":50,"used":60}]}'
 ```
+Expected: `{"domain":"Quantitative Trading","results":[{"id":"item-1","utilization":0.85,"overflow":false},{"id":"item-2","utilization":1.2,"overflow":true}],"overflow_count":1}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

@@ -1,0 +1,68 @@
+# Batch 9
+
+64 task-specific model-assisted workflows. Exact directory collisions checked. No independent deterministic engines or autonomous integrations added. Semantic overlap and live inference pending.
+
+- meeting-decision-audit (Project): Distinguish decisions from proposals in supplied meeting notes and identify unresolved approvals.
+- dependency-register-review (Project): Map project dependencies to owners and due dates; flag missing predecessors.
+- scope-change-impact (Project): Compare proposed scope changes with baseline deliverables and identify affected milestones.
+- stakeholder-update-review (Project): Review status updates for missing risks, decisions and owner commitments.
+- acceptance-criteria-review (Project): Check deliverable acceptance criteria for measurable conditions and ambiguous wording.
+- risk-register-quality (Project): Review risk descriptions, triggers, mitigation owners and residual risk evidence.
+- resource-conflict-review (Project): Compare supplied resource assignments across overlapping project dates.
+- milestone-evidence-review (Project): Map milestone claims to supplied completion evidence and identify missing signoffs.
+- customer-refund-policy-review (Support): Compare refund requests against supplied policy and identify exceptions requiring human approval.
+- support-macro-quality (Support): Review response macros for accuracy, empathy and actionable resolution steps.
+- ticket-routing-review (Support): Compare ticket categories with routing rules and flag ambiguous ownership.
+- first-contact-resolution-review (Support): Review aggregate resolution records for repeat contacts and metric definition gaps.
+- support-translation-review (Support): Compare translated support responses with original instructions and flag meaning changes.
+- customer-feedback-theme-map (Support): Group supplied feedback into themes with supporting excerpts and uncertainty.
+- warranty-claim-review (Support): Compare claim evidence against supplied warranty conditions and identify missing documentation.
+- service-outage-faq (Support): Draft outage FAQs from verified service facts and clearly label unknown restoration details.
+- product-requirements-gap (Product): Compare feature requirements against user needs and identify missing acceptance criteria.
+- product-roadmap-dependency (Product): Review roadmap items for prerequisite features and sequencing conflicts.
+- feature-adoption-review (Product): Compare supplied usage cohorts and feature adoption denominators.
+- product-discovery-synthesis (Product): Synthesize interview notes into evidence-backed needs and unanswered questions.
+- prototype-feedback-review (Product): Map prototype feedback to interaction steps and prioritize usability hypotheses.
+- pricing-page-consistency (Product): Compare pricing page claims with supplied plan entitlements and exclusions.
+- product-sunset-checklist (Product): Review sunset plans for customer notice, migration and data export gaps.
+- release-communication-review (Product): Compare release announcements with verified shipped functionality.
+- test-case-traceability (QA): Map test cases to requirements and identify uncovered acceptance criteria.
+- regression-scope-review (QA): Review changed components and supplied dependencies to propose regression coverage.
+- bug-report-completeness (QA): Check reproduction steps, expected behavior, environment and evidence in bug reports.
+- test-data-boundary-review (QA): Review input constraints and existing cases for missing boundary conditions.
+- flaky-test-triage (QA): Compare supplied test failure histories and identify reproducibility hypotheses.
+- uat-signoff-review (QA): Compare UAT evidence with agreed acceptance conditions and unresolved defects.
+- browser-compatibility-plan (QA): Map supported browser requirements to a practical test matrix.
+- performance-test-design (QA): Review workload assumptions and define measurable performance acceptance conditions.
+- document-version-review (Documentation): Compare document revisions and identify substantive changes and missing approvals.
+- technical-glossary-review (Documentation): Review terminology definitions for ambiguity and inconsistent usage.
+- installation-guide-review (Documentation): Check installation instructions for prerequisites, commands and verification gaps.
+- troubleshooting-tree-review (Documentation): Review troubleshooting steps for missing branches and unsafe assumptions.
+- api-example-consistency (Documentation): Compare API examples with supplied schemas and parameter definitions.
+- knowledge-article-expiry (Documentation): Review article ownership, last review dates and supplied expiry policy.
+- documentation-link-audit (Documentation): Compare supplied link inventory with known status results and flag broken references.
+- changelog-classification (Documentation): Classify supplied changes into additions, fixes, breaking changes and deprecations.
+- energy-bill-reconcile (Utilities): Compare supplied meter readings, tariff components and billed consumption.
+- water-loss-review (Utilities): Compare supplied water input and output measurements and identify unexplained variance.
+- meter-reading-quality (Utilities): Review meter reading sequences for missing intervals and inconsistent units.
+- solar-generation-review (Utilities): Compare supplied generation records with stated capacity and observation conditions.
+- utility-maintenance-window (Utilities): Review planned maintenance windows for customer notification and service dependencies.
+- waste-collection-review (Utilities): Compare scheduled and recorded collections and identify missed service events.
+- recycling-contamination-review (Utilities): Compare supplied waste inspection observations against accepted material criteria.
+- utility-complaint-triage (Utilities): Classify supplied service complaints by impact and required qualified response.
+- hotel-room-readiness (Hospitality): Compare room readiness records against check-in schedules and housekeeping requirements.
+- restaurant-menu-allergen-review (Hospitality): Compare supplied ingredient lists with declared allergens; flag unknowns for qualified verification.
+- event-vendor-handoff (Hospitality): Review event supplier commitments, arrival windows and handoff responsibilities.
+- guest-feedback-review (Hospitality): Group supplied guest feedback into service themes and evidence-backed improvements.
+- banquet-capacity-review (Hospitality): Compare supplied seating plans and venue capacity constraints; flag verification needs.
+- housekeeping-inspection-review (Hospitality): Map inspection observations to supplied cleaning standards and corrective actions.
+- reservation-policy-review (Hospitality): Compare reservation terms with supplied cancellation and deposit rules.
+- hospitality-stock-waste (Hospitality): Compare supplied stock usage and waste records to identify unexplained differences.
+- construction-rfi-review (Construction): Review requests for information for drawing references, ambiguity and required response owners.
+- construction-submittal-review (Construction): Compare supplied submittal details against stated specification requirements.
+- site-progress-evidence (Construction): Compare reported progress with supplied quantities and inspection records.
+- construction-change-order-review (Construction): Review proposed changes for scope, cost, schedule and approval evidence.
+- material-delivery-check (Construction): Compare delivered materials with supplied purchase specifications and quantities.
+- site-safety-document-review (Construction): Review supplied safety checklist evidence and flag missing qualified inspections.
+- punch-list-prioritizer (Construction): Group supplied defects by location, dependency and acceptance impact.
+- handover-document-review (Construction): Compare handover package contents with required manuals, warranties and approvals.

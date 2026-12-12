@@ -1,17 +1,13 @@
-# Vanguard Guardian
+# Video Production AI — conversion funnel stage analyzer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Next.js%20Vercel%20AI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Smart Routing for Video Production AI
-
-## 🚀 Quick Start
 ```bash
-cd vanguard-guardian-322
-pip install -r requirements.txt
-python app.py
+python app.py '{"stages":[{"name":"visit","count":100},{"name":"signup","count":25}]}'
 ```
+Expected: `{"domain":"Video Production AI","funnel":[{"stage":"visit","count":100,"step_rate":1.0},{"stage":"signup","count":25,"step_rate":0.25}]}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

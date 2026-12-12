@@ -1,1 +1,13 @@
-# Cyber Wrangler FX\n\n> Smart Workflows for Finance\n\n**Tech Stack:** Python, ChromaDB\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# Finance — deduplication and canonical key resolver
+
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
+
+```bash
+python app.py '{"entries":[{"key":"Alpha"},{"key":"alpha"},{"key":"Beta"}]}'
+```
+Expected: `{"domain":"Finance","unique_count":2,"duplicates":["alpha"]}`.
+
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

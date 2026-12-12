@@ -1,17 +1,13 @@
-# Astral Agent
+# Activity rolling average
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Python%20ChromaDB-blue?style=for-the-badge" />
-</p>
+Deterministic offline Python utility, not an LLM agent. Review results before operational use.
 
-> Predictive Analytics for Fitness & Nutrition
-
-## 🚀 Quick Start
 ```bash
-cd astral-agent-473
-pip install -r requirements.txt
-python app.py
+python app.py '{"minutes":[10,20,30],"window":2}'
 ```
+Expected: `[15,25]`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

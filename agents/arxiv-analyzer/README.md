@@ -30,3 +30,8 @@ A sophisticated AI agent that helps researchers find, download, and summarize ac
    - Enter your OpenAI API Key in the sidebar.
    - Search for a topic (e.g., "AI Ethics").
    - Click **Analyze PDF** on any result to get deep insights.
+
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

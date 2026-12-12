@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="AI Interview Coach", page_icon="👨‍🏫")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("👨‍🏫 AI Coding Interview Coach")
 st.markdown("Practice your technical interviews with an AI that gives real-time feedback and hints.")
@@ -60,7 +63,7 @@ if user_input := st.chat_input("Your answer or 'Start Interview'"):
             Interviewer:
             """
             
-            response = llm.predict(prompt)
+            response = llm.invoke(prompt).content
             st.session_state.messages.append({"role": "assistant", "content": response})
             with st.chat_message("assistant"):
                 st.markdown(response)

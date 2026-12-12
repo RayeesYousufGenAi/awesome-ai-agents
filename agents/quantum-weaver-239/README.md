@@ -1,17 +1,13 @@
-# Quantum Weaver
+# Fitness & Nutrition — moving window average calculator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Supabase%20OpenAI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Scalable Workflows for Fitness & Nutrition
-
-## 🚀 Quick Start
 ```bash
-cd quantum-weaver-239
-pip install -r requirements.txt
-python app.py
+python app.py '{"window":2,"values":[10,20,30,40]}'
 ```
+Expected: `{"domain":"Fitness & Nutrition","window":2,"averages":[15.0,25.0,35.0]}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

@@ -1,17 +1,13 @@
-# Cyber Forge
+# Language Translation — deduplication and canonical key resolver
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Python%20ChromaDB-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Intelligent Workflows for Language Translation
-
-## 🚀 Quick Start
 ```bash
-cd cyber-forge-611
-pip install -r requirements.txt
-python app.py
+python app.py '{"entries":[{"key":"Alpha"},{"key":"alpha"},{"key":"Beta"}]}'
 ```
+Expected: `{"domain":"Language Translation","unique_count":2,"duplicates":["alpha"]}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

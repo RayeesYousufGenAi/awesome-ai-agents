@@ -1,17 +1,13 @@
-# Nova Copilot
+# Supply Chain & Logistics — schedule conflict and overlap detector
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Streamlit%20OpenAI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Algorithmic Synthesis for Supply Chain & Logistics
-
-## 🚀 Quick Start
 ```bash
-cd nova-copilot-707
-pip install -r requirements.txt
-python app.py
+python app.py '{"slots":[{"id":"s1","start":900,"end":1030},{"id":"s2","start":1000,"end":1100}]}'
 ```
+Expected: `{"domain":"Supply Chain & Logistics","conflicts":[["s1","s2"]],"count":1}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

@@ -1,13 +1,16 @@
 import streamlit as st
 import yfinance as yf
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Stock Sentiment Analyst", page_icon="📈")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("📉 Stock Market Sentiment Analyst")
 st.markdown("Analyze latest news and market data to determine bull/bear sentiment for any ticker.")
@@ -51,7 +54,7 @@ if st.button("Analyze Sentiment 🔍"):
                         """
                     )
                     
-                    response = llm.predict(prompt.format(ticker=ticker, news=news_titles))
+                    response = llm.invoke(prompt.format(ticker=ticker, news=news_titles)).content
                     
                     st.success("Analysis Complete!")
                     st.markdown(f"### Results for {ticker}")

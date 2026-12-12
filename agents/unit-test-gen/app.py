@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Unit Test Generator", page_icon="🧪")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🧪 AI Unit Test Generator")
 st.markdown("Instantly generate `pytest` or `unittest` suites for your Python code.")
@@ -43,7 +46,7 @@ if st.button("Generate Tests 🛠️"):
                 """
             )
             
-            response = llm.predict(prompt.format(code=code_input, framework=framework, coverage=coverage))
+            response = llm.invoke(prompt.format(code=code_input, framework=framework, coverage=coverage)).content
             
             st.success("Test Suite Generated!")
             st.code(response, language="python")

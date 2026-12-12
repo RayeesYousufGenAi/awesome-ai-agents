@@ -1,0 +1,44 @@
+# Batch 7
+
+40 task-specific model-assisted review workflows across ten domains. Exact directory collisions checked against parent tree. No external actions or independent deterministic engines added in this batch. Semantic overlap and inference quality require review. CI pending.
+
+- cash-flow-variance (Finance): Compare planned and actual cash inflows and outflows by period; reconcile variance drivers.
+- invoice-aging-review (Finance): Group unpaid invoices by days overdue and identify collection priorities from supplied dates.
+- expense-policy-review (Finance): Compare expense line items against supplied reimbursement rules and flag exceptions.
+- budget-transfer-review (Finance): Evaluate proposed budget reallocations against stated restrictions and remaining balances.
+- renewal-risk-review (Sales): Review contract renewal dates, usage and customer concerns; identify evidence-backed renewal risks.
+- sales-handoff-review (Sales): Check deal commitments against delivery requirements and identify missing handoff information.
+- territory-coverage-review (Sales): Compare account coverage against assigned territories and identify unassigned accounts.
+- quote-completeness-review (Sales): Check quote line items, exclusions, validity and approval requirements for missing details.
+- campaign-attribution-review (Marketing): Compare attribution models and supplied conversion evidence; identify double counting risks.
+- email-deliverability-review (Marketing): Review supplied bounce codes and authentication results; prioritize legitimate deliverability fixes.
+- content-refresh-prioritizer (Marketing): Prioritize existing pages using supplied traffic decay, accuracy and update effort.
+- landing-page-message-audit (Marketing): Compare ad promises with landing page copy and identify message inconsistencies.
+- shipping-exception-review (Ecommerce): Classify shipment exceptions by status, promised date and customer impact.
+- catalog-attribute-audit (Ecommerce): Compare product attributes against category requirements and flag missing values.
+- promotion-stacking-review (Ecommerce): Evaluate supplied discount rules for conflicting eligibility and unintended stacking.
+- checkout-friction-review (Ecommerce): Map supplied checkout observations to likely friction points and propose measurement tests.
+- shift-handover-review (Operations): Review outgoing shift notes for unresolved incidents, ownership and handover gaps.
+- service-credit-review (Operations): Compare supplied SLA breach records against service credit clauses and flag calculation assumptions.
+- queue-backlog-review (Operations): Classify backlog by age, dependencies and priority; identify bottlenecks.
+- process-control-review (Operations): Map process steps to stated controls and identify missing evidence or segregation of duties.
+- employee-offboarding-checklist (HR): Review anonymized offboarding requirements and completed actions for access and asset handover gaps.
+- training-curriculum-gap (HR): Compare training objectives with lesson coverage and assessment evidence.
+- workforce-coverage-review (HR): Compare aggregate shift staffing with required coverage; flag understaffed intervals without individual selection.
+- interview-rubric-review (HR): Review job-related interview criteria for clarity, consistency and irrelevant personal criteria.
+- api-error-contract-review (Development): Compare documented error responses with supplied examples and identify inconsistent status or schema behavior.
+- database-migration-review (Development): Review proposed schema changes for backward compatibility, locking and data migration risks.
+- feature-flag-cleanup-review (Development): Review flag inventory, rollout state and dependencies; identify candidates for manual cleanup.
+- dependency-upgrade-plan (Development): Compare supplied dependency versions and release notes; propose staged compatibility tests.
+- log-redaction-review (Security): Review sanitized log samples for potentially sensitive fields and propose redaction rules.
+- security-control-evidence (Security): Map supplied control requirements to evidence and identify unverified controls.
+- certificate-renewal-review (Security): Review certificate inventory and expiry dates; prioritize renewal and verification actions.
+- incident-communications-review (Security): Review incident notification drafts for verified facts, uncertainty and appropriate audience.
+- research-source-comparison (Research): Compare supplied source excerpts for agreement, conflicting claims and evidence quality.
+- survey-question-bias-review (Research): Identify leading, ambiguous and double-barreled questions in a supplied questionnaire.
+- measurement-definition-review (Research): Review metric definitions for inconsistent denominators, units and measurement windows.
+- literature-screening-review (Research): Apply supplied inclusion criteria to abstracts and explain uncertain screening outcomes.
+- lesson-objective-alignment (Education): Compare lesson activities and assessments with stated learning objectives.
+- rubric-consistency-review (Education): Check grading rubric descriptors for overlapping levels and observable criteria.
+- practice-problem-review (Education): Review supplied practice questions and answer explanations for ambiguity and correctness.
+- course-prerequisite-map (Education): Map supplied course topics to prerequisites and identify sequencing gaps.

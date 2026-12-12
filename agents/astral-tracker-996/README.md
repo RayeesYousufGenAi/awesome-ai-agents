@@ -1,17 +1,13 @@
-# Astral Tracker
+# Public source citation coverage
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-LlamaIndex%20Gemini-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent.
 
-> Smart Processing for Politics & OSINT
-
-## 🚀 Quick Start
 ```bash
-cd astral-tracker-996
-pip install -r requirements.txt
-python app.py
+python app.py '{"claims":[{"id":1,"sources":[]},{"id":2,"sources":["https://example.org"]}]}'
 ```
+Expected: `[1]`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

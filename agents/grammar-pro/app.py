@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Grammar Pro", page_icon="✍️")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("✍️ AI Grammar & Tone Optimizer")
 st.markdown("Beyond basic spellcheck. Adjust the vibe of your writing for any audience.")
@@ -42,7 +45,7 @@ if st.button("Fix & Polish ✨"):
                 """
             )
             
-            response = llm.predict(prompt.format(text=text_input, vibe=vibe))
+            response = llm.invoke(prompt.format(text=text_input, vibe=vibe)).content
             
             st.success("Polish Complete!")
             st.markdown(response)

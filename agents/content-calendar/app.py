@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Content Calendar", page_icon="📅")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("📅 AI Video Content Calendar")
 st.markdown("Generate a 30-day content strategy for YouTube, TikTok, or Instagram.")
@@ -40,7 +43,7 @@ if st.button("Generate Strategy 🚀"):
                 """
             )
             
-            response = llm.predict(prompt.format(niche=niche, platforms=", ".join(platform)))
+            response = llm.invoke(prompt.format(niche=niche, platforms=", ".join(platform))).content
             
             st.success("Calendar Ready!")
             st.markdown(response)

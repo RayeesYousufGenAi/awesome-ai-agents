@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Contract Compare", page_icon="📜")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("📜 AI Contract Comparison Bot")
 st.markdown("Compare two versions of a contract and instantly highlight changes in rights or obligations.")
@@ -45,7 +48,7 @@ if st.button("Analyze Changes 🔍"):
                 """
             )
             
-            response = llm.predict(prompt.format(v1=v1, v2=v2))
+            response = llm.invoke(prompt.format(v1=v1, v2=v2)).content
             
             st.success("Comparison Ready!")
             st.markdown(response)

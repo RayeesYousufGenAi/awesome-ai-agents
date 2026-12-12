@@ -1,0 +1,7 @@
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+from agent_runtime.ui import launch
+SPEC = {"name":"Design Interface Review","category":"Engineering","task":"Compare component interface specifications for mismatched units and tolerances","input":"Paste relevant evidence and criteria. Remove confidential data."}
+if __name__ == "__main__":
+    launch(SPEC)

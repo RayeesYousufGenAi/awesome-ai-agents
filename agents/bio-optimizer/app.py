@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Social Bio Optimizer", page_icon="👤")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("👤 Social Media Bio Optimizer")
 st.markdown("Turn your boring bio into a professional, high-conversion 'landing page' for your profile.")
@@ -42,7 +45,7 @@ if st.button("Optimize Bio ✨"):
                 """
             )
             
-            response = llm.predict(prompt.format(bio=current_bio, platform=platform))
+            response = llm.invoke(prompt.format(bio=current_bio, platform=platform)).content
             
             st.success("Bio Ready!")
             st.markdown(response)

@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Insta Caption Writer", page_icon="📸")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("📸 AI Instagram Caption Writer")
 st.markdown("Generate high-engagement Instagram captions with hooks and hashtags.")
@@ -43,7 +46,7 @@ if st.button("Write Captions ✨"):
                 """
             )
             
-            response = llm.predict(prompt.format(desc=image_desc, tone=tone))
+            response = llm.invoke(prompt.format(desc=image_desc, tone=tone)).content
             
             st.success("Captions Generated!")
             st.markdown(response)

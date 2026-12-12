@@ -16,19 +16,20 @@ from youtube_transcript_api._errors import TranscriptsDisabled, NoTranscriptFoun
 
 load_dotenv()
 
-# Validate OpenAI API key early for clearer error messages
+# Validate OpenAI API key cleanly in Streamlit UI without crashing credential-free imports
 openai_api_key = os.environ.get("OPENAI_API_KEY")
 if not openai_api_key:
-    raise ValueError(
-        "OPENAI_API_KEY environment variable is not set. "
-        "Please set it in your .env file or environment variables."
-    )
+    st.warning("Please set the OPENAI_API_KEY environment variable to summarize videos.")
+    st.stop()
 
 st.set_page_config(
     page_title="📺 YouTube Video Summarizer",
     page_icon="📺",
     layout="wide"
 )
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("📺 YouTube Video Summarizer")
 st.caption("Paste a YouTube URL and get an AI-generated summary with key points from the transcript")
 

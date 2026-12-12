@@ -1,17 +1,13 @@
-# Echo Optimizer
+# Data Engineering AI — conversion funnel stage analyzer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Rust%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Predictive Strategy for Data Engineering AI
-
-## 🚀 Quick Start
 ```bash
-cd echo-optimizer-623
-pip install -r requirements.txt
-python app.py
+python app.py '{"stages":[{"name":"visit","count":100},{"name":"signup","count":25}]}'
 ```
+Expected: `{"domain":"Data Engineering AI","funnel":[{"stage":"visit","count":100,"step_rate":1.0},{"stage":"signup","count":25,"step_rate":0.25}]}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

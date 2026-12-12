@@ -14,10 +14,18 @@ from dotenv import load_dotenv
 load_dotenv()
 
 st.set_page_config(page_title="🌐 AI Web Researcher", page_icon="🌐", layout="wide")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 st.title("🌐 AI Web Researcher")
 st.caption("Enter a topic or URL — get AI-powered research summary with key findings")
 
-client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
+api_key = os.environ.get("OPENAI_API_KEY")
+if not api_key:
+    st.warning("Please set the OPENAI_API_KEY environment variable to run web research.")
+    st.stop()
+
+client = OpenAI(api_key=api_key)
 
 
 def scrape_url(url: str) -> str:

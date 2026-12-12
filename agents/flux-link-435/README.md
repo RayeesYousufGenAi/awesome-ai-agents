@@ -1,17 +1,13 @@
-# Flux Link
+# Robotics & IoT — weighted risk matrix scorer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-AutoGen%20GPT-4o-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Predictive Analytics for Robotics & IoT
-
-## 🚀 Quick Start
 ```bash
-cd flux-link-435
-pip install -r requirements.txt
-python app.py
+python app.py '{"risks":[{"id":"R1","likelihood":4,"impact":5},{"id":"R2","likelihood":2,"impact":2}]}'
 ```
+Expected: `{"domain":"Robotics & IoT","risks":[{"id":"R1","score":20.0,"level":"high"},{"id":"R2","score":4.0,"level":"low"}]}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

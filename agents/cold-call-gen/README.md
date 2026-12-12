@@ -17,3 +17,8 @@ Turn dreaded outbound calls into high-conversion conversations with scripts that
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

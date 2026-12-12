@@ -1,1 +1,1 @@
-requests\npython-dotenv
+# Python standard library only

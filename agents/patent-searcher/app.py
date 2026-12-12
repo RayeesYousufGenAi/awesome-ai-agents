@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="Patent Searcher", page_icon="📜")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("📜 AI Patent Searcher")
 st.markdown("Search for existing patents and check the novelty of your invention idea.")
@@ -42,7 +45,7 @@ if st.button("Search & Analyze Novelty 🔍"):
                 """
             )
             
-            response = llm.predict(prompt.format(idea=idea))
+            response = llm.invoke(prompt.format(idea=idea)).content
             
             st.success("Analysis Ready!")
             st.markdown(response)

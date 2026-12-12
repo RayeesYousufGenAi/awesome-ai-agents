@@ -1,17 +1,13 @@
-# Zephyr Copilot
+# Climate Tech & ESG — inventory reorder point evaluator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Next.js%20Vercel%20AI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Scalable Analytics for Climate Tech & ESG
-
-## 🚀 Quick Start
 ```bash
-cd zephyr-copilot-815
-pip install -r requirements.txt
-python app.py
+python app.py '{"items":[{"sku":"SKU-1","on_hand":4,"reorder_point":10},{"sku":"SKU-2","on_hand":20,"reorder_point":10}]}'
 ```
+Expected: `{"domain":"Climate Tech & ESG","reorder":[{"sku":"SKU-1","deficit":6}],"count":1}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

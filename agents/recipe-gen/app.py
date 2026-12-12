@@ -1,12 +1,15 @@
 import streamlit as st
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
 st.set_page_config(page_title="AI Recipe Generator", page_icon="🍳")
+
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
 
 st.title("🍳 AI Recipe Generator")
 st.markdown("No more 'what to eat?' moments. Generate recipes based on ingredients you already have.")
@@ -44,7 +47,7 @@ if st.button("Generate Recipe 👩‍🍳"):
                 """
             )
             
-            response = llm.predict(prompt.format(ingredients=ingredients, meal=meal_type, diet=", ".join(diet)))
+            response = llm.invoke(prompt.format(ingredients=ingredients, meal=meal_type, diet=", ".join(diet))).content
             
             st.success("Recipe Ready!")
             st.markdown(response)

@@ -1,0 +1,65 @@
+name: Expansion validation
+on:
+  push:
+    branches: [expansion/10000-agents]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p 'test_legacy_*.py' -v
+      - run: python scripts/build_catalog.py
+      - run: git diff --exit-code -- docs/catalog.json
+      - run: python scripts/audit_expansion.py
+      - run: python -m unittest discover -s tests -p test_expansion.py -v
+      - run: python -m unittest discover -s tests -p test_tabular.py -v
+      - run: python -m unittest discover -s tests -p test_business.py -v
+      - run: python -m unittest discover -s tests -p test_operations.py -v
+      - run: python -m unittest discover -s tests -p test_developer.py -v
+      - run: python -m unittest discover -s tests -p test_metrics.py -v
+      - run: python -m unittest discover -s tests -p test_record_checks.py -v
+      - run: python -m unittest discover -s tests -p test_json_records.py -v
+      - run: python -m unittest discover -s tests -p test_text_checks.py -v
+      - run: python -m unittest discover -s tests -p test_reconcile.py -v
+      - run: python -m unittest discover -s tests -p test_series.py -v
+      - run: python -m unittest discover -s tests -p test_graph.py -v
+      - run: python -m unittest discover -s tests -p test_interval.py -v
+      - run: python -m unittest discover -s tests -p test_categorical.py -v
+      - run: python -m unittest discover -s tests -p test_set_compare.py -v
+      - run: pip install 'streamlit>=1.40,<2' pip-audit
+      - run: pip-audit
+  startup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'streamlit>=1.40,<2'
+      - run: python scripts/smoke_expansion.py ${{ matrix.shard }} 16
+  inference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          docker run -d --name ollama -p 127.0.0.1:11434:11434 ollama/ollama:0.6.8
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          docker exec ollama ollama pull smollm2:135m
+          PYTHONPATH=. python tests/expansion_inference.py

@@ -1,0 +1,7 @@
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+from agent_runtime.json_records_ui import launch
+SPEC = {"name":"Environment Sample Json Required Keys","category":"JSON record analytics","mode":"required-keys","fields":["sample_id","parameter","unit"],"task":"Analyze environment-sample JSON records with declared fields sample_id, parameter, unit. Report missing required keys. Interpret only computed evidence.","example":"[\n  {\n    \"sample_id\": \"example-1\",\n    \"parameter\": \"sample\",\n    \"unit\": \"sample\"\n  }\n]"}
+if __name__ == "__main__":
+    launch(SPEC)

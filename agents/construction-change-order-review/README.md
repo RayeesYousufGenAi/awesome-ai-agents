@@ -1,0 +1,9 @@
+# Construction Change Order Review
+
+Review proposed changes for scope, cost, schedule and approval evidence.
+
+From repository root: `pip install -r agents/construction-change-order-review/requirements.txt` then `streamlit run agents/construction-change-order-review/app.py`.
+
+Select local Ollama (pull smollm2:135m) or OpenAI (set OPENAI_API_KEY). Model-assisted review only; verify output manually. No autonomous actions. CI pending.
+
+Awesome AI Agents • Curated by [Rayees Yousuf](https://github.com/RayeesYousufGenAi).

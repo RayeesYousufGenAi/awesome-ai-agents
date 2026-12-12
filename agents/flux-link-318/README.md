@@ -1,17 +1,13 @@
-# Flux Link
+# Academic Research & ArXiv — cohort retention rate summarizer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Golang%20Claude%203-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Algorithmic Workflows for Academic Research & ArXiv
-
-## 🚀 Quick Start
 ```bash
-cd flux-link-318
-pip install -r requirements.txt
-python app.py
+python app.py '{"cohorts":[{"name":"2026-01","initial":80,"retained":60}]}'
 ```
+Expected: `{"domain":"Academic Research & ArXiv","cohorts":[{"cohort":"2026-01","retention":0.75}]}`.
 
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+<!-- awesome-ai-agents-brand -->
+**Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
+
+Original authors and contributors retain their respective credits.

@@ -1,0 +1,7 @@
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
+from agent_runtime.metrics_ui import launch
+SPEC = {"name":"On Time Delivery Rate","category":"Logistics","input":"on_time,total","example":"90,100","task":"Calculate on-time delivery percentage.","mode":"on-time-delivery-rate"}
+if __name__ == "__main__":
+    launch(SPEC)

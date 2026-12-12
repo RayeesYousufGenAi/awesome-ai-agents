@@ -1,0 +1,5 @@
+# Subscription Revenue Series Quartiles
+
+Curated by Rayees Yousuf. Calculates quartiles on subscription-revenue observations locally. Enter comma-separated numbers in their original order. Optional AI interpretation requires explicit action.
+
+Run from repository root: `streamlit run agents/subscription-revenue-series-quartiles/app.py`.

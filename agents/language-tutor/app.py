@@ -7,6 +7,9 @@ load_dotenv()
 
 st.set_page_config(page_title="Language Tutor", page_icon="🌎")
 
+# awesome-ai-agents-brand
+st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/RayeesYousufGenAi) · [Project & contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents)")
+
 st.title("🌎 AI Language Tutor")
 st.markdown("Practice speaking any language with an AI tutor that corrects your grammar in real-time.")
 
@@ -49,7 +52,7 @@ if user_input := st.chat_input(f"Type your {lang} message here..."):
             Tutor:
             """
             
-            response = llm.predict(prompt)
+            response = llm.invoke(prompt).content
             st.session_state.chat_history.append({"role": "assistant", "content": response})
             with st.chat_message("assistant"):
                 st.markdown(response)

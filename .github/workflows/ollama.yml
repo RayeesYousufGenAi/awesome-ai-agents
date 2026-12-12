@@ -1,0 +1,32 @@
+name: Local Ollama inference
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'agents/chatbot/**'
+      - 'demos/**'
+      - 'tests/ollama_inference.py'
+      - '.github/workflows/ollama.yml'
+permissions:
+  contents: read
+jobs:
+  inference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r agents/chatbot/requirements.txt
+      - run: |
+          docker run -d --name ollama -p 127.0.0.1:11434:11434 ollama/ollama:0.6.8
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          docker exec ollama ollama pull smollm2:135m
+      - run: python tests/ollama_inference.py
+      - run: PYTHONPATH=demos python -c 'from local_model import generate; assert all(generate(mode, "smollm2:135m", "A meeting is scheduled tomorrow.").strip() for mode in ("Chat", "Email draft", "Summarize"))'
+      - if: always()
+        run: docker logs ollama || true
