@@ -1,7 +1,7 @@
 """Migrate simple legacy prompt imports and predict calls across the collection."""
 import ast
-from pathlib import Path
 import re
+from pathlib import Path
 
 for path in sorted(Path("agents").glob("*/app.py")):
     source = path.read_text(encoding="utf-8")

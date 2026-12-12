@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.json_records import analyze
+
 
 class JsonRecordsTests(unittest.TestCase):
     def test_modes(self):

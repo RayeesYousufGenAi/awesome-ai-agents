@@ -1,8 +1,7 @@
 """Apply consistent collection branding without replacing contributor credits."""
 import argparse
-from pathlib import Path
 import ast
-import re
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MARKER = "<!-- awesome-ai-agents-brand -->"

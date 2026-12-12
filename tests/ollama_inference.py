@@ -1,6 +1,7 @@
 """Real local inference; requires a running Ollama with smollm2:135m."""
 import sys
 from pathlib import Path
+
 from langchain_openai import ChatOpenAI
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/chatbot"))

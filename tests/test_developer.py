@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.developer import analyze
+
 
 class DeveloperTests(unittest.TestCase):
     def test_imports(self):

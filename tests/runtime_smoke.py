@@ -2,6 +2,7 @@
 import os
 import sys
 from pathlib import Path
+
 from streamlit.testing.v1 import AppTest
 
 path = Path(sys.argv[1]).resolve()

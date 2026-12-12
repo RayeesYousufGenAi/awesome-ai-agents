@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.tabular import analyze
+
 
 class TabularTests(unittest.TestCase):
     def test_nulls(self):

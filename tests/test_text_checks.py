@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.text_checks import analyze
+
 
 class TextChecksTests(unittest.TestCase):
     def test_modes(self):

@@ -1,6 +1,8 @@
 import json
 import unittest
+
 from agent_runtime.graph import analyze
+
 
 class GraphTests(unittest.TestCase):
     def test_modes(self):

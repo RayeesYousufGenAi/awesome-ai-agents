@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.categorical import analyze
+
 
 class CategoricalTests(unittest.TestCase):
     def test_modes(self):

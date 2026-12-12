@@ -2,6 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
+
 class CatalogTests(unittest.TestCase):
     def test_inventory(self):
         root = Path(__file__).resolve().parents[1]

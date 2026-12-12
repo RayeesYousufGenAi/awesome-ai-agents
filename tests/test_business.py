@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.business import calculate
+
 
 class BusinessTests(unittest.TestCase):
     def test_examples(self):

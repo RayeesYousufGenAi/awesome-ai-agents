@@ -1,6 +1,6 @@
 import importlib.util
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 spec = importlib.util.spec_from_file_location("provider", Path(__file__).resolve().parents[1] / "agents/chatbot/provider.py")
 provider = importlib.util.module_from_spec(spec)

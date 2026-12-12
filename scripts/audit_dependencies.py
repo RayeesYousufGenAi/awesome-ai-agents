@@ -4,6 +4,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+
 def main():
     shard, total = map(int, sys.argv[1:])
     if not 0 <= shard < total:
@@ -19,7 +20,7 @@ def main():
         groups.setdefault(key, manifest)
     failed = []
     for manifest in list(groups.values())[shard::total]:
-        result = subprocess.run([sys.executable, "-m", "pip_audit", "-r", str(manifest)], timeout=600)
+        result = subprocess.run([sys.executable, "-m", "pip_audit", "-r", str(manifest)], check=False, timeout=600)
         if result.returncode:
             failed.append(str(manifest))
     if failed:

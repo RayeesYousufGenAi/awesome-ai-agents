@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.metrics import calculate
+
 
 class MetricsTests(unittest.TestCase):
     def test_examples(self):

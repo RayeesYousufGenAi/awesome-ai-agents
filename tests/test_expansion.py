@@ -2,7 +2,9 @@ import ast
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+
 from agent_runtime.core import messages, run
+
 
 class ExpansionTests(unittest.TestCase):
     def test_specs(self):
@@ -23,6 +25,5 @@ class ExpansionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             messages({"task":"review"},"")
     def test_no_key(self):
-        with patch.dict("os.environ",{"OPENAI_API_KEY":""}):
-            with self.assertRaises(ValueError):
-                run({"task":"review"},"example","OpenAI","model")
+        with patch.dict("os.environ", {"OPENAI_API_KEY": ""}), self.assertRaises(ValueError):
+            run({"task": "review"}, "example", "OpenAI", "model")

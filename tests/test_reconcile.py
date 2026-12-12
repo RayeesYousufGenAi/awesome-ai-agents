@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.reconcile import analyze
+
 
 class ReconcileTests(unittest.TestCase):
     def test_modes(self):

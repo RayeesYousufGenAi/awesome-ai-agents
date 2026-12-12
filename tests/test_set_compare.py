@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.set_compare import analyze
+
 
 class SetCompareTests(unittest.TestCase):
     def test_modes(self):

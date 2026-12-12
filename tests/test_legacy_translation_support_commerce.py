@@ -1,6 +1,7 @@
 import importlib.util
-from pathlib import Path
 import unittest
+from pathlib import Path
+
 
 def load(slug):
     spec = importlib.util.spec_from_file_location(slug, Path(__file__).resolve().parents[1] / "agents" / slug / "app.py")

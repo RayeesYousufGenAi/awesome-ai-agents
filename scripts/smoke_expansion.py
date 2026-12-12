@@ -4,6 +4,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+
 def main():
     shard,total=map(int,sys.argv[1:])
     if not 0<=shard<total:

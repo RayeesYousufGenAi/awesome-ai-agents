@@ -1,6 +1,6 @@
 import importlib.util
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 spec = importlib.util.spec_from_file_location("inventory_app", Path(__file__).resolve().parents[1] / "agents/apex-agent-474/app.py")
 app = importlib.util.module_from_spec(spec)

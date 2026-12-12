@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.record_checks import analyze
+
 
 class RecordChecksTests(unittest.TestCase):
     def run_mode(self,mode):

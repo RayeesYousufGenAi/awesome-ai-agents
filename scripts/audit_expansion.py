@@ -4,6 +4,7 @@ import itertools
 import re
 from pathlib import Path
 
+
 def specs():
     for path in sorted(Path("agents").glob("*/app.py")):
         for node in ast.parse(path.read_text(encoding="utf-8")).body:

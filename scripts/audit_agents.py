@@ -3,6 +3,7 @@ import ast
 import json
 from pathlib import Path
 
+
 def audit(root):
     rows = []
     for path in sorted(root.glob("agents/*/app.py")):

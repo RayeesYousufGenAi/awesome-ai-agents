@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.operations import calculate
+
 
 class OperationsTests(unittest.TestCase):
     def test_funnel(self):

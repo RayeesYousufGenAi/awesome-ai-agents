@@ -1,5 +1,7 @@
 import unittest
+
 from agent_runtime.series import analyze
+
 
 class SeriesTests(unittest.TestCase):
     def test_modes(self):
