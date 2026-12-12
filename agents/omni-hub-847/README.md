@@ -1,20 +1,11 @@
-# Omni Hub
+# Salesforce & CRM — cohort retention rate summarizer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-AutoGen%20GPT-4o-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Adaptive Analytics for Salesforce & CRM
-
-## 🚀 Quick Start
 ```bash
-cd omni-hub-847
-pip install -r requirements.txt
-python app.py
+python app.py '{"cohorts":[{"name":"2026-01","initial":80,"retained":60}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Salesforce & CRM","cohorts":[{"cohort":"2026-01","retention":0.75}]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

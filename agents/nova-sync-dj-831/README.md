@@ -1,20 +1,11 @@
-# Nova Sync DJ
+# Music & Audio Synthesis — batch throughput and latency summarizer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Streamlit%20OpenAI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Algorithmic Processing for Music & Audio Synthesis
-
-## 🚀 Quick Start
 ```bash
-cd nova-sync-dj-831
-pip install -r requirements.txt
-python app.py
+python app.py '{"latencies_ms":[12,45,20,80,30]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Music & Audio Synthesis","min_ms":12.0,"max_ms":80.0,"p95_ms":45.0}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

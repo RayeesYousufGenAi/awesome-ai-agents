@@ -1,4 +1,11 @@
-# Nexus Forge\n\n> Smart Strategy for EduTech\n\n**Tech Stack:** Streamlit, OpenAI\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# EduTech — inventory reorder point evaluator
+
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
+
+```bash
+python app.py '{"items":[{"sku":"SKU-1","on_hand":4,"reorder_point":10},{"sku":"SKU-2","on_hand":20,"reorder_point":10}]}'
+```
+Expected: `{"domain":"EduTech","reorder":[{"sku":"SKU-1","deficit":6}],"count":1}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
