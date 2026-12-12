@@ -15,4 +15,7 @@ def analyze(prices):
     return {"log_return": sum(returns), "period_volatility": statistics.pstdev(returns), "max_drawdown": drawdown}
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
+        print("Usage: python app.py < input.json")
+        sys.exit(0)
     print(json.dumps(analyze(json.load(sys.stdin)), allow_nan=False))

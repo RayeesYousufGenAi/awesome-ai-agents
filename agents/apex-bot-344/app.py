@@ -1,3 +1,4 @@
+import sys
 import math
 
 def analyze(tickets, now):
@@ -23,6 +24,9 @@ def analyze(tickets, now):
     return {"overdue": overdue, "pending": pending, "resolved_late": resolved_late}
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
+        print("Usage: python app.py < input.json")
+        sys.exit(0)
     import json
     import sys
     print(json.dumps(analyze(**json.load(sys.stdin)), allow_nan=False))

@@ -18,4 +18,7 @@ def analyze(graph, start):
     return {"unreachable": sorted(set(graph)-seen), "dangling": dangling, "terminal": sorted(s for s in seen if not graph[s])}
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
+        print("Usage: python app.py < input.json")
+        sys.exit(0)
     print(json.dumps(analyze(**json.load(sys.stdin))))

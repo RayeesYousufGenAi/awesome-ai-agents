@@ -23,7 +23,12 @@ st.caption("[Awesome AI Agents • Curated by Rayees Yousuf](https://github.com/
 st.title("📄 AI Resume Builder")
 st.caption("Create professional resumes with AI-powered content generation and PDF export")
 
-client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
+api_key = os.environ.get("OPENAI_API_KEY")
+if not api_key:
+    st.warning("Please set the OPENAI_API_KEY environment variable to generate resumes.")
+    st.stop()
+
+client = OpenAI(api_key=api_key)
 
 
 def sanitize_filename(name):

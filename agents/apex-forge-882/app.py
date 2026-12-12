@@ -1,3 +1,4 @@
+import sys
 import math
 
 def analyze(area_m2, target_mm, rainfall_mm, efficiency):
@@ -7,6 +8,9 @@ def analyze(area_m2, target_mm, rainfall_mm, efficiency):
     return {"net_liters":area_m2*deficit,"gross_liters":area_m2*deficit/efficiency}
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
+        print("Usage: python app.py < input.json")
+        sys.exit(0)
     import json
     import sys
     print(json.dumps(analyze(**json.load(sys.stdin)), allow_nan=False))

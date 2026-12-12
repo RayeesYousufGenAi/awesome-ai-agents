@@ -1,3 +1,4 @@
+import sys
 import math
 
 def analyze(deliveries):
@@ -11,6 +12,9 @@ def analyze(deliveries):
     return {"count":n,"late":sum(x>0 for x in delays),"on_time_rate":sum(x==0 for x in delays)/n if n else None,"mean_delay":sum(delays)/n if n else None}
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
+        print("Usage: python app.py < input.json")
+        sys.exit(0)
     import json
     import sys
     print(json.dumps(analyze(**json.load(sys.stdin)), allow_nan=False))
