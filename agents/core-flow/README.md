@@ -1,4 +1,11 @@
-# Core Flow\n\n> Dynamic Synthesis for Crypto\n\n**Tech Stack:** LlamaIndex, Gemini\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# Crypto — quota allocation balancer
+
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
+
+```bash
+python app.py '{"total_pool":100,"shares":{"alpha":1,"beta":3}}'
+```
+Expected: `{"domain":"Crypto","allocations":{"alpha":25.0,"beta":75.0}}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

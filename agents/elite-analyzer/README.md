@@ -1,4 +1,11 @@
-# Elite Analyzer\n\n> Real-Time Workflows for HR\n\n**Tech Stack:** LlamaIndex, Gemini\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# HR — dependency cycle and root checker
+
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
+
+```bash
+python app.py '{"nodes":[{"id":"a","deps":[]},{"id":"b","deps":["a","x"]}]}'
+```
+Expected: `{"domain":"HR","roots":["a"],"missing_deps":["x"]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

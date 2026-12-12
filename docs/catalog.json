@@ -7187,182 +7187,182 @@
   {
     "slug": "core-architect-414",
     "name": "Core Architect 414",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-bot",
     "name": "Core Bot",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-bot-dj-522",
     "name": "Core Bot Dj 522",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-copilot",
     "name": "Core Copilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-copilot-131",
     "name": "Core Copilot 131",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-copilot-387",
     "name": "Core Copilot 387",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-copilot-620",
     "name": "Core Copilot 620",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-copilot-689",
     "name": "Core Copilot 689",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-copilot-dj-415",
     "name": "Core Copilot Dj 415",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-engine",
     "name": "Core Engine",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-engine-220",
     "name": "Core Engine 220",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-engine-fx",
     "name": "Core Engine Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-engine-med",
     "name": "Core Engine Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-flow",
     "name": "Core Flow",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-guardian-167",
     "name": "Core Guardian 167",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-guardian-639",
     "name": "Core Guardian 639",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-guardian-802",
     "name": "Core Guardian 802",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-guardian-fx",
     "name": "Core Guardian Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-hub",
     "name": "Core Hub",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-hub-805",
     "name": "Core Hub 805",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-link",
     "name": "Core Link",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-link-395",
     "name": "Core Link 395",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-optimizer-713",
     "name": "Core Optimizer 713",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-oracle-671",
     "name": "Core Oracle 671",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-oracle-sec-189",
     "name": "Core Oracle Sec 189",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-sync-418",
     "name": "Core Sync 418",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-sync-749",
     "name": "Core Sync 749",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-sync-990",
     "name": "Core Sync 990",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-synth-873",
     "name": "Core Synth 873",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-tracker-320",
     "name": "Core Tracker 320",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-tracker-661",
     "name": "Core Tracker 661",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-tracker-709",
     "name": "Core Tracker 709",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-tracker-851",
     "name": "Core Tracker 851",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-weaver-976",
     "name": "Core Weaver 976",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-wrangler-810",
     "name": "Core Wrangler 810",
-    "source": false
+    "source": true
   },
   {
     "slug": "core-wrangler-862",
     "name": "Core Wrangler 862",
-    "source": false
+    "source": true
   },
   {
     "slug": "cost-center-mapping",
@@ -9852,157 +9852,157 @@
   {
     "slug": "cyber-agent-840",
     "name": "Cyber Agent 840",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-analyzer",
     "name": "Cyber Analyzer",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-analyzer-260",
     "name": "Cyber Analyzer 260",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-architect-307",
     "name": "Cyber Architect 307",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-copilot",
     "name": "Cyber Copilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-copilot-693",
     "name": "Cyber Copilot 693",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-engine",
     "name": "Cyber Engine",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-engine-112",
     "name": "Cyber Engine 112",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-engine-653",
     "name": "Cyber Engine 653",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-forge-203",
     "name": "Cyber Forge 203",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-forge-611",
     "name": "Cyber Forge 611",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-forge-928",
     "name": "Cyber Forge 928",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-forge-929",
     "name": "Cyber Forge 929",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-guardian-682",
     "name": "Cyber Guardian 682",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-guardian-966",
     "name": "Cyber Guardian 966",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-hub-998",
     "name": "Cyber Hub 998",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-link-393",
     "name": "Cyber Link 393",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-optimizer-180",
     "name": "Cyber Optimizer 180",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-optimizer-484",
     "name": "Cyber Optimizer 484",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-optimizer-621",
     "name": "Cyber Optimizer 621",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-oracle-588",
     "name": "Cyber Oracle 588",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-oracle-fx",
     "name": "Cyber Oracle Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-scout-227",
     "name": "Cyber Scout 227",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-scout-329",
     "name": "Cyber Scout 329",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-sync-med",
     "name": "Cyber Sync Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-synth-694",
     "name": "Cyber Synth 694",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-tracker-543",
     "name": "Cyber Tracker 543",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-weaver",
     "name": "Cyber Weaver",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-weaver-748",
     "name": "Cyber Weaver 748",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-wrangler-913",
     "name": "Cyber Wrangler 913",
-    "source": false
+    "source": true
   },
   {
     "slug": "cyber-wrangler-fx",
     "name": "Cyber Wrangler Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "dashboard-metric-reconcile",
@@ -12797,132 +12797,132 @@
   {
     "slug": "echo-agent-852",
     "name": "Echo Agent 852",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-agent-921",
     "name": "Echo Agent 921",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-analyzer-985",
     "name": "Echo Analyzer 985",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-architect-410",
     "name": "Echo Architect 410",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-architect-612",
     "name": "Echo Architect 612",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-architect-740",
     "name": "Echo Architect 740",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-architect-853",
     "name": "Echo Architect 853",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-architect-953",
     "name": "Echo Architect 953",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-bot-652",
     "name": "Echo Bot 652",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-engine-780",
     "name": "Echo Engine 780",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-engine-999",
     "name": "Echo Engine 999",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-forge-716",
     "name": "Echo Forge 716",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-guardian-208",
     "name": "Echo Guardian 208",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-guardian-sec-685",
     "name": "Echo Guardian Sec 685",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-link-799",
     "name": "Echo Link 799",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-node-340",
     "name": "Echo Node 340",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-node-439",
     "name": "Echo Node 439",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-optimizer-165",
     "name": "Echo Optimizer 165",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-optimizer-623",
     "name": "Echo Optimizer 623",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-pilot-962",
     "name": "Echo Pilot 962",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-scout-687",
     "name": "Echo Scout 687",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-scout-790",
     "name": "Echo Scout 790",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-sync-sec-921",
     "name": "Echo Sync Sec 921",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-tracker-633",
     "name": "Echo Tracker 633",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-tracker-641",
     "name": "Echo Tracker 641",
-    "source": false
+    "source": true
   },
   {
     "slug": "echo-wrangler-530",
     "name": "Echo Wrangler 530",
-    "source": false
+    "source": true
   },
   {
     "slug": "ecommerce-approval-evidence-check",
@@ -13087,67 +13087,67 @@
   {
     "slug": "elite-agent",
     "name": "Elite Agent",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-analyzer",
     "name": "Elite Analyzer",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-copilot",
     "name": "Elite Copilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-forge",
     "name": "Elite Forge",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-guardian",
     "name": "Elite Guardian",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-guardian-med",
     "name": "Elite Guardian Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-link",
     "name": "Elite Link",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-optimizer",
     "name": "Elite Optimizer",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-optimizer-fx",
     "name": "Elite Optimizer Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-oracle-fx",
     "name": "Elite Oracle Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-pilot",
     "name": "Elite Pilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-scout",
     "name": "Elite Scout",
-    "source": false
+    "source": true
   },
   {
     "slug": "elite-scout-dev",
     "name": "Elite Scout Dev",
-    "source": false
+    "source": true
   },
   {
     "slug": "email-campaign-dependency-blocked-tasks",
@@ -16907,127 +16907,127 @@
   {
     "slug": "flux-analyzer-763",
     "name": "Flux Analyzer 763",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-architect-256",
     "name": "Flux Architect 256",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-architect-312",
     "name": "Flux Architect 312",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-engine-129",
     "name": "Flux Engine 129",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-forge-702",
     "name": "Flux Forge 702",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-guardian-291",
     "name": "Flux Guardian 291",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-guardian-643",
     "name": "Flux Guardian 643",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-hub-280",
     "name": "Flux Hub 280",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-link-300",
     "name": "Flux Link 300",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-link-318",
     "name": "Flux Link 318",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-link-435",
     "name": "Flux Link 435",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-link-556",
     "name": "Flux Link 556",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-link-759",
     "name": "Flux Link 759",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-optimizer-666",
     "name": "Flux Optimizer 666",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-oracle-498",
     "name": "Flux Oracle 498",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-oracle-910",
     "name": "Flux Oracle 910",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-pilot-471",
     "name": "Flux Pilot 471",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-pilot-558",
     "name": "Flux Pilot 558",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-pilot-605",
     "name": "Flux Pilot 605",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-pilot-956",
     "name": "Flux Pilot 956",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-scout-294",
     "name": "Flux Scout 294",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-sync-900",
     "name": "Flux Sync 900",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-tracker-962",
     "name": "Flux Tracker 962",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-tracker-dj-517",
     "name": "Flux Tracker Dj 517",
-    "source": false
+    "source": true
   },
   {
     "slug": "flux-wrangler-345",
     "name": "Flux Wrangler 345",
-    "source": false
+    "source": true
   },
   {
     "slug": "food-traceability-review",
@@ -19077,132 +19077,132 @@
   {
     "slug": "hyper-analyzer-485",
     "name": "Hyper Analyzer 485",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-architect-722",
     "name": "Hyper Architect 722",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-architect-dj-291",
     "name": "Hyper Architect Dj 291",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-architect-sec-603",
     "name": "Hyper Architect Sec 603",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-copilot-727",
     "name": "Hyper Copilot 727",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-engine-131",
     "name": "Hyper Engine 131",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-engine-898",
     "name": "Hyper Engine 898",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-forge-343",
     "name": "Hyper Forge 343",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-forge-837",
     "name": "Hyper Forge 837",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-hub-667",
     "name": "Hyper Hub 667",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-hub-dev",
     "name": "Hyper Hub Dev",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-link",
     "name": "Hyper Link",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-link-737",
     "name": "Hyper Link 737",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-node-165",
     "name": "Hyper Node 165",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-node-dj-809",
     "name": "Hyper Node Dj 809",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-oracle-fx",
     "name": "Hyper Oracle Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-pilot",
     "name": "Hyper Pilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-pilot-308",
     "name": "Hyper Pilot 308",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-scout",
     "name": "Hyper Scout",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-sync-621",
     "name": "Hyper Sync 621",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-sync-968",
     "name": "Hyper Sync 968",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-sync-sec-440",
     "name": "Hyper Sync Sec 440",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-synth-485",
     "name": "Hyper Synth 485",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-tracker-671",
     "name": "Hyper Tracker 671",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-weaver-fx",
     "name": "Hyper Weaver Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "hyper-wrangler-123",
     "name": "Hyper Wrangler 123",
-    "source": false
+    "source": true
   },
   {
     "slug": "image-alt-text-review",
@@ -25777,37 +25777,37 @@
   {
     "slug": "meta-agent",
     "name": "Meta Agent",
-    "source": false
+    "source": true
   },
   {
     "slug": "meta-guardian",
     "name": "Meta Guardian",
-    "source": false
+    "source": true
   },
   {
     "slug": "meta-hub",
     "name": "Meta Hub",
-    "source": false
+    "source": true
   },
   {
     "slug": "meta-link",
     "name": "Meta Link",
-    "source": false
+    "source": true
   },
   {
     "slug": "meta-tracker",
     "name": "Meta Tracker",
-    "source": false
+    "source": true
   },
   {
     "slug": "meta-tracker-fx",
     "name": "Meta Tracker Fx",
-    "source": false
+    "source": true
   },
   {
     "slug": "meta-wrangler",
     "name": "Meta Wrangler",
-    "source": false
+    "source": true
   },
   {
     "slug": "meter-reading-quality",
@@ -26617,182 +26617,182 @@
   {
     "slug": "neuro-agent-215",
     "name": "Neuro Agent 215",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-agent-516",
     "name": "Neuro Agent 516",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-agent-868",
     "name": "Neuro Agent 868",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-agent-908",
     "name": "Neuro Agent 908",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-analyzer-308",
     "name": "Neuro Analyzer 308",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-analyzer-862",
     "name": "Neuro Analyzer 862",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-architect-124",
     "name": "Neuro Architect 124",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-architect-826",
     "name": "Neuro Architect 826",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-architect-831",
     "name": "Neuro Architect 831",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-copilot",
     "name": "Neuro Copilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-copilot-595",
     "name": "Neuro Copilot 595",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-engine",
     "name": "Neuro Engine",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-flow",
     "name": "Neuro Flow",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-forge-392",
     "name": "Neuro Forge 392",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-forge-617",
     "name": "Neuro Forge 617",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-guardian",
     "name": "Neuro Guardian",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-guardian-606",
     "name": "Neuro Guardian 606",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-hub-757",
     "name": "Neuro Hub 757",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-link-166",
     "name": "Neuro Link 166",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-link-261",
     "name": "Neuro Link 261",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-link-802",
     "name": "Neuro Link 802",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-node",
     "name": "Neuro Node",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-node-732",
     "name": "Neuro Node 732",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-node-800",
     "name": "Neuro Node 800",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-optimizer",
     "name": "Neuro Optimizer",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-optimizer-med",
     "name": "Neuro Optimizer Med",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-oracle",
     "name": "Neuro Oracle",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-oracle-487",
     "name": "Neuro Oracle 487",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-pilot",
     "name": "Neuro Pilot",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-pilot-968",
     "name": "Neuro Pilot 968",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-scout",
     "name": "Neuro Scout",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-scout-499",
     "name": "Neuro Scout 499",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-sync",
     "name": "Neuro Sync",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-sync-128",
     "name": "Neuro Sync 128",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-sync-668",
     "name": "Neuro Sync 668",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-weaver",
     "name": "Neuro Weaver",
-    "source": false
+    "source": true
   },
   {
     "slug": "neuro-weaver-162",

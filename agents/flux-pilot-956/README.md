@@ -1,20 +1,11 @@
-# Flux Pilot
+# Event Management — conversion funnel stage analyzer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Docker%20AutoGen-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Smart Processing for Event Management
-
-## 🚀 Quick Start
 ```bash
-cd flux-pilot-956
-pip install -r requirements.txt
-python app.py
+python app.py '{"stages":[{"name":"visit","count":100},{"name":"signup","count":25}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Event Management","funnel":[{"stage":"visit","count":100,"step_rate":1.0},{"stage":"signup","count":25,"step_rate":0.25}]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

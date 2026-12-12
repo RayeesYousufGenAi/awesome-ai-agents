@@ -1,20 +1,11 @@
-# Core Guardian
+# Fitness & Nutrition — weighted risk matrix scorer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-LangChain%20OpenAI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Scalable Operations for Fitness & Nutrition
-
-## 🚀 Quick Start
 ```bash
-cd core-guardian-802
-pip install -r requirements.txt
-python app.py
+python app.py '{"risks":[{"id":"R1","likelihood":4,"impact":5},{"id":"R2","likelihood":2,"impact":2}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Fitness & Nutrition","risks":[{"id":"R1","score":20.0,"level":"high"},{"id":"R2","score":4.0,"level":"low"}]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

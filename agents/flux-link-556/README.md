@@ -1,20 +1,11 @@
-# Flux Link
+# Personal Assistants — batch throughput and latency summarizer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Golang%20Claude%203-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Real-Time Routing for Personal Assistants
-
-## 🚀 Quick Start
 ```bash
-cd flux-link-556
-pip install -r requirements.txt
-python app.py
+python app.py '{"latencies_ms":[12,45,20,80,30]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Personal Assistants","min_ms":12.0,"max_ms":80.0,"p95_ms":45.0}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

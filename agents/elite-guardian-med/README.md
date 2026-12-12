@@ -1,4 +1,11 @@
-# Elite Guardian Med\n\n> Smart Data for Healthcare\n\n**Tech Stack:** AutoGen, GPT-4o\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# Healthcare — schema field completeness validator
+
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
+
+```bash
+python app.py '{"required_fields":["id","status"],"rows":[{"id":"1","status":"ok"},{"id":"2","status":""}]}'
+```
+Expected: `{"domain":"Healthcare","valid_count":1,"invalid":[{"row":1,"missing":["status"]}]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

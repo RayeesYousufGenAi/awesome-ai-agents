@@ -1,20 +1,11 @@
-# Hyper Architect
+# Game Development & NPCs — inventory reorder point evaluator
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-PyTorch%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Algorithmic Strategy for Game Development & NPCs
-
-## 🚀 Quick Start
 ```bash
-cd hyper-architect-722
-pip install -r requirements.txt
-python app.py
+python app.py '{"items":[{"sku":"SKU-1","on_hand":4,"reorder_point":10},{"sku":"SKU-2","on_hand":20,"reorder_point":10}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Game Development & NPCs","reorder":[{"sku":"SKU-1","deficit":6}],"count":1}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

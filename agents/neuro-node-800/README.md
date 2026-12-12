@@ -1,20 +1,11 @@
-# Neuro Node
+# Data Engineering AI — SLA deadline compliance checker
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Rust%20HuggingFace-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Scalable Routing for Data Engineering AI
-
-## 🚀 Quick Start
 ```bash
-cd neuro-node-800
-pip install -r requirements.txt
-python app.py
+python app.py '{"sla_hours":24,"tasks":[{"id":"t1","elapsed_hours":12},{"id":"t2","elapsed_hours":30}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Data Engineering AI","total":2,"breached":["t2"],"compliance_rate":0.5}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

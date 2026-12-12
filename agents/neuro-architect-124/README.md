@@ -1,20 +1,11 @@
-# Neuro Architect
+# Climate Tech & ESG — keyword coverage and tag matcher
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-Next.js%20Vercel%20AI-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Algorithmic Analytics for Climate Tech & ESG
-
-## 🚀 Quick Start
 ```bash
-cd neuro-architect-124
-pip install -r requirements.txt
-python app.py
+python app.py '{"text":"Automated workflow orchestration with approval gates","keywords":["workflow","approval","billing"]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Climate Tech & ESG","matched":["approval","workflow"],"coverage":0.6667}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

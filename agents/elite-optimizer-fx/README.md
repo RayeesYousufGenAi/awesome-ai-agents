@@ -1,4 +1,11 @@
-# Elite Optimizer FX\n\n> Real-Time Operations for Finance\n\n**Tech Stack:** AutoGen, GPT-4o\n\n*(Status: Scaffolding Complete. Core logic pending insertion.)*\n
+# Finance — schedule conflict and overlap detector
+
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
+
+```bash
+python app.py '{"slots":[{"id":"s1","start":900,"end":1030},{"id":"s2","start":1000,"end":1100}]}'
+```
+Expected: `{"domain":"Finance","conflicts":[["s1","s2"]],"count":1}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)

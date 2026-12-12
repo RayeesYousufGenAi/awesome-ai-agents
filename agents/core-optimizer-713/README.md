@@ -1,20 +1,11 @@
-# Core Optimizer
+# Game Development & NPCs — weighted priority ranker
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Scaffolded-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-AutoGen%20GPT-4o-blue?style=for-the-badge" />
-</p>
+Offline deterministic utility, not an LLM agent. Review inputs and outputs; not professional advice.
 
-> Adaptive Workflows for Game Development & NPCs
-
-## 🚀 Quick Start
 ```bash
-cd core-optimizer-713
-pip install -r requirements.txt
-python app.py
+python app.py '{"weights":{"impact":0.7,"urgency":0.3},"candidates":[{"id":"A","metrics":{"impact":8,"urgency":5}},{"id":"B","metrics":{"impact":9,"urgency":9}}]}'
 ```
-
-*(Note: This is an automatically generated scaffolding folder. Core application logic is pending PR insertion.)*
+Expected: `{"domain":"Game Development & NPCs","ranked":[{"id":"B","score":9.0},{"id":"A","score":7.1}]}`.
 
 <!-- awesome-ai-agents-brand -->
 **Awesome AI Agents • Curated by Rayees Yousuf** | [GitHub profile](https://github.com/RayeesYousufGenAi) | [Original collection](https://github.com/RayeesYousufGenAi/awesome-ai-agents)
