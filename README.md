@@ -1,108 +1,148 @@
-<p align="center"><img src="assets/logo_v2.png" alt="Awesome AI Agents logo" width="220"></p>
+<p align="center">
+  <img src="assets/banner.png" alt="Awesome AI Agents — 10,000 Python Projects, Curated by Rayees Yousuf" width="100%">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo_light.png">
+    <img src="assets/logo_v2.png" alt="Awesome AI Agents logo" width="96">
+  </picture>
+</p>
 
 <h1 align="center">Awesome AI Agents</h1>
-<p align="center"><strong>10,000 Python projects to explore, learn from, customize and build with.</strong></p>
-<p align="center">AI agents · LLM applications · Local AI · Automation · Python utilities</p>
-<p align="center">Curated and maintained by <a href="https://github.com/RayeesYousufGenAi">Rayees Yousuf</a> and the open-source community.</p>
+<p align="center"><strong>Open-source collection of 10,000 Python AI agent variants, LLM applications, and automation utilities.</strong></p>
+<p align="center">Explore, learn, build, and run AI locally with Ollama · Curated and maintained by <a href="https://github.com/RayeesYousufGenAi">Rayees Yousuf</a></p>
 
-[![Stars](https://img.shields.io/github/stars/RayeesYousufGenAi/awesome-ai-agents?style=flat-square)](https://github.com/RayeesYousufGenAi/awesome-ai-agents/stargazers)
-[![Forks](https://img.shields.io/github/forks/RayeesYousufGenAi/awesome-ai-agents?style=flat-square)](https://github.com/RayeesYousufGenAi/awesome-ai-agents/forks)
-[![Contributors](https://img.shields.io/github/contributors/RayeesYousufGenAi/awesome-ai-agents?style=flat-square)](https://github.com/RayeesYousufGenAi/awesome-ai-agents/graphs/contributors)
-[![License](https://img.shields.io/github/license/RayeesYousufGenAi/awesome-ai-agents?style=flat-square)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-10%2C000%20source%20entries-blue?style=flat-square)](CATALOG.md)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents/stargazers"><img src="https://img.shields.io/github/stars/RayeesYousufGenAi/awesome-ai-agents?style=flat-square" alt="Stars"></a>
+  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents/forks"><img src="https://img.shields.io/github/forks/RayeesYousufGenAi/awesome-ai-agents?style=flat-square" alt="Forks"></a>
+  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents/graphs/contributors"><img src="https://img.shields.io/github/contributors/RayeesYousufGenAi/awesome-ai-agents?style=flat-square" alt="Contributors"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/RayeesYousufGenAi/awesome-ai-agents?style=flat-square" alt="MIT License"></a>
+  <a href="CATALOG.md"><img src="https://img.shields.io/badge/Python-10%2C000%20source%20entries-blue?style=flat-square" alt="10,000 source entries"></a>
+  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents/actions"><img src="https://img.shields.io/github/actions/workflow/status/RayeesYousufGenAi/awesome-ai-agents/validate.yml?branch=expansion%2F10000-agents&style=flat-square&label=CI" alt="CI Status"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
+</p>
 
-**[Explore the catalog](CATALOG.md) · [Quick start](#quick-start) · [Local AI](#run-ai-locally-with-ollama) · [Contribute](CONTRIBUTING.md) · [CI status](https://github.com/RayeesYousufGenAi/awesome-ai-agents/actions)**
+<p align="center">
+  <a href="https://rayeesyousufgenai.github.io/awesome-ai-agents/">Searchable Directory</a> ·
+  <a href="CATALOG.md">Full Catalog</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#run-ai-locally-with-ollama">Local AI (Ollama)</a> ·
+  <a href="#screenshots--live-demos">Screenshots & Demos</a> ·
+  <a href="CONTRIBUTING.md">Contribute</a>
+</p>
 
-> **v1.0.0 expansion preview:** 10,000 source-enabled entries on the expansion branch. Release publication is pending review. This is a learning and experimentation collection, not a guarantee of production readiness.
+> **v1.0.0 release candidate (`expansion/10000-agents`):** All **10,000** directory entries include Python source (`0` scaffolds remaining). Release publication and merge into `main` are pending owner review. This collection is for learning, prototyping, and experimentation—not a claim of 10,000 independently production-hardened agents.
+
+---
 
 ## Why Awesome AI Agents?
 
-Finding a useful AI project should not require starting from a blank file. Explore practical Python examples, learn how model-powered applications work, experiment with local inference, and adapt focused utilities to your own workflows.
+- **Explore:** Search 10,000 Python projects spanning AI assistants, RAG, code review, data analytics, DevOps, finance, healthcare ops, and automation.
+- **Learn:** Inspect clean Streamlit interfaces, OpenAI/LangChain integrations, and zero-dependency Python CLI algorithms.
+- **Run locally:** Try the **Local AI Playground** with **Ollama** without cloud API keys or recurring costs.
+- **Build & contribute:** Adapt focused utilities or improve tests, documentation, and domain capabilities.
 
-- **Explore:** browse a large catalog of project ideas with Python implementations.
-- **Learn:** study Streamlit interfaces, LLM integrations and deterministic algorithms.
-- **Build:** adapt examples into portfolio projects, prototypes and internal tools.
-- **Run locally:** experiment with the Ollama playground without a cloud API key.
-- **Contribute:** improve real functionality, documentation, tests and reproducibility.
+---
 
-## What's inside?
+## Transparent 10,000-Entry Inventory
 
-| Inventory | Count |
-|---|---:|
-| Agent directories | 10,000 |
-| Python source entries (catalog snapshot) | 10,000 |
-| Documentation scaffolds (catalog snapshot) | 0 |
-| Shared-runtime variants | 9,261 |
-| Deterministic Python CLI utilities | 679 |
-| Standalone AI/LLM applications | 60 |
+| Category | Count | Details |
+|---|---:|---|
+| **Total project directories** | **10,000** | 100.00% Python source coverage (`0` documentation-only scaffolds) |
+| Shared-runtime variants | 9,261 | Parameterized `agent_runtime` apps with unique `SPEC["task"]` definitions |
+| Deterministic Python CLI utilities | 679 | Offline standard-library JSON CLI utilities with automated regression tests |
+| Standalone AI / LLM applications | 60 | Interactive Streamlit apps using OpenAI, LangChain, and domain APIs |
 
-Python source coverage: **100.00%**.
+See [docs/ARCHITECTURE_AUDIT.md](docs/ARCHITECTURE_AUDIT.md) for the normalized AST duplication audit and security scan results.
 
-The shared-runtime variants use distinct task specifications with reusable implementation code. Deterministic utilities do not require an LLM. These are inventory counts, not a claim of 10,000 independently engineered or behaviorally validated AI agents. See the [architecture audit](docs/ARCHITECTURE_AUDIT.md) for details.
+---
 
-## Find your next project
+## Screenshots & Live Demos
 
-| Project | What to explore |
+### Searchable 10,000-Entry Directory & Local Ollama Playground
+
+| Searchable Directory (`docs/index.html`) | Local Ollama Playground (`demos/local_ai.py`) |
 |---|---|
-| [Chatbot](agents/chatbot/) | Conversational interfaces and model integration |
-| [RAG assistant](agents/rag-assistant/) | Document question answering |
-| [Code reviewer](agents/code-reviewer/) | Developer productivity and code feedback |
-| [Data analyst](agents/data-analyst/) | Data exploration and analysis |
-| [Web researcher](agents/web-researcher/) | Research workflows |
-| [Event capacity evaluator](agents/core-architect-414/) | Offline JSON-based capacity calculations |
-| [Local AI playground](demos/README.md) | Email, summarization and chat using Ollama |
+| ![Directory Search Demo](assets/demos/directory-search.gif) | ![Ollama Playground Demo](assets/demos/ollama-playground.gif) |
+| Desktop & mobile responsive search with category/status filters and dark/light mode | Credential-free local inference for Chat, Email Draft, and Summarize |
 
-Explore domains including software engineering, business operations, research, education, finance, content creation and automation. Review each project's own README before use; dependencies and capabilities vary.
+### Featured Applications (Real Captured Screenshots)
 
-### Search the catalog
+| AI Chatbot (`agents/chatbot/`) | AI Code Reviewer (`agents/code-reviewer/`) |
+|---|---|
+| ![AI Chatbot Screenshot](assets/screenshots/chatbot.png) | ![AI Code Reviewer Screenshot](assets/screenshots/code-reviewer.png) |
 
-Browse [CATALOG.md](CATALOG.md) or use the machine-readable [JSON catalog](docs/catalog.json). From the repository root, search names and slugs without installing dependencies:
+| RAG Assistant (`agents/rag-assistant/`) | Data Analyst (`agents/data-analyst/`) | Web Researcher (`agents/web-researcher/`) |
+|---|---|---|
+| ![RAG Assistant Screenshot](assets/screenshots/rag-assistant.png) | ![Data Analyst Screenshot](assets/screenshots/data-analyst.png) | ![Web Researcher Screenshot](assets/screenshots/web-researcher.png) |
+
+| Directory Desktop (1440px) | Directory Mobile (390px) |
+|---|---|
+| ![Directory Desktop](assets/screenshots/directory-desktop.png) | ![Directory Mobile](assets/screenshots/directory-mobile.png) |
+
+---
+
+## Featured Projects
+
+| Project | Type | Use Case |
+|---|---|---|
+| [Chatbot](agents/chatbot/) | Standalone LLM App | Multi-provider conversational assistant (`app.py`) |
+| [RAG Assistant](agents/rag-assistant/) | Standalone LLM App | PDF & document question answering |
+| [Code Reviewer](agents/code-reviewer/) | Standalone LLM App | Automated bug, optimization, and style review |
+| [Data Analyst](agents/data-analyst/) | Standalone LLM App | Tabular data exploration and insights |
+| [Web Researcher](agents/web-researcher/) | Standalone LLM App | URL scraping and AI-assisted research summaries |
+| [Event Capacity Evaluator](agents/core-architect-414/) | Deterministic CLI | Offline JSON capacity and overflow analysis |
+| [Local AI Playground](demos/README.md) | Local Ollama App | Privacy-first local inference with Ollama |
+
+### Search the Catalog
+
+- **Web directory:** [docs/index.html](docs/index.html) (instant search, status & category filters, dark/light mode)
+- **Markdown index:** [CATALOG.md](CATALOG.md)
+- **JSON catalog:** [docs/catalog.json](docs/catalog.json)
 
 ```bash
 python -c "import json; q='research'; print('\n'.join(x['slug'] for x in json.load(open('docs/catalog.json')) if q in (x['name']+' '+x['slug']).lower()))"
 ```
 
-Replace `research` with your topic of interest.
+---
 
-## Quick start
+## Quick Start
 
-Clone the expansion preview explicitly until it is merged:
+### 1. Clone and Create a Virtual Environment
 
 ```bash
 git clone --branch expansion/10000-agents https://github.com/RayeesYousufGenAi/awesome-ai-agents.git
 cd awesome-ai-agents
 python -m venv .venv
-source .venv/bin/activate
 ```
 
-Windows PowerShell activation: `.venv\Scripts\Activate.ps1`.
+- **macOS / Linux:** `source .venv/bin/activate`
+- **Windows (PowerShell):** `.venv\Scripts\Activate.ps1`
+- **Windows (CMD):** `.venv\Scripts\activate.bat`
 
-### Option A — Run a Python utility without an API key
+### 2. Option A — Run an Offline Python Utility (No API Key Required)
 
 ```bash
 cd agents/core-architect-414
 python app.py '{"records":[{"id":"event-1","capacity":100,"used":85}]}'
 ```
 
-The example calculates utilization of 0.85 and reports no overflow. See the individual README for the complete input and output schema.
-
-### Option B — Run an OpenAI-powered chatbot
-
-From the repository root:
+### 3. Option B — Run a Standalone LLM Application (BYOK)
 
 ```bash
 cd agents/chatbot
 python -m pip install -r requirements.txt
-# Set OPENAI_API_KEY securely in your environment.
+# Set OPENAI_API_KEY in your environment (never commit secrets)
 python -m streamlit run app.py
 ```
 
-Use your own API credentials. Model availability and provider charges may vary.
+---
 
-## Run AI locally with Ollama
+## Run AI Locally with Ollama
 
-Install [Ollama](https://ollama.com), start its local service, then run from the repository root:
+Install [Ollama](https://ollama.com), start the local Ollama service, and run from the repository root:
 
 ```bash
 ollama pull smollm2:135m
@@ -110,24 +150,33 @@ python -m pip install -r demos/requirements.txt
 python -m streamlit run demos/local_ai.py --server.address 127.0.0.1
 ```
 
-Choose email, summarization or chat. The small model is intended for smoke testing; larger installed models may provide better results. Keep the playground local. See the [demo guide](demos/README.md).
+See [demos/README.md](demos/README.md) for details.
+
+---
 
 ## Architecture
 
 ```mermaid
 flowchart TD
-    A[10,000-entry catalog] --> B[Shared-runtime variants]
-    A --> C[Deterministic CLI utilities]
-    A --> D[Standalone LLM applications]
-    B --> E[Task specifications and reusable runtime]
-    C --> F[Python algorithms and JSON output]
-    D --> G[Model APIs and application interfaces]
-    H[Local AI playground] --> I[Ollama]
+    A[10,000-Entry Catalog] --> B[Shared-Runtime Variants: 9,261]
+    A --> C[Deterministic CLI Utilities: 679]
+    A --> D[Standalone AI/LLM Apps: 60]
+    B --> E[agent_runtime + Unique SPEC Tasks]
+    C --> F[Stdlib Python + JSON I/O]
+    D --> G[OpenAI / LangChain / Streamlit UI]
+    H[Local AI Playground] --> I[Ollama Local Inference]
 ```
 
-## Quality, testing and security
+## Technology Stack
 
-The expansion includes catalog validation, regression tests, dependency checks, credential-free runtime smoke tests and representative local-model inference in CI. Check [GitHub Actions](https://github.com/RayeesYousufGenAi/awesome-ai-agents/actions) for the current commit's results rather than relying on a static passing badge.
+- **Language & Runtime:** Python 3.12+ (standard library, `argparse`, `json`, `unittest`)
+- **UI & Demos:** Streamlit, static HTML/CSS/JS searchable directory (`docs/`)
+- **AI Integrations:** OpenAI-compatible APIs, LangChain, Ollama (`smollm2:135m`+)
+- **Quality & Security:** `unittest`, Playwright + Chromium, Ruff, Bandit, `pip-audit`, GitHub Actions (64-shard runtime smoke)
+
+---
+
+## Testing, Quality & Security
 
 ```bash
 python scripts/build_catalog.py
@@ -135,7 +184,7 @@ python scripts/audit_expansion.py
 python -m unittest discover -s tests -p "test_*.py"
 ```
 
-Optional developer checks, after installing the relevant tools:
+Static analysis and dependency checks:
 
 ```bash
 ruff check scripts tests demos
@@ -143,48 +192,52 @@ bandit -r agents scripts tests demos -ll -q
 pip-audit -r demos/requirements.txt
 ```
 
-Startup checks and unique task specifications do not prove every application's functional correctness. Review source and dependencies, isolate experiments, never commit secrets, and require human approval for consequential actions. Do not use unreviewed examples with sensitive data or as professional advice.
+Review [SECURITY.md](SECURITY.md) before reporting vulnerabilities. Never commit credentials or run unreviewed code against sensitive data.
 
-## Documentation
+---
+
+## Frequently Asked Questions
+
+**Do all 10,000 entries require an OpenAI API key?**  
+No. 679 deterministic CLI utilities run completely offline with the Python standard library, and `demos/local_ai.py` runs locally with Ollama.
+
+**Are all 10,000 entries independent LLM agents?**  
+No. As documented in [docs/ARCHITECTURE_AUDIT.md](docs/ARCHITECTURE_AUDIT.md), 9,261 entries are parameterized `agent_runtime` variants with distinct task specs, 679 are deterministic CLI utilities, and 60 are standalone LLM/Streamlit applications.
+
+---
+
+## Documentation & Governance
 
 | Resource | Purpose |
 |---|---|
-| [Catalog](CATALOG.md) | Browse the inventory |
-| [JSON catalog](docs/catalog.json) | Programmatic discovery |
-| [Tutorial](TUTORIAL.md) | Learning resources |
-| [Ideas bank](IDEAS_BANK.md) | Project inspiration |
-| [Architecture audit](docs/ARCHITECTURE_AUDIT.md) | Classification and audit scope |
-| [Release notes](docs/RELEASE_NOTES_v1.0.0.md) | Expansion milestone and limitations |
-| [Contributing](CONTRIBUTING.md) | Contribution guidelines |
-| [Legacy directory](LEGACY_DIRECTORY.md) | Historical projects and attribution |
+| [CATALOG.md](CATALOG.md) | Full 10,000-entry classified directory |
+| [docs/catalog.json](docs/catalog.json) | Machine-readable JSON inventory |
+| [docs/ARCHITECTURE_AUDIT.md](docs/ARCHITECTURE_AUDIT.md) | AST duplication, Bandit & Ruff audit |
+| [docs/RELEASE_NOTES_v1.0.0.md](docs/RELEASE_NOTES_v1.0.0.md) | v1.0.0 expansion release notes |
+| [docs/SOCIAL_LAUNCH_CAMPAIGN.md](docs/SOCIAL_LAUNCH_CAMPAIGN.md) | Launch campaign & promo assets |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution guidelines |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards |
+| [SECURITY.md](SECURITY.md) | Vulnerability disclosure policy |
+| [LEGACY_DIRECTORY.md](LEGACY_DIRECTORY.md) | Historical projects & contributor credits |
 
-## Contribute and build with us
-
-Useful contributions include bug fixes, meaningful new capabilities, reproducible examples, accessibility improvements, tests and documentation. Prefer improving existing projects over adding superficial variants.
-
-Fork the repository, create a focused branch, test your changes and open a pull request explaining the problem, solution and validation. [Report a bug or suggest an idea](https://github.com/RayeesYousufGenAi/awesome-ai-agents/issues/new/choose).
+---
 
 ## Roadmap
 
-- [x] Reach 10,000 Python source-enabled catalog entries.
-- [x] Convert remaining documentation-only scaffolds.
-- [x] Document shared-runtime architecture and inventory classification.
-- [ ] Complete final release review and publish v1.0.0.
-- [ ] Expand behavioral tests and reproducible model benchmarks.
-- [ ] Improve discovery, tutorials and community-maintained examples.
+- [x] Reach 10,000 Python source-enabled catalog entries (`0` scaffolds)
+- [x] Capture real screenshots, demo GIFs, and generate branding assets
+- [x] Synchronize `README.md`, `CATALOG.md`, `docs/catalog.json`, and searchable directory
+- [ ] Merge PR #18 and publish official `v1.0.0` release (pending owner approval)
+- [ ] Expand behavioral tests and community-contributed Ollama workflows
 
-See [ROADMAP.md](ROADMAP.md) for historical planning.
+---
 
-## Support the project
+## Maintainer, Contributors & License
 
-If you find a useful example, [star the repository](https://github.com/RayeesYousufGenAi/awesome-ai-agents), share it with another developer, or contribute an improvement. Tell us what you built through an issue or pull request.
+**Awesome AI Agents • Curated by [Rayees Yousuf](https://github.com/RayeesYousufGenAi)**
 
-## Maintainer and credits
+Original authors and contributors retain their respective credits across individual project directories, [GitHub contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents/graphs/contributors), and [LEGACY_DIRECTORY.md](LEGACY_DIRECTORY.md).
 
-**Rayees Yousuf** — [GitHub profile](https://github.com/RayeesYousufGenAi).
+If you find this repository helpful, please **star** the repo, **fork** it, or open a pull request via [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Original authors and contributors retain their respective credits. See [contributors](https://github.com/RayeesYousufGenAi/awesome-ai-agents/graphs/contributors), individual project documentation and the [legacy directory](LEGACY_DIRECTORY.md).
-
-## License
-
-[MIT License](LICENSE). Third-party dependencies and model services may have separate terms.
+Licensed under the [MIT License](LICENSE).
