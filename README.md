@@ -20,7 +20,8 @@
   <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents/graphs/contributors"><img src="https://img.shields.io/github/contributors/RayeesYousufGenAi/awesome-ai-agents?style=flat-square" alt="Contributors"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/RayeesYousufGenAi/awesome-ai-agents?style=flat-square" alt="MIT License"></a>
   <a href="CATALOG.md"><img src="https://img.shields.io/badge/Python-10%2C000%20source%20entries-blue?style=flat-square" alt="10,000 source entries"></a>
-  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents/actions"><img src="https://img.shields.io/github/actions/workflow/status/RayeesYousufGenAi/awesome-ai-agents/validate.yml?branch=expansion%2F10000-agents&style=flat-square&label=CI" alt="CI Status"></a>
+  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents/actions"><img src="https://img.shields.io/github/actions/workflow/status/RayeesYousufGenAi/awesome-ai-agents/validate.yml?branch=main&style=flat-square&label=CI" alt="CI Status"></a>
+  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/release-v1.0.0-success?style=flat-square" alt="Release v1.0.0"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
 
@@ -33,7 +34,7 @@
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
-> **v1.0.0 release candidate (`expansion/10000-agents`):** All **10,000** directory entries include Python source (`0` scaffolds remaining). Release publication and merge into `main` are pending owner review. This collection is for learning, prototyping, and experimentation—not a claim of 10,000 independently production-hardened agents.
+> **[Official v1.0.0 Release](https://github.com/RayeesYousufGenAi/awesome-ai-agents/releases/tag/v1.0.0):** All **10,000** directory entries on `main` include Python source (`0` scaffolds remaining), with a live searchable directory at [rayeesyousufgenai.github.io/awesome-ai-agents](https://rayeesyousufgenai.github.io/awesome-ai-agents/). This collection is for learning, prototyping, and experimentation—not a claim of 10,000 independently production-hardened agents.
 
 ---
 
@@ -113,7 +114,7 @@ python -c "import json; q='research'; print('\n'.join(x['slug'] for x in json.lo
 ### 1. Clone and Create a Virtual Environment
 
 ```bash
-git clone --branch expansion/10000-agents https://github.com/RayeesYousufGenAi/awesome-ai-agents.git
+git clone https://github.com/RayeesYousufGenAi/awesome-ai-agents.git
 cd awesome-ai-agents
 python -m venv .venv
 ```
@@ -224,11 +225,15 @@ No. As documented in [docs/ARCHITECTURE_AUDIT.md](docs/ARCHITECTURE_AUDIT.md), 9
 
 ## Roadmap
 
+### Completed (`v1.0.0`)
 - [x] Reach 10,000 Python source-enabled catalog entries (`0` scaffolds)
 - [x] Capture real screenshots, demo GIFs, and generate branding assets
-- [x] Synchronize `README.md`, `CATALOG.md`, `docs/catalog.json`, and searchable directory
-- [ ] Merge PR #18 and publish official `v1.0.0` release (pending owner approval)
-- [ ] Expand behavioral tests and community-contributed Ollama workflows
+- [x] Synchronize `README.md`, `CATALOG.md`, `docs/catalog.json`, and live GitHub Pages directory
+- [x] Merge expansion PRs (#18, #19) and publish official [v1.0.0 release](https://github.com/RayeesYousufGenAi/awesome-ai-agents/releases/tag/v1.0.0)
+
+### Next Milestones
+- [ ] Expand behavioral unit tests for standalone LLM applications
+- [ ] Curate community-contributed Ollama and local-AI workflows
 
 ---
 
