@@ -44,6 +44,7 @@
 - **Learn:** Inspect clean Streamlit interfaces, OpenAI/LangChain integrations, and zero-dependency Python CLI algorithms.
 - **Run locally:** Try the **Local AI Playground** with **Ollama** without cloud API keys or recurring costs.
 - **Build & contribute:** Adapt focused utilities or improve tests, documentation, and domain capabilities.
+- **Revenue workflow integration:** Export reviewed agent candidates for a separate AI Revenue OS installation and run local invoice checks using the [integration guide](docs/REVENUE_OS_INTEGRATION.md).
 
 ---
 
