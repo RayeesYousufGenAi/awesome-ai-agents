@@ -103,6 +103,7 @@ See [docs/ARCHITECTURE_AUDIT.md](docs/ARCHITECTURE_AUDIT.md) for the normalized 
 - **Web directory:** [docs/index.html](docs/index.html) (instant search, status & category filters, dark/light mode)
 - **Markdown index:** [CATALOG.md](CATALOG.md)
 - **JSON catalog:** [docs/catalog.json](docs/catalog.json)
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ```bash
 python -c "import json; q='research'; print('\n'.join(x['slug'] for x in json.load(open('docs/catalog.json')) if q in (x['name']+' '+x['slug']).lower()))"
